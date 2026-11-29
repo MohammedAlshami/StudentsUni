@@ -20,7 +20,7 @@ export default async function LanguageCentresPage({
   const t = await getTranslations("languageCentresPage");
 
   return (
-    <div className="bg-white font-sans text-[#222837]">
+    <div className="bg-white font-sans text-ink">
       <div className="bg-[#f5efeb] py-[62px] md:py-[104px]">
         <div className={wrap}>
           <Label>{t("label")}</Label>

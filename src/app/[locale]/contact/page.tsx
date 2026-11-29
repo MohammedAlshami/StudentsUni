@@ -6,7 +6,7 @@ import { Clock, Mail } from "lucide-react";
 import { wrap, Label } from "@/components/marketing-ui";
 
 const inputClass =
-  "w-full rounded-[10px] border border-black/15 bg-[#f5efeb] px-[16px] py-[12px] text-[14px] outline-none focus:border-[#1f3f77]";
+  "w-full rounded-[10px] border border-black/15 bg-[#f5efeb] px-[16px] py-[12px] text-[16px] md:text-[14px] outline-none focus:border-brand";
 const labelClass = "mb-[6px] block text-[12px] font-bold uppercase tracking-[.06em] text-black/50";
 
 export default function ContactPage() {
@@ -14,7 +14,7 @@ export default function ContactPage() {
   const t = useTranslations("contact");
 
   return (
-    <div className="bg-white font-sans text-[#222837]">
+    <div className="bg-white font-sans text-ink">
       {/* Hero */}
       <div className="flex h-[520px] items-center pt-[83px]">
         <div className={wrap}>
@@ -29,10 +29,10 @@ export default function ContactPage() {
       </div>
 
       {/* Form + info — straddles the header photo and the white body */}
-      <div className={`${wrap} -mt-[70px] pb-[83px]`}>
+      <div className={`${wrap} mt-12 pb-[83px]`}>
         <div className="grid grid-cols-1 gap-[26px] lg:grid-cols-3">
           {/* Form */}
-          <div className="border-t-[4px] border-x border-b border-x-black/10 border-b-black/10 border-t-[#1f3f77] bg-white p-[32px] lg:col-span-2">
+          <div className="border-t-[4px] border-x border-b border-x-black/10 border-b-black/10 border-t-brand bg-white p-[32px] lg:col-span-2">
             <Label>{t("form.label")}</Label>
             {submitted ? (
               <div className="py-[52px] text-center">
@@ -108,7 +108,7 @@ export default function ContactPage() {
                 </div>
                 <button
                   type="submit"
-                  className="rounded-full bg-[#1f3f77] px-[28px] py-[12px] text-[14px] font-bold uppercase tracking-wide text-white transition-opacity hover:opacity-90"
+                  className="rounded-full bg-brand px-[28px] py-[12px] text-[14px] font-bold uppercase tracking-wide text-white transition-opacity hover:opacity-90"
                 >
                   {t("form.send")}
                 </button>

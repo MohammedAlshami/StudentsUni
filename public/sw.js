@@ -1,4 +1,4 @@
-const CACHE_NAME = "studentsuni-v3";
+const CACHE_NAME = "studentsuni-v5";
 const APP_SHELL = ["/", "/universities", "/programs", "/services", "/about", "/contact", "/offline.html"];
 
 self.addEventListener("install", (event) => {

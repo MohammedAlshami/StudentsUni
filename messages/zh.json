@@ -14,7 +14,7 @@
     "counsellors": "Malaysia2Study 升学顾问",
     "counsellorsSubtext": "从择校到注册，全程陪伴",
     "contact": "联系我们",
-    "copyright": "COPYRIGHT © MALAYSIA2STUDY — 2026"
+    "copyright": "COPYRIGHT © MALAYSIA2STUDY — 2007–2026"
   },
   "common": {
     "talkToUs": "联系我们",
@@ -31,12 +31,14 @@
   },
   "home": {
     "hero": {
-      "titleLine1": "在马来西亚",
-      "titleLine2": "大学找到属于你的位置。",
-      "subtitle": "对比课程、查看入学要求，并获取从申请到注册的免费指导。",
-      "searchPlaceholder": "搜索大学或课程",
-      "searchButton": "搜索",
-      "marquee": "通往马来西亚高等教育的升学之路。"
+      "titleLine1": "留学",
+      "titleLine2": "马来西亚！",
+      "subtitle": "我们帮助你找到合适的大学、对比课程，自信地迈出下一步。",
+      "universitiesLabel": "所大学",
+      "tag": "根据你的需求",
+      "getStarted": "立即开始",
+      "seeUniversities": "查看大学",
+      "howWeHelp": "我们如何帮助你"
     },
     "featured": {
       "label": "精选大学",
@@ -108,6 +110,7 @@
       }
     },
     "englishInstitutes": {
+      "viewAll": "全部语言中心",
       "label": "英语语言学院",
       "category": "英语语言中心",
       "titleLine1": "从正确的",
@@ -463,6 +466,10 @@
     }
   },
   "blogPage": {
+    "faqTitle": "常见问题",
+    "relatedTitle": "相关文章",
+    "guidanceTitle": "需要个人指导吗？",
+    "guidanceBody": "根据你的成绩、预算和目标，获得免费的一对一咨询。",
     "hero": {
       "label": "Malaysia2Study 博客",
       "titleLine1": "为您的重要抉择",
@@ -505,13 +512,17 @@
     }
   },
   "filters": {
+    "searchButton": "搜索",
+    "universityCount": "{count} 所大学",
+    "perYear": "每年 {range}",
+    "readTime": "阅读约 {min} 分钟",
     "searchFilter": "搜索与筛选",
     "matchCount": "共{total}项，符合{filtered}项",
     "showingUniversities": "显示第{from}–{to}项，共{total}所大学",
     "showingProgrammes": "显示第{from}–{to}项，共{total}个课程",
     "programmesSuffix": "个课程",
     "searchPlaceholderUniversities": "按名称或缩写搜索...",
-    "searchPlaceholderProgrammes": "按课程、大学或领域搜索...",
+    "searchPlaceholderProgrammes": "按课程或领域搜索...",
     "noResultsUniversities": "没有符合搜索条件的大学。",
     "noResultsProgrammes": "没有符合搜索条件的课程。",
     "noResultsArticles": "没有符合搜索条件的文章。",

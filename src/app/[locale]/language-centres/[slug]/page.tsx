@@ -1,10 +1,12 @@
-import { Link } from "@/i18n/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { ArrowLeft, BadgeCheck, GraduationCap, MapPin, Users, Wallet } from "lucide-react";
+import { MapPin } from "lucide-react";
 import { getLanguageCentreImage } from "@/lib/language-centre-images";
 import { notFound } from "next/navigation";
 import { formatCentreFee as money } from "@/lib/language-centres";
 import { getLanguageCentre, getLanguageCentreIndex } from "@/lib/content";
+import { editorial } from "@/lib/editorial";
+import { afterHeading, h2 } from "@/components/home/ui";
+import { wrap } from "@/components/marketing-ui";
 import { InstitutionDetail } from "@/components/institution-detail";
 
 export function generateStaticParams() {
@@ -40,13 +42,13 @@ export default async function LanguageCentrePage({
 
   return (
     <InstitutionDetail
+      type={editorial(locale)}
       backHref="/language-centres"
       backLabel={t("backToList")}
       coverPhoto={image}
       avatarUrl={image}
       avatarAlt={name}
       avatarFallback={name.slice(0, 2).toUpperCase()}
-      avatarFit="contain"
       badgeLabel={category}
       title={name}
       meta={[
@@ -57,10 +59,10 @@ export default async function LanguageCentrePage({
       ]}
       applyLabel={t("applyLabel")}
       stats={[
-        { icon: GraduationCap, value: centre.course_count ?? (courses.length || "—"), label: t("courses") },
-        { icon: Users, value: centre.student_count ?? "—", label: t("students") },
-        { icon: Wallet, value: feeRangeText ?? "—", label: t("feeRange") },
-        { icon: BadgeCheck, value: category, label: t("categoryLabel") },
+        { value: centre.course_count ?? (courses.length || "—"), label: t("courses") },
+        { value: centre.student_count ?? "—", label: t("students") },
+        { value: feeRangeText ?? "—", label: t("feeRange") },
+        { value: category, label: t("categoryLabel") },
       ]}
       aboutLabel={t("about")}
       aboutText={
@@ -84,93 +86,71 @@ export default async function LanguageCentrePage({
       galleryLabel={t("gallery")}
       galleryCaption={t("galleryCaption")}
       contentLabel={t("coursesTitle")}
-      ctaPhotoLeft={null}
-      ctaPhotoRight={null}
-      ctaBadgeLabel={tCommon("freeConsultation")}
-      ctaTitle={
-        <>
-          {t("readyToApply")}
-          <br />
-          {name}?
-        </>
-      }
+      ctaTitle={`${t("readyToApply")} ${name}?`}
       ctaPillLabel={tCommon("talkToUs")}
     >
-      {courses.length > 0 && (
-        <div className="mt-[21px] overflow-x-auto">
-          <table className="w-full min-w-[560px] border-collapse text-[14px]">
-            <thead>
-              <tr className="border-b border-black/10 text-[12px] uppercase tracking-[.08em] text-black/50">
-                <th className="py-[10px] text-start font-bold">{t("course")}</th>
-                <th className="py-[10px] text-start font-bold">{t("duration")}</th>
-                <th className="py-[10px] text-start font-bold">{t("feeMyr")}</th>
-                <th className="py-[10px] text-start font-bold">{t("feeUsd")}</th>
-              </tr>
-            </thead>
-            <tbody>
-              {courses.map((c, i) => (
-                <tr className="border-b border-black/5 last:border-0" key={`${c.name ?? i}-${i}`}>
-                  <td className="py-[12px] pe-[12px]">
-                    <span className="font-semibold">
-                      {locale === "ar" ? c.name_ar || c.name : c.name}
-                    </span>
-                    {c.type && <span className="mt-[2px] block text-[12px] text-black/50">{c.type}</span>}
-                  </td>
-                  <td className="py-[12px] pe-[12px] whitespace-nowrap">{c.duration ?? "—"}</td>
-                  <td className="py-[12px] pe-[12px] whitespace-nowrap font-semibold">
-                    {money(c.fee_myr, "MYR")}
-                  </td>
-                  <td className="py-[12px] whitespace-nowrap text-black/60">{money(c.fee_usd, "USD")}</td>
+      <div className={`${wrap} ${afterHeading} pb-4`}>
+        {courses.length > 0 && (
+          <div className="overflow-x-auto rounded-[24px] bg-[#f4f4f2] p-2">
+            <table className="w-full min-w-[560px] border-separate border-spacing-0 text-[15px]">
+              <thead>
+                <tr>
+                  {[t("course"), t("duration"), t("feeMyr"), t("feeUsd")].map((label) => (
+                    <th key={label} className="bg-brand px-5 py-4 text-start font-medium text-white first:rounded-s-[16px] last:rounded-e-[16px]">{label}</th>
+                  ))}
                 </tr>
+              </thead>
+              <tbody>
+                {courses.map((c, i) => (
+                  <tr className="even:bg-white" key={`${c.name ?? i}-${i}`}>
+                    <td className="px-5 py-4 first:rounded-s-[16px]">
+                      <span className="font-medium">{locale === "ar" ? c.name_ar || c.name : c.name}</span>
+                      {c.type && <span className="mt-1 block text-[13px] text-black/50">{c.type}</span>}
+                    </td>
+                    <td className="whitespace-nowrap px-5 py-4">{c.duration ?? "—"}</td>
+                    <td className="whitespace-nowrap px-5 py-4 font-medium">{money(c.fee_myr, "MYR")}</td>
+                    <td className="whitespace-nowrap px-5 py-4 text-black/60 last:rounded-e-[16px]">{money(c.fee_usd, "USD")}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+
+        {offers.length > 0 && (
+          <div className="mt-16">
+            <h3 className={`${editorial(locale).title} ${h2} text-center`}>{t("offersTitle")}</h3>
+            <ul className="mt-10 grid gap-3 sm:grid-cols-2">
+              {offers.map((o, i) => (
+                <li className="flex items-center justify-between gap-4 rounded-[20px] bg-[#f4f4f2] px-6 py-5" key={`${o.label ?? i}-${i}`}>
+                  <span className="text-[15px] font-medium">{o.label}</span>
+                  <span className="whitespace-nowrap text-[15px] font-semibold text-brand">{money(o.price_myr ?? o.price, o.price_myr != null ? "MYR" : o.currency)}</span>
+                </li>
               ))}
-            </tbody>
-          </table>
-        </div>
-      )}
+            </ul>
+          </div>
+        )}
 
-      {offers.length > 0 && (
-        <div className="mt-[26px]">
-          <h2 className="text-[21px] font-bold tracking-[-.03em]">{t("offersTitle")}</h2>
-          <ul className="mt-[12px] grid gap-[10px] sm:grid-cols-2">
-            {offers.map((o, i) => (
-              <li
-                className="flex items-center justify-between gap-[12px] border border-black/10 bg-[#f5efeb] px-[16px] py-[12px]"
-                key={`${o.label ?? i}-${i}`}
-              >
-                <span className="text-[14px] font-semibold">{o.label}</span>
-                <span className="whitespace-nowrap text-[14px] font-bold text-[#1f3f77]">
-                  {money(o.price_myr ?? o.price, o.price_myr != null ? "MYR" : o.currency)}
-                </span>
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
-
-      {(centre.inclusions?.length || centre.exclusions?.length) ? (
-        <div className="mt-[26px] grid gap-[21px] sm:grid-cols-2">
-          {centre.inclusions?.length ? (
-            <div className="border border-black/10 p-[21px]">
-              <h3 className="text-[15px] font-bold">{t("included")}</h3>
-              <ul className="mt-[10px] space-y-[8px] text-[14px] text-black/65">
-                {centre.inclusions.map((inc) => (
-                  <li key={inc}>{inc}</li>
-                ))}
-              </ul>
-            </div>
-          ) : null}
-          {centre.exclusions?.length ? (
-            <div className="border border-black/10 p-[21px]">
-              <h3 className="text-[15px] font-bold">{t("notIncluded")}</h3>
-              <ul className="mt-[10px] space-y-[8px] text-[14px] text-black/65">
-                {centre.exclusions.map((exc) => (
-                  <li key={exc}>{exc}</li>
-                ))}
-              </ul>
-            </div>
-          ) : null}
-        </div>
-      ) : null}
+        {centre.inclusions?.length || centre.exclusions?.length ? (
+          <div className="mt-10 grid gap-5 sm:grid-cols-2">
+            {[
+              { title: t("included"), items: centre.inclusions },
+              { title: t("notIncluded"), items: centre.exclusions },
+            ].map((list) =>
+              list.items?.length ? (
+                <div key={list.title} className="rounded-[24px] bg-[#f4f4f2] p-8">
+                  <h3 className={`${editorial(locale).title} text-[24px]`}>{list.title}</h3>
+                  <ul className="mt-5 space-y-3 text-[15px] leading-relaxed text-black/65">
+                    {list.items.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
+                </div>
+              ) : null
+            )}
+          </div>
+        ) : null}
+      </div>
     </InstitutionDetail>
   );
 }

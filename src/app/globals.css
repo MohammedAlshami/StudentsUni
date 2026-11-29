@@ -2,6 +2,14 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 
+/* Site colours. Change the blue here; use bg-brand, text-brand, text-ink.
+   (public/*.svg, the app icons, offline.html and manifest.ts hold literal copies.) */
+@theme {
+  --color-brand: #006ddd;
+  --color-brand-dark: #0057b0;
+  --color-ink: #111827;
+}
+
 @theme inline {
   --font-sans: var(--font-shubbak), "Noto Sans SC", ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-geist-mono);

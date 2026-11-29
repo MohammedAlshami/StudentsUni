@@ -1,11 +1,12 @@
+import { Check } from "lucide-react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { FileText, GraduationCap, LifeBuoy, ListChecks, MessagesSquare, Plane } from "lucide-react";
-import { wrap, Label, Heading, Pill } from "@/components/marketing-ui";
+import { afterHeading, Button, ClosingBlock, h2, section, surface, TallPhoto } from "@/components/home/ui";
+import { wrap } from "@/components/marketing-ui";
 import { routing } from "@/i18n/routing";
+import { editorial } from "@/lib/editorial";
 
-const HERO_IMG = "https://pub-9f312be7e4a94c53b384bfcf5701085e.r2.dev/studentsuni/images/blog/1521737711867-e3b97375f902.jpg";
-
-const SERVICE_ICONS = [MessagesSquare, ListChecks, FileText, Plane, GraduationCap, LifeBuoy];
+// Stock photos (Unsplash), decorative only.
+const PHOTOS = ["photo-1573325431041-d3e7d5d67139", "photo-1526781480235-d79b4866aa9c"];
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -15,90 +16,66 @@ export default async function ServicesPage({ params }: { params: Promise<{ local
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations("services");
-  const tNav = await getTranslations("nav");
+  const type = editorial(locale);
   const services = t.raw("items") as Array<{ title: string; description: string; steps: string[] }>;
-  const processSteps = t.raw("process.steps") as Array<{ title: string; desc: string }>;
+  const process = t.raw("process.steps") as Array<{ title: string; desc: string }>;
 
   return (
-    <div className="bg-white font-sans text-[#222837]">
-      {/* Hero */}
-      <div
-        className="flex h-[620px] items-center bg-cover bg-center text-white"
-        style={{
-          backgroundImage: `linear-gradient(90deg,rgba(0,0,0,.82),rgba(0,0,0,.42)),url(${HERO_IMG})`,
-        }}
-      >
-        <div className={wrap}>
-          <Label>{tNav("howWeHelp")}</Label>
-          <h1 className="max-w-[874px] text-[55px] font-bold leading-[.9] tracking-[-.07em] md:text-[73px]">
-            {t("header.title")}
-          </h1>
-          <p className="mt-[26px] max-w-[582px] text-[18px] leading-relaxed text-white/80">
-            {t("header.subtitle")}
-          </p>
-        </div>
-      </div>
-
-      {/* Services grid */}
-      <section className="py-[62px] md:py-[83px]">
-        <div className={wrap}>
-          <div className="grid gap-[26px] md:grid-cols-2 lg:grid-cols-3">
-            {services.map((service, i) => {
-              const Icon = SERVICE_ICONS[i] ?? MessagesSquare;
-              return (
-                <div
-                  key={service.title}
-                  className="group flex flex-col border border-black/10 bg-white p-[26px] transition-colors hover:border-[#1f3f77] md:p-[32px]"
-                >
-                  <div className="flex h-[42px] w-[42px] items-center justify-center rounded-full bg-[#f5efeb] text-[#1f3f77] transition-colors group-hover:bg-[#1f3f77] group-hover:text-white">
-                    <Icon size={22} />
-                  </div>
-                  <h2 className="mt-[21px] text-[19px] font-bold tracking-[-.02em]">{service.title}</h2>
-                  <p className="mt-[10px] text-[14px] leading-relaxed text-black/60">{service.description}</p>
-                  <ol className="mt-[21px] space-y-[8px] border-t border-black/5 pt-[16px]">
-                    {service.steps.map((step, j) => (
-                      <li key={step} className="flex items-start gap-[10px] text-[13px] text-black/60">
-                        <span className="flex h-[20px] w-[20px] shrink-0 items-center justify-center rounded-full bg-[#f5efeb] text-[11px] font-bold text-[#1f3f77]">
-                          {j + 1}
-                        </span>
-                        {step}
-                      </li>
-                    ))}
-                  </ol>
-                </div>
-              );
-            })}
+    <div className={`${type.body} bg-white font-sans text-ink`}>
+      <section className="pb-[88px] pt-[140px] md:pb-[144px] md:pt-[184px]">
+        <div className={`${wrap} grid items-center gap-16 lg:grid-cols-2 lg:gap-24`}>
+          <div>
+            <h1 className={`${type.title} text-[52px] leading-[1.05] md:text-[88px]`}>{t("header.title")}</h1>
+            <p className="mt-8 max-w-[460px] text-[17px] leading-[1.75] text-black/60 md:text-[18px]">{t("header.subtitle")}</p>
+            <div className="mt-10">
+              <Button href="/contact">{t("cta.button")}</Button>
+            </div>
           </div>
-        </div>
-      </section>
-
-      {/* Process */}
-      <section className="bg-[#1f3f77] py-[62px] text-white">
-        <div className={wrap}>
-          <Heading className="text-center text-[29px] md:text-[36px]">{t("process.title")}</Heading>
-          <div className="mt-[42px] grid grid-cols-1 gap-[26px] sm:grid-cols-2 md:grid-cols-4">
-            {processSteps.map((item, i) => (
-              <div key={item.title} className="border-t border-white/30 pt-[21px]">
-                <span className="flex h-[42px] w-[42px] items-center justify-center rounded-full bg-white/10 text-[16px] font-bold">
-                  {i + 1}
-                </span>
-                <p className="mt-[16px] text-[17px] font-bold">{item.title}</p>
-                <p className="mt-[6px] text-[14px] leading-relaxed text-white/70">{item.desc}</p>
-              </div>
+          <div className="grid grid-cols-2 items-start gap-3 pb-10 md:gap-6" aria-hidden>
+            {PHOTOS.map((id, i) => (
+              <TallPhoto key={id} id={id} className={i ? "translate-y-10" : ""} />
             ))}
           </div>
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="bg-[#f5efeb] py-[83px]">
-        <div className={`${wrap} text-center`}>
-          <Heading className="text-[29px] md:text-[36px]">{t("cta.text")}</Heading>
-          <div className="mt-[26px]">
-            <Pill>{t("cta.button")}</Pill>
-          </div>
+      <section className={`${section} ${surface}`}>
+        <div className={`${wrap} grid gap-5 md:grid-cols-2 md:gap-6 lg:grid-cols-3`}>
+          {services.map((service) => (
+            <article key={service.title} className="flex flex-col rounded-[24px] bg-white p-8 md:p-10">
+              <h2 className={`${type.title} text-[28px] leading-tight`}>{service.title}</h2>
+              <p className="mb-10 mt-5 text-[15px] leading-[1.8] text-black/60">{service.description}</p>
+              <ol className="mt-auto space-y-4">
+                {service.steps.map((step) => (
+                  <li key={step} className="flex items-center gap-3.5 text-[15px] font-medium">
+                    <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-brand text-white">
+                      <Check size={14} aria-hidden />
+                    </span>
+                    {step}
+                  </li>
+                ))}
+              </ol>
+            </article>
+          ))}
         </div>
       </section>
+
+      <section className={`${section} bg-brand text-white`}>
+        <div className={wrap}>
+          <h2 className={`${type.title} ${h2} text-center`}>{t("process.title")}</h2>
+          <ol className={`${afterHeading} grid gap-12 text-center sm:grid-cols-2 lg:grid-cols-4 lg:gap-8`}>
+            {process.map((step, i) => (
+              <li key={step.title}>
+                <span className={`${type.title} mx-auto grid h-20 w-20 place-items-center rounded-full bg-white text-[32px] text-brand`}>{i + 1}</span>
+                <h3 className={`${type.title} mt-8 text-[26px]`}>{step.title}</h3>
+                <p className="mx-auto mt-3 max-w-[240px] text-[15px] leading-[1.75] text-white/75">{step.desc}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      <ClosingBlock className={type.title} title={t("cta.text")} button={t("cta.button")} />
     </div>
   );
 }

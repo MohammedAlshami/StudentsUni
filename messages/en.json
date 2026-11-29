@@ -14,7 +14,7 @@
     "counsellors": "Malaysia2Study counsellors",
     "counsellorsSubtext": "Here from search to registration",
     "contact": "Contact",
-    "copyright": "COPYRIGHT © MALAYSIA2STUDY — 2026"
+    "copyright": "COPYRIGHT © MALAYSIA2STUDY — 2007–2026"
   },
   "common": {
     "talkToUs": "Talk to us",
@@ -31,12 +31,14 @@
   },
   "home": {
     "hero": {
-      "titleLine1": "Find your place at a",
-      "titleLine2": "Malaysian university.",
-      "subtitle": "Compare programmes, check entry requirements, and get free guidance from application to registration.",
-      "searchPlaceholder": "Search universities or programmes",
-      "searchButton": "Search",
-      "marquee": "Your pathway to higher education in Malaysia."
+      "titleLine1": "Study in",
+      "titleLine2": "Malaysia!",
+      "subtitle": "We help you find the right university, compare programmes, and take the next step with confidence.",
+      "universitiesLabel": "Universities",
+      "tag": "Based on your needs",
+      "getStarted": "Get Started",
+      "seeUniversities": "See universities",
+      "howWeHelp": "How we help"
     },
     "featured": {
       "label": "Featured universities",
@@ -108,6 +110,7 @@
       }
     },
     "englishInstitutes": {
+      "viewAll": "All centres",
       "label": "English language institutes",
       "category": "English Language Centre",
       "titleLine1": "Start with the right",
@@ -463,6 +466,10 @@
     }
   },
   "blogPage": {
+    "faqTitle": "Frequently asked questions",
+    "relatedTitle": "Related articles",
+    "guidanceTitle": "Need personal guidance?",
+    "guidanceBody": "Get free, one-on-one consultation matched to your grades, budget, and goals.",
     "hero": {
       "label": "Malaysia2Study Blog",
       "titleLine1": "Guides for your",
@@ -505,13 +512,17 @@
     }
   },
   "filters": {
+    "searchButton": "Search",
+    "universityCount": "{count, plural, one {# university} other {# universities}}",
+    "perYear": "{range} per year",
+    "readTime": "{min} min read",
     "searchFilter": "Search & filter",
     "matchCount": "{filtered} of {total} match",
     "showingUniversities": "Showing {from}–{to} of {total} universities",
     "showingProgrammes": "Showing {from}–{to} of {total} programmes",
     "programmesSuffix": "programmes",
     "searchPlaceholderUniversities": "Search by name or abbreviation...",
-    "searchPlaceholderProgrammes": "Search by programme, university, or field...",
+    "searchPlaceholderProgrammes": "Search by programme or field...",
     "noResultsUniversities": "No universities match your search.",
     "noResultsProgrammes": "No programmes match your search.",
     "noResultsArticles": "No articles match your search.",

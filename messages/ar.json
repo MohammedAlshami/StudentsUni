@@ -14,7 +14,7 @@
     "counsellors": "مستشارو Malaysia2Study",
     "counsellorsSubtext": "معك من البحث حتى التسجيل",
     "contact": "تواصل معنا",
-    "copyright": "جميع الحقوق محفوظة © MALAYSIA2STUDY — 2026"
+    "copyright": "جميع الحقوق محفوظة © MALAYSIA2STUDY — 2007–2026"
   },
   "common": {
     "talkToUs": "تحدث معنا",
@@ -31,12 +31,14 @@
   },
   "home": {
     "hero": {
-      "titleLine1": "اعثر على مكانك في",
-      "titleLine2": "جامعة ماليزية.",
-      "subtitle": "قارن بين البرامج الدراسية، اطّلع على شروط القبول، واحصل على إرشاد مجاني من التقديم وحتى التسجيل.",
-      "searchPlaceholder": "ابحث عن جامعات أو برامج",
-      "searchButton": "بحث",
-      "marquee": "طريقك نحو التعليم العالي في ماليزيا."
+      "titleLine1": "ادرس في",
+      "titleLine2": "ماليزيا!",
+      "subtitle": "نساعدك على إيجاد الجامعة المناسبة، ومقارنة البرامج، واتخاذ خطوتك التالية بثقة.",
+      "universitiesLabel": "جامعة",
+      "tag": "حسب احتياجاتك",
+      "getStarted": "ابدأ الآن",
+      "seeUniversities": "عرض الجامعات",
+      "howWeHelp": "كيف نساعدك"
     },
     "featured": {
       "label": "جامعات مميزة",
@@ -108,6 +110,7 @@
       }
     },
     "englishInstitutes": {
+      "viewAll": "جميع المعاهد",
       "label": "معاهد اللغة الإنجليزية",
       "category": "معهد لغة إنجليزية",
       "titleLine1": "ابدأ من المستوى",
@@ -463,6 +466,10 @@
     }
   },
   "blogPage": {
+    "faqTitle": "الأسئلة الشائعة",
+    "relatedTitle": "مقالات ذات صلة",
+    "guidanceTitle": "هل تحتاج إلى إرشاد شخصي؟",
+    "guidanceBody": "احصل على استشارة فردية مجانية تناسب درجاتك وميزانيتك وأهدافك.",
     "hero": {
       "label": "مدونة Malaysia2Study",
       "titleLine1": "أدلة تساعدك في",
@@ -505,13 +512,17 @@
     }
   },
   "filters": {
+    "searchButton": "بحث",
+    "universityCount": "عدد الجامعات: {count}",
+    "perYear": "{range} سنوياً",
+    "readTime": "قراءة {min} دقائق",
     "searchFilter": "بحث وتصفية",
     "matchCount": "{filtered} من {total} نتيجة",
     "showingUniversities": "عرض {from}–{to} من {total} جامعة",
     "showingProgrammes": "عرض {from}–{to} من {total} برنامج",
     "programmesSuffix": "برنامج",
     "searchPlaceholderUniversities": "ابحث بالاسم أو الاختصار...",
-    "searchPlaceholderProgrammes": "ابحث بالبرنامج أو الجامعة أو المجال...",
+    "searchPlaceholderProgrammes": "ابحث باسم البرنامج أو المجال...",
     "noResultsUniversities": "لا توجد جامعات مطابقة لبحثك.",
     "noResultsProgrammes": "لا توجد برامج مطابقة لبحثك.",
     "noResultsArticles": "لا توجد مقالات مطابقة لبحثك.",

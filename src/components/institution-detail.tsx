@@ -1,7 +1,9 @@
 import type { ReactNode } from "react";
+import { ArrowLeft, ArrowUpRight, type LucideIcon } from "lucide-react";
+import { afterHeading, Button, ClosingBlock, h2, section, surface } from "@/components/home/ui";
+import { wrap } from "@/components/marketing-ui";
 import { Link } from "@/i18n/navigation";
-import { ArrowLeft, ArrowUpRight, Globe, type LucideIcon } from "lucide-react";
-import { wrap, Pic, Label, Heading, Pill } from "@/components/marketing-ui";
+import type { editorial } from "@/lib/editorial";
 
 /**
  * Shared detail-page shell used by both institution types
@@ -13,18 +15,18 @@ import { wrap, Pic, Label, Heading, Pill } from "@/components/marketing-ui";
  */
 
 export type DetailStat = {
-  icon: LucideIcon;
   value: ReactNode;
   label: string;
 };
 
 export type DetailMetaItem = {
   icon?: LucideIcon;
-  text: ReactNode;
+  text: string;
   href?: string;
 };
 
 export type InstitutionDetailProps = {
+  type: ReturnType<typeof editorial>;
   // header
   backHref: string;
   backLabel: string;
@@ -32,10 +34,8 @@ export type InstitutionDetailProps = {
   avatarUrl: string | null;
   avatarAlt: string;
   avatarFallback: string;
-  /** logos render contained so they aren't cropped by the circular mask */
-  avatarFit?: "cover" | "contain";
   badgeLabel: string;
-  title: ReactNode;
+  title: string;
   abbr?: string;
   meta: DetailMetaItem[];
   applyLabel: string;
@@ -49,193 +49,109 @@ export type InstitutionDetailProps = {
   gallery: string[];
   galleryLabel: string;
   galleryCaption: string;
-  // main content slot (programs explorer, courses table, …)
+  // main content (programmes explorer, courses table, …); lays out its own width
   contentLabel: string;
   children: ReactNode;
-  // CTA band
-  ctaPhotoLeft: string | null;
-  ctaPhotoRight: string | null;
-  ctaBadgeLabel: string;
-  ctaTitle: ReactNode;
+  // closing invitation
+  ctaTitle: string;
   ctaPillLabel: string;
 };
 
-export function InstitutionDetail(props: InstitutionDetailProps) {
-  const {
-    backHref,
-    backLabel,
-    coverPhoto,
-    avatarUrl,
-    avatarAlt,
-    avatarFallback,
-    avatarFit = "cover",
-    badgeLabel,
-    title,
-    abbr,
-    meta,
-    applyLabel,
-    stats,
-    aboutLabel,
-    aboutText,
-    sourcesNote,
-    gallery,
-    galleryLabel,
-    galleryCaption,
-    contentLabel,
-    children,
-    ctaPhotoLeft,
-    ctaPhotoRight,
-    ctaBadgeLabel,
-    ctaTitle,
-    ctaPillLabel,
-  } = props;
+const chip = "inline-flex items-center gap-2 rounded-full bg-[#f4f4f2] px-5 py-3 text-[14px] font-medium";
 
-  const ctaHasPhotos = Boolean(ctaPhotoLeft && ctaPhotoRight);
+export function InstitutionDetail(props: InstitutionDetailProps) {
+  const { type, coverPhoto, avatarUrl, avatarAlt, stats, gallery, meta } = props;
+  // The cover is already shown at the top, so the gallery holds the others.
+  const photos = gallery.filter((url) => url !== coverPhoto);
 
   return (
-    <div className="bg-white font-sans text-[#222837]">
-      {/* Header */}
-      <div
-        className="relative bg-[#1f3f77] bg-cover bg-center text-white"
-        style={
-          coverPhoto
-            ? { backgroundImage: `linear-gradient(90deg,rgba(0,0,0,.82),rgba(0,0,0,.55)),url(${coverPhoto})` }
-            : undefined
-        }
-      >
-        <div className={`${wrap} pt-[155px] pb-[86px]`}>
-          <Link
-            href={backHref}
-            className="inline-flex items-center gap-[6px] text-[15px] text-white/70 hover:text-white hover:underline"
-          >
-            <ArrowLeft size={16} className="rtl:rotate-180" /> {backLabel}
-          </Link>
-          <div className="mt-[26px] flex flex-col gap-[26px] md:flex-row md:items-center">
-            <div className="flex h-[104px] w-[104px] shrink-0 items-center justify-center overflow-hidden rounded-full bg-white">
-              {avatarUrl ? (
-                <img
-                  src={avatarUrl}
-                  alt={avatarAlt}
-                  className={
-                    avatarFit === "contain"
-                      ? "h-[70%] w-[70%] object-contain"
-                      : "h-full w-full object-cover"
-                  }
-                />
-              ) : (
-                <span className="text-[25px] font-bold text-[#1f3f77]">{avatarFallback}</span>
-              )}
-            </div>
-            <div className="flex-1">
-              <Label>{badgeLabel}</Label>
-              <h1 className="text-[36px] font-bold leading-[.98] tracking-[-.04em] md:text-[42px]">
-                {title}
-                {abbr && <span className="ms-[11px] text-[18px] font-normal text-white/50">({abbr})</span>}
-              </h1>
-              {meta.length > 0 && (
-                <div className="mt-[16px] flex flex-wrap items-center gap-[21px] text-[15px] text-white/70">
-                  {meta.map((item, i) =>
-                    item.href ? (
-                      <a
-                        key={i}
-                        href={item.href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-[6px] underline hover:text-white"
-                      >
-                        <Globe size={14} /> {item.text}
-                      </a>
-                    ) : (
-                      <span key={i} className="flex items-center gap-[6px]">
-                        {item.icon ? <item.icon size={14} /> : null}
-                        {item.text}
-                      </span>
-                    )
-                  )}
-                </div>
-              )}
-            </div>
-            <Pill white>{applyLabel}</Pill>
-          </div>
+    <div className={`${type.body} bg-white font-sans text-ink`}>
+      {/* The back button sits at the start of the page, in line with the logo. */}
+      <div className={`${wrap} pt-[112px] md:pt-[128px]`}>
+        <Link href={props.backHref} className={`${chip} transition-colors hover:bg-[#e8e8e5]`}>
+          <ArrowLeft size={16} className="rtl:rotate-180" /> {props.backLabel}
+        </Link>
+      </div>
+
+      <header className={`${wrap} pt-10 text-center md:pt-12`}>
+        <div className="flex flex-col items-center">
+          {avatarUrl && avatarUrl !== coverPhoto ? (
+            <img src={avatarUrl} alt="" className="h-24 w-auto max-w-[220px] object-contain" />
+          ) : !avatarUrl ? (
+            <span className="grid h-24 min-w-24 place-items-center rounded-[24px] bg-brand px-4 text-[24px] font-semibold text-white">{props.avatarFallback}</span>
+          ) : null}
+          <p className="mt-8 text-[15px] font-medium text-brand">{props.badgeLabel}</p>
+          <h1 className={`${type.title} mt-5 max-w-[900px] text-balance text-[40px] leading-[1.12] md:text-[64px]`}>{props.title}</h1>
+          {props.abbr && <p className="mt-4 text-[16px] text-black/50">{props.abbr}</p>}
         </div>
-      </div>
 
-      {/* Quick facts */}
-      <div className={`${wrap} pt-[26px]`}>
-        <div className="grid grid-cols-2 gap-[21px] rounded-[28px] border border-black/10 bg-[#f5efeb] px-[26px] py-[26px] sm:grid-cols-4 sm:rounded-full">
-          {stats.map((stat, i) => (
-            <div className="flex items-center gap-[10px]" key={i}>
-              <stat.icon size={20} className="shrink-0 text-[#1f3f77]" />
-              <div>
-                <p className="text-[16px] font-bold leading-none">{stat.value}</p>
-                <p className="mt-[4px] text-[12px] text-black/55">{stat.label}</p>
-              </div>
-            </div>
-          ))}
-        </div>
-      </div>
-
-      {/* About */}
-      <div className={`${wrap} py-[42px]`}>
-        <Label>{aboutLabel}</Label>
-        <p className="max-w-[750px] text-[16px] leading-relaxed text-black/70">{aboutText}</p>
-        {sourcesNote && <p className="mt-[10px] text-[12px] text-black/40">{sourcesNote}</p>}
-      </div>
-
-      {/* Gallery */}
-      {gallery.length > 0 && (
-        <div className={`${wrap} pb-[42px]`}>
-          <Label>{galleryLabel}</Label>
-          {gallery.length >= 3 ? (
-            <div className="grid grid-cols-2 gap-[10px] md:grid-cols-[1.45fr_1fr] md:grid-rows-2">
-              <img
-                src={gallery[0]}
-                alt={avatarAlt}
-                className="row-span-2 h-[220px] w-full object-cover md:h-full"
-              />
-              <img src={gallery[1]} alt={avatarAlt} className="h-[105px] w-full object-cover md:h-full" />
-              <img src={gallery[2]} alt={avatarAlt} className="h-[105px] w-full object-cover md:h-full" />
-            </div>
-          ) : (
-            <div className={`grid gap-[10px] ${gallery.length === 2 ? "grid-cols-2" : "grid-cols-1"}`}>
-              {gallery.map((url) => (
-                <img key={url} src={url} alt={avatarAlt} className="h-[220px] w-full object-cover" />
-              ))}
-            </div>
+        <div className="mt-8 flex flex-wrap items-center justify-center gap-2.5">
+          {meta.map((item) =>
+            item.href ? (
+              <a key={item.text} href={item.href} target="_blank" rel="noopener noreferrer" className={`${chip} max-w-full break-all transition-colors hover:bg-[#e8e8e5]`}>
+                {item.text} <ArrowUpRight size={15} className="shrink-0 rtl:-rotate-90" />
+              </a>
+            ) : (
+              <span key={item.text} className={chip}>
+                {item.icon ? <item.icon size={15} className="text-brand" /> : null}
+                {item.text}
+              </span>
+            )
           )}
-          <p className="mt-[10px] text-[11px] text-black/40">{galleryCaption}</p>
+        </div>
+        <div className="mt-8">
+          <Button href="/contact">{props.applyLabel}</Button>
+        </div>
+      </header>
+
+      {coverPhoto && (
+        <div className={`${wrap} mt-16 md:mt-24`}>
+          {/* Shown at its own shape, so nothing is cut off. */}
+          <img src={coverPhoto} alt={avatarAlt} className="mx-auto h-auto max-h-[720px] w-auto max-w-full rounded-[24px]" />
         </div>
       )}
 
-      {/* Main content */}
-      <div className={`${wrap} pb-[52px]`}>
-        <Label>{contentLabel}</Label>
-        {children}
-      </div>
-
-      {/* CTA */}
-      <div className="bg-white pb-[62px]">
-        <div className={wrap}>
-          <div className="mx-auto mb-[21px] grid h-[52px] w-[52px] place-items-center rounded-full border-[3px] border-[#1f3f77] text-[#1f3f77]">
-            <ArrowUpRight size={25} className="rtl:rotate-90" />
+      <dl className={`${wrap} mt-16 grid md:mt-24 grid-cols-2 gap-3 pb-[72px] md:gap-6 lg:grid-cols-4 lg:pb-[104px]`}>
+        {stats.map((stat) => (
+          <div key={stat.label} className="flex flex-col-reverse justify-end gap-3 rounded-[24px] bg-[#f4f4f2] p-6 md:p-8">
+            <dt className="text-[14px] text-black/55">{stat.label}</dt>
+            <dd className={`${type.title} text-[21px] leading-tight md:text-[30px]`}>{stat.value}</dd>
           </div>
-          <div
-            className={`grid h-[270px] items-center bg-white text-center ${
-              ctaHasPhotos ? "grid-cols-[130px_1fr_130px] md:grid-cols-[237px_1fr_231px]" : "grid-cols-1"
-            }`}
-          >
-            {ctaPhotoLeft && <Pic src={ctaPhotoLeft} className="h-[270px] w-full" />}
-            <div>
-              <Label>{ctaBadgeLabel}</Label>
-              <Heading className="text-[29px] md:text-[36px]">{ctaTitle}</Heading>
-              <div className="mt-[21px]">
-                <Pill>{ctaPillLabel}</Pill>
-              </div>
-            </div>
-            {ctaPhotoRight && <Pic src={ctaPhotoRight} className="h-[270px] w-full" />}
+        ))}
+      </dl>
+
+      <section className={`${section} ${surface}`}>
+        <div className={`${wrap} grid gap-8 lg:grid-cols-[1fr_1.6fr] lg:gap-24`}>
+          <h2 className={`${type.title} ${h2}`}>{props.aboutLabel}</h2>
+          <div>
+            <p className="text-[18px] leading-[1.85] md:text-[20px]">{props.aboutText}</p>
+            {props.sourcesNote && <p className="mt-8 text-[14px] leading-relaxed text-black/50">{props.sourcesNote}</p>}
           </div>
         </div>
-      </div>
+      </section>
+
+      {photos.length > 0 && (
+        <section className={section}>
+          <div className={wrap}>
+            <h2 className={`${type.title} ${h2}`}>{props.galleryLabel}</h2>
+            <div className={`${afterHeading} gap-6 ${photos.length > 2 ? "columns-1 sm:columns-2 lg:columns-3" : "columns-1 sm:columns-2"}`}>
+              {photos.map((url) => (
+                <img key={url} src={url} alt={avatarAlt} loading="lazy" className="mb-6 h-auto w-full break-inside-avoid rounded-[20px]" />
+              ))}
+            </div>
+            <p className="mt-2 text-[13px] text-black/50">{props.galleryCaption}</p>
+          </div>
+        </section>
+      )}
+      {/* With no extra photos, the credit for the cover still needs to show. */}
+      {photos.length === 0 && coverPhoto && gallery.length > 0 && <p className={`${wrap} pt-6 text-[13px] text-black/50`}>{props.galleryCaption}</p>}
+
+      <section className="pt-[88px] md:pt-[144px]">
+        <h2 className={`${type.title} ${h2} px-[1.3rem] text-center`}>{props.contentLabel}</h2>
+        {props.children}
+      </section>
+
+      <ClosingBlock className={type.title} title={props.ctaTitle} button={props.ctaPillLabel} />
     </div>
   );
 }

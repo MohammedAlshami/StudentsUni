@@ -1,14 +1,11 @@
-import { BadgeCheck, Globe2, HeartHandshake } from "lucide-react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { wrap, Pic, Label, Heading, Pill } from "@/components/marketing-ui";
+import { afterHeading, ClosingBlock, h2, section, surface, TallPhoto } from "@/components/home/ui";
+import { wrap } from "@/components/marketing-ui";
 import { routing } from "@/i18n/routing";
+import { editorial } from "@/lib/editorial";
 
-const HERO_IMG =
-  "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1600&q=85";
-const STORY_IMG =
-  "https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=900&q=80";
-
-const MISSION_ICONS = [BadgeCheck, Globe2, HeartHandshake];
+// Stock photos (Unsplash), decorative only.
+const PHOTOS = ["photo-1570897234456-a6d0a709574f", "photo-1741699427768-fbb97fc21425", "photo-1621376225372-c86f16f47a09", "photo-1603764377193-75b991876878"];
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -19,77 +16,55 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
   setRequestLocale(locale);
   const t = await getTranslations("about");
   const tCommon = await getTranslations("common");
-  const missionItems = t.raw("mission.items") as Array<{ title: string; desc: string }>;
+  const type = editorial(locale);
+  const mission = t.raw("mission.items") as Array<{ title: string; desc: string }>;
+
   return (
-    <div className="bg-white font-sans text-[#222837]">
-      {/* Hero */}
-      <div
-        className="flex h-[762px] items-center bg-cover bg-center text-white"
-        style={{
-          backgroundImage: `linear-gradient(90deg,rgba(0,0,0,.82),rgba(0,0,0,.42)),url(${HERO_IMG})`,
-        }}
-      >
+    <div className={`${type.body} bg-white font-sans text-ink`}>
+      <section className="pb-[88px] pt-[140px] md:pb-[144px] md:pt-[200px]">
         <div className={wrap}>
-          <Label>{t("hero.label")}</Label>
-          <h1 className="max-w-[874px] text-[55px] font-bold leading-[.9] tracking-[-.07em] md:text-[73px]">
-            {t("hero.titleLine1")}<br />{t("hero.titleLine2")}
-          </h1>
-          <p className="mt-[26px] max-w-[582px] text-[18px] leading-relaxed text-white/80">
-            {t("hero.subtitle")}
-          </p>
+          <div className="mx-auto max-w-[900px] text-center">
+            <h1 className={`${type.title} text-[48px] leading-[1.08] md:text-[80px]`}>{type.join(t("hero.titleLine1"), t("hero.titleLine2"))}</h1>
+            <p className="mx-auto mt-8 max-w-[520px] text-[16px] leading-[1.7] text-black/60 md:text-[17px]">{t("hero.subtitle")}</p>
+          </div>
+          {/* Every second photo sits lower, so the row has room to breathe. */}
+          <div className="mt-16 grid grid-cols-2 items-start gap-3 pb-10 md:mt-24 md:grid-cols-4 md:gap-6" aria-hidden>
+            {PHOTOS.map((id, i) => (
+              <TallPhoto key={id} id={id} className={i % 2 ? "translate-y-10" : ""} />
+            ))}
+          </div>
         </div>
-      </div>
+      </section>
 
-      {/* Story */}
-      <div className="py-[83px]">
-        <div className={`${wrap} grid grid-cols-1 items-center gap-[52px] md:grid-cols-2`}>
+      <section className={`${section} ${surface}`}>
+        <div className={`${wrap} grid gap-10 lg:grid-cols-[1fr_1.4fr] lg:gap-24`}>
+          <h2 className={`${type.title} ${h2}`}>{t("story.title")}</h2>
           <div>
-            <Label>{t("story.label")}</Label>
-            <Heading>{t("story.title")}</Heading>
-            <p className="mt-[21px] text-[16px] leading-relaxed text-black/60">{t("story.p1")}</p>
-            <p className="mt-[16px] text-[16px] leading-relaxed text-black/60">{t("story.p2")}</p>
-            <p className="mt-[16px] text-[16px] leading-relaxed text-black/60">{t("story.p3")}</p>
+            <p className={`${type.title} text-[24px] leading-[1.5] md:text-[30px]`}>{t("story.p1")}</p>
+            <div className="mt-10 grid gap-8 text-[16px] leading-[1.8] text-black/60 md:grid-cols-2">
+              <p>{t("story.p2")}</p>
+              <p>{t("story.p3")}</p>
+            </div>
           </div>
-          <Pic src={STORY_IMG} className="h-[420px] w-full" />
         </div>
-      </div>
+      </section>
 
-      {/* Mission */}
-      <div className="bg-[#f5efeb] py-[83px]">
+      <section className={section}>
         <div className={wrap}>
-          <div className="text-center">
-            <Label>{t("mission.label")}</Label>
-            <Heading>{t("mission.title")}</Heading>
-          </div>
-          <div className="mt-[42px] grid grid-cols-1 gap-[26px] sm:grid-cols-3">
-            {missionItems.map((item, i) => {
-              const Icon = MISSION_ICONS[i];
-              return (
-                <div key={item.title} className="border border-black/10 bg-white p-[26px] text-center">
-                  <Icon size={28} className="mx-auto text-[#1f3f77]" />
-                  <p className="mt-[16px] text-[16px] font-bold">{item.title}</p>
-                  <p className="mt-[8px] text-[13px] leading-relaxed text-black/55">{item.desc}</p>
-                </div>
-              );
-            })}
+          <h2 className={`${type.title} ${h2} text-center`}>{t("mission.title")}</h2>
+          <div className={`${afterHeading} grid gap-5 md:grid-cols-3 md:gap-6`}>
+            {mission.map((item, i) => (
+              <div key={item.title} className="flex flex-col rounded-[24px] bg-[#f4f4f2] p-8 md:min-h-[300px] md:p-10">
+                <span className={`${type.title} text-[52px] leading-none text-brand`}>{i + 1}</span>
+                <h3 className={`${type.title} mt-12 text-[30px] leading-tight md:mt-auto`}>{item.title}</h3>
+                <p className="mt-4 text-[16px] leading-[1.75] text-black/60">{item.desc}</p>
+              </div>
+            ))}
           </div>
         </div>
-      </div>
+      </section>
 
-      {/* Contact */}
-      <div className="bg-[#f5efeb] py-[83px]">
-        <div className={`${wrap} text-center`}>
-          <Label>{t("cta.label")}</Label>
-          <Heading>
-            {t("cta.titleLine1")}
-            <br />
-            {t("cta.titleLine2")}
-          </Heading>
-          <div className="mt-[26px]">
-            <Pill href="/contact">{tCommon("talkToUs")}</Pill>
-          </div>
-        </div>
-      </div>
+      <ClosingBlock className={type.title} title={type.join(t("cta.titleLine1"), t("cta.titleLine2"))} button={tCommon("talkToUs")} />
     </div>
   );
 }

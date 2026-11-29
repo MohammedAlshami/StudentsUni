@@ -33,8 +33,8 @@ export function LanguageSwitcher({ variant = "dark" }: { variant?: "dark" | "lig
         aria-expanded={open}
         className={
           isLight
-            ? "flex items-center gap-[6px] rounded-full border border-black/15 px-[14px] py-[8px] text-[13px] font-semibold text-[#222837]"
-            : "flex items-center gap-[6px] rounded-full border border-white/25 px-[14px] py-[8px] text-[13px] font-semibold text-white"
+            ? "flex items-center gap-[6px] rounded-full bg-[#f4f4f2] px-[14px] py-[9px] text-[13px] font-semibold text-ink"
+            : "flex items-center gap-[6px] rounded-full bg-brand-dark px-[14px] py-[9px] text-[13px] font-semibold text-white"
         }
       >
         <Globe size={14} />
@@ -43,7 +43,7 @@ export function LanguageSwitcher({ variant = "dark" }: { variant?: "dark" | "lig
       </button>
       {open && (
         <div
-          className="absolute end-0 top-[calc(100%+8px)] z-30 min-w-[140px] overflow-hidden rounded-[14px] border border-black/10 bg-white text-[#222837] shadow-[0_16px_40px_rgba(0,0,0,.15)]"
+          className="absolute end-0 top-[calc(100%+8px)] z-30 min-w-[140px] overflow-hidden rounded-[14px] bg-white text-ink shadow-[0_16px_40px_rgba(0,0,0,.15)]"
           role="menu"
         >
           {locales.map((l) => (
@@ -53,8 +53,8 @@ export function LanguageSwitcher({ variant = "dark" }: { variant?: "dark" | "lig
               href={{ pathname, params } as any}
               locale={l}
               onClick={() => setOpen(false)}
-              className={`block px-[16px] py-[11px] text-[13px] font-semibold hover:bg-[#f5efeb] ${
-                l === locale ? "bg-[#f5efeb] text-[#1f3f77]" : ""
+              className={`block px-[16px] py-[11px] text-[13px] font-semibold hover:bg-[#f4f4f2] ${
+                l === locale ? "bg-[#f4f4f2] text-brand" : ""
               }`}
               role="menuitem"
             >

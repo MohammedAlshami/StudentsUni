@@ -1,24 +1,15 @@
-import { notFound } from "next/navigation";
+import { ArrowLeft } from "lucide-react";
 import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { BadgeCheck, GraduationCap, Wallet } from "lucide-react";
-import { Link } from "@/i18n/navigation";
-import { wrap, Label, Heading, Pill } from "@/components/marketing-ui";
+import { afterHeading, ClosingBlock, h2, section, surface } from "@/components/home/ui";
+import { wrap } from "@/components/marketing-ui";
 import { ProgramOfferingsTable } from "@/components/program-offerings-table";
-import { sortOfferings, type ProgramLevelGroup } from "@/lib/program-catalog";
-import { formatUsdRange } from "@/lib/fees";
+import { Link } from "@/i18n/navigation";
 import { getCatalogProgram } from "@/lib/content";
-
-const LEVEL_KEYS: Record<ProgramLevelGroup, string> = {
-  foundation: "foundation",
-  diploma: "diploma",
-  bachelor: "bachelor",
-  master: "master",
-  phd: "phd",
-  certificate: "certificate",
-  language: "language",
-  other: "other",
-};
+import { editorial } from "@/lib/editorial";
+import { formatUsdRange } from "@/lib/fees";
+import { sortOfferings } from "@/lib/program-catalog";
 
 export function generateStaticParams() {
   return []; // rendered on first visit, then cached
@@ -53,108 +44,70 @@ export default async function CanonicalProgramPage({
   const t = await getTranslations("programPage");
   const tLevels = await getTranslations("levels");
   const tCommon = await getTranslations("common");
+  const type = editorial(locale);
 
   const offerings = sortOfferings(program.offerings);
-  const levelsText = program.levels.map((g) => tLevels(LEVEL_KEYS[g] as "foundation")).join(", ");
-  const hasDescription = t.has(`descriptions.${program.slug}`);
-  const description = hasDescription
+  const levelNames = program.levels.map((level) => tLevels(level as "foundation"));
+  const description = t.has(`descriptions.${program.slug}`)
     ? t(`descriptions.${program.slug}`)
-    : t("descriptionTemplate", { title: program.title, count: program.universityCount, levels: levelsText });
+    : t("descriptionTemplate", { title: program.title, count: program.universityCount, levels: levelNames.join(", ") });
 
   const feeCurrency = offerings.find((o) => o.feeTotal || o.feePerYear)?.currency ?? "MYR";
   const perYearRange = formatUsdRange(program.feePerYearMin, program.feePerYearMax, feeCurrency);
   const totalRange = formatUsdRange(program.feeTotalMin, program.feeTotalMax, feeCurrency);
+  const stats = [
+    { value: String(program.universityCount), label: t("stats.universities") },
+    ...(perYearRange ? [{ value: perYearRange, label: t("stats.feePerYearRange") }] : []),
+    ...(totalRange ? [{ value: totalRange, label: t("stats.feeTotalRange") }] : []),
+  ];
 
   return (
-    <div className="bg-white font-sans text-[#222837]">
-      {/* Hero */}
-      <div className="flex h-[520px] items-end bg-[#1f3f77] pb-[52px] text-white">
+    <div className={`${type.body} bg-white font-sans text-ink`}>
+      <div className={`${wrap} pt-[112px] md:pt-[128px]`}>
+        <Link href="/programs" className="inline-flex items-center gap-2 rounded-full bg-[#f4f4f2] px-5 py-3 text-[14px] font-medium transition-colors hover:bg-[#e8e8e5]">
+          <ArrowLeft size={16} className="rtl:rotate-180" /> {t("backToPrograms")}
+        </Link>
+      </div>
+
+      <header className={`${wrap} pt-10 text-center md:pt-12`}>
+        {program.field && <p className="text-[15px] font-medium capitalize text-brand">{program.field}</p>}
+        <h1 className={`${type.title} mx-auto mt-5 max-w-[900px] text-balance text-[44px] leading-[1.1] md:text-[76px]`}>{program.title}</h1>
+        <p className="mt-8 text-[17px] text-black/60">{t("offeredBy", { count: program.universityCount })}</p>
+        <ul className="mx-auto mt-8 flex max-w-[760px] flex-wrap justify-center gap-2.5">
+          {levelNames.map((name) => (
+            <li key={name} className="rounded-full bg-[#f4f4f2] px-5 py-2.5 text-[14px] font-medium">{name}</li>
+          ))}
+        </ul>
+      </header>
+
+      <div className={`${wrap} py-[72px] md:py-[104px]`}>
+        <dl className="mx-auto flex max-w-[1080px] flex-col gap-3 md:flex-row md:justify-center md:gap-6">
+          {stats.map((stat) => (
+            <div key={stat.label} className="flex flex-1 flex-col-reverse justify-end gap-3 rounded-[24px] bg-[#f4f4f2] p-8 text-center">
+              <dt className="text-[14px] text-black/55">{stat.label}</dt>
+              <dd className={`${type.title} text-[28px] leading-tight md:text-[30px]`}>{stat.value}</dd>
+            </div>
+          ))}
+        </dl>
+        {(perYearRange || totalRange) && <p className="mt-5 text-center text-[13px] text-black/50">{t("stats.feeRangeNote")}</p>}
+
+        <div className="mx-auto mt-[72px] max-w-[760px] text-center md:mt-[104px]">
+          <h2 className={`${type.title} ${h2}`}>{t("aboutTitle")}</h2>
+          <p className="mt-8 text-[18px] leading-[1.85] text-black/70">{description}</p>
+        </div>
+      </div>
+
+      <section className={`${section} ${surface}`}>
         <div className={wrap}>
-          <div className="flex flex-wrap items-center gap-[6px] text-[12px] text-white/60">
-            <Link href="/programs" className="hover:underline">
-              {t("backToPrograms")}
-            </Link>
-            <span>/</span>
-            <span className="text-white/85">{program.title}</span>
-          </div>
-          <Label>{program.field ? `${program.field} · ${levelsText}` : levelsText}</Label>
-          <h1 className="max-w-[874px] text-[42px] font-bold leading-[.95] tracking-[-.06em] md:text-[62px]">
-            {program.title}
-          </h1>
-          <p className="mt-[16px] text-[16px] text-white/75">
-            {t("offeredBy", { count: program.universityCount })}
-          </p>
-        </div>
-      </div>
-
-      <div className={`${wrap} grid grid-cols-1 gap-[42px] py-[62px] lg:grid-cols-[1fr_299px]`}>
-        <div className="space-y-[42px]">
-          {/* About */}
-          <section>
-            <Heading className="text-[29px] md:text-[34px]">{t("aboutTitle")}</Heading>
-            <p className="mt-[16px] max-w-[749px] text-[17px] leading-relaxed text-black/70">{description}</p>
-          </section>
-
-          {/* Comparison */}
-          <section>
-            <h2 className="flex items-center gap-[8px] border-b border-black/10 pb-[10px] text-[21px] font-bold">
-              <Wallet size={20} className="text-[#1f3f77]" /> {t("compareTitle")}
-            </h2>
+          <h2 className={`${type.title} ${h2} text-center`}>{t("compareTitle")}</h2>
+          <div className={afterHeading}>
             <ProgramOfferingsTable offerings={offerings} />
-            <p className="mt-[10px] text-[12px] italic text-black/45">{t("feeNote")}</p>
-          </section>
+          </div>
+          <p className="mx-auto mt-8 max-w-[820px] text-center text-[13px] leading-relaxed text-black/50">{t("feeNote")}</p>
         </div>
+      </section>
 
-        {/* Sidebar */}
-        <aside className="space-y-[16px]">
-          <div className="border border-black/10 bg-[#f5efeb] p-[21px]">
-            <p className="flex items-center gap-[6px] text-[12px] font-bold uppercase tracking-[.08em] text-black/50">
-              <GraduationCap size={14} /> {t("stats.universities")}
-            </p>
-            <p className="mt-[8px] text-[25px] font-bold">{program.universityCount}</p>
-          </div>
-          {(perYearRange || totalRange) && (
-            <div className="border border-black/10 bg-[#f5efeb] p-[21px]">
-              {perYearRange && (
-                <>
-                  <p className="flex items-center gap-[6px] text-[12px] font-bold uppercase tracking-[.08em] text-black/50">
-                    <Wallet size={14} /> {t("stats.feePerYearRange")}
-                  </p>
-                  <p className="mt-[8px] text-[17px] font-bold">{perYearRange}</p>
-                  <p className="mt-[4px] text-[12px] text-black/50">{t("stats.feeRangeNote")}</p>
-                </>
-              )}
-              {totalRange && (
-                <p className={`flex items-baseline justify-between gap-[8px] ${perYearRange ? "mt-[10px] border-t border-black/10 pt-[8px]" : ""}`}>
-                  <span className="text-[12px] font-bold uppercase tracking-[.08em] text-black/50">
-                    {t("stats.feeTotalRange")}
-                  </span>
-                  <span className="text-[15px] font-bold">{totalRange}</span>
-                </p>
-              )}
-            </div>
-          )}
-          <div className="border border-black/10 bg-[#f5efeb] p-[21px]">
-            <p className="flex items-center gap-[6px] text-[12px] font-bold uppercase tracking-[.08em] text-black/50">
-              <BadgeCheck size={14} /> {t("stats.levels")}
-            </p>
-            <div className="mt-[8px] flex flex-wrap gap-[6px]">
-              {program.levels.map((g) => (
-                <span key={g} className="rounded-full bg-white px-[10px] py-[4px] text-[12px] font-semibold">
-                  {tLevels(LEVEL_KEYS[g] as "foundation")}
-                </span>
-              ))}
-            </div>
-          </div>
-          <div className="border border-black/10 bg-[#1f3f77] p-[21px] text-white">
-            <p className="text-[12px] font-bold uppercase tracking-[.08em] text-white/60">{t("needHelp")}</p>
-            <p className="mt-[8px] text-[13px] leading-relaxed text-white/80">{t("needHelpBody")}</p>
-            <div className="mt-[16px]">
-              <Pill white>{tCommon("talkToUs")}</Pill>
-            </div>
-          </div>
-        </aside>
-      </div>
+      <ClosingBlock className={type.title} title={t("needHelp")} body={t("needHelpBody")} button={tCommon("talkToUs")} />
     </div>
   );
 }

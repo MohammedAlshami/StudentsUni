@@ -79,10 +79,10 @@ export default async function ProgramDetailPage({
   const headerImage = getUniversityGallery(slug)[0];
 
   return (
-    <div className="bg-white font-sans text-[#222837]">
+    <div className="bg-white font-sans text-ink">
       {/* Header */}
       <div
-        className="bg-[#1f3f77] bg-cover bg-center text-white"
+        className="bg-brand bg-cover bg-center text-white"
         style={
           headerImage
             ? { backgroundImage: `linear-gradient(rgba(0,0,0,.78),rgba(0,0,0,.55)),url(${headerImage})` }
@@ -149,7 +149,7 @@ export default async function ProgramDetailPage({
           {/* Fees */}
           <section>
             <h2 className="flex items-center gap-[8px] border-b border-black/10 pb-[10px] text-[19px] font-bold">
-              <Wallet size={18} className="text-[#1f3f77]" /> {t("fees")}
+              <Wallet size={18} className="text-brand" /> {t("fees")}
             </h2>
             <div className="mt-[10px]">
               <Fact
@@ -170,7 +170,7 @@ export default async function ProgramDetailPage({
           {/* Requirements */}
           <section>
             <h2 className="flex items-center gap-[8px] border-b border-black/10 pb-[10px] text-[19px] font-bold">
-              <BadgeCheck size={18} className="text-[#1f3f77]" /> {t("entryRequirements")}
+              <BadgeCheck size={18} className="text-brand" /> {t("entryRequirements")}
             </h2>
             {reqs.general ? (
               <p className="mt-[16px] text-[15px] leading-relaxed text-black/75">{reqs.general}</p>
@@ -203,7 +203,7 @@ export default async function ProgramDetailPage({
             <p className="mt-[8px] text-[15px] font-semibold capitalize">{prog.confidence}</p>
           </div>
 
-          <div className="border border-black/10 bg-[#1f3f77] p-[21px] text-white">
+          <div className="border border-black/10 bg-brand p-[21px] text-white">
             <p className="text-[12px] font-bold uppercase tracking-[.08em] text-white/60">{t("needHelpApplying")}</p>
             <p className="mt-[8px] text-[13px] leading-relaxed text-white/80">
               {t("needHelpBody")}
