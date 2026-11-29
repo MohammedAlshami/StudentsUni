@@ -19,7 +19,7 @@ sys.path.insert(0, HERE)
 from normalize import best_name_match, norm, sig_tokens  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(HERE))  # project root
-DATA = os.path.join(ROOT, "public", "data")
+DATA = os.path.join(ROOT, "content")  # npm run content pull
 SCRAPE = os.path.dirname(HERE)
 
 # Manual overrides: scraped-signature (normalised substring) -> our slug.

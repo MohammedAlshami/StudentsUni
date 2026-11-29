@@ -1,8 +1,8 @@
 import { normalizeProgramsList, type UniversitySource } from "@/lib/university-detail";
 import { getUniversityStats, type UniversityStats } from "@/lib/university-stats";
 
-// Site-wide totals that need every university. They are computed from local
-// files in file mode, and precomputed at import time for the API.
+// Site-wide totals that need every university. They are computed when content
+// is pushed to the database (scripts/build-derived.ts).
 
 export const FIELD_KEYWORDS = [
   "business", "science", "engineering", "comput", "medic", "education", "design", "law",

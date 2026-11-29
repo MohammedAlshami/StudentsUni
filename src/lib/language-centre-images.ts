@@ -1,4 +1,4 @@
-import images from "../../public/data/language-centres/images.json";
+import images from "./language-centre-images.data.json";
 
 // Real cover imagery for the English language centres, served from
 // public/images/language-centres/. Photos were sourced from each centre's own

@@ -1,24 +1,17 @@
 #!/bin/sh
-# Run from your own machine: copies the API and content to the server over SSH,
-# installs, runs the tests, imports and restarts. Safe to run again.
-#   sh api/deploy/deploy.sh            code and content
-#   SKIP_IMPORT=1 sh api/deploy/deploy.sh   code only
+# Run from your own machine: copies the API code to the server over SSH,
+# installs, runs the tests and restarts. Safe to run again. Content is handled
+# separately by scripts/content.sh.
 set -eu
 host="${DEPLOY_HOST:-this-desktop}"
 repo=$(cd "$(dirname "$0")/../.." && pwd)
 remote=projects/studentsuni-api
-work=$(mktemp -d)
-trap 'rm -rf "$work"' EXIT
 
-(cd "$repo" && npm run --silent catalog >/dev/null && npm run --silent derived >"$work/derived.json")
-
-ssh "$host" "mkdir -p $remote/api $remote/content/data"
+ssh "$host" "mkdir -p $remote/api"
 rsync -a --delete --exclude __pycache__ --exclude .pytest_cache --exclude '.env' --exclude '.venv' \
   "$repo/api/" "$host:$remote/api/"
-rsync -a --delete --include='*/' --include='*.json' --exclude='*' "$repo/public/data/" "$host:$remote/content/data/"
-rsync -a "$repo/src/lib/program-catalog.data.json" "$work/derived.json" "$host:$remote/content/"
 
-ssh "$host" "SKIP_IMPORT='${SKIP_IMPORT:-}' sh -s" <<'REMOTE'
+ssh "$host" "sh -s" <<'REMOTE'
 set -eu
 cd "$HOME/projects/studentsuni-api"
 [ -d .venv ] || python3 -m venv .venv
@@ -29,10 +22,6 @@ if [ ! -f api.env ]; then
 fi
 py="$PWD/.venv/bin/python"
 (cd api && "$py" -m pytest -q -p no:cacheprovider tests)
-if [ -z "$SKIP_IMPORT" ]; then
-  (cd api && "$py" -m app.import_content --data ../content/data \
-    --catalog ../content/program-catalog.data.json --derived ../content/derived.json | grep -v '^warning:')
-fi
 mkdir -p "$HOME/.config/systemd/user"
 cp api/deploy/studentsuni-api.service api/deploy/studentsuni-backup.service api/deploy/studentsuni-backup.timer "$HOME/.config/systemd/user/"
 systemctl --user daemon-reload

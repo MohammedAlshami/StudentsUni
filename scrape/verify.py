@@ -4,7 +4,7 @@
     python3 scrape/verify.py
 
 Read-only. Safe to run while scrapers are still writing (it just reads what
-exists). Does not touch the app or public/data.
+exists). Does not touch the app or content.
 """
 from __future__ import annotations
 

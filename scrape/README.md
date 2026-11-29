@@ -2,7 +2,7 @@
 
 Source-of-truth scripts that pull structured education data from competitor /
 aggregator sites into newline-delimited JSON. **Nothing here touches the app or
-the `public/data` DB.** Consolidation into our own schema is a separate, later step.
+the `content` DB.** Consolidation into our own schema is a separate, later step.
 
 ## Layout
 
@@ -63,7 +63,7 @@ service with no university/program data.
 
 ## Mapping / merge layer (`scrape/map/`)
 
-Turns the scraped JSONL into fill-only patches against `public/data`.
+Turns the scraped JSONL into fill-only patches against `content`.
 
 | script | purpose |
 |---|---|
@@ -71,8 +71,8 @@ Turns the scraped JSONL into fill-only patches against `public/data`.
 | `match_universities.py` | maps every scraped university → one of our 96 slugs |
 | `build_university_patches.py` | priority-ordered, fill-only university fields |
 | `match_programs.py` | matches scraped programs/courses → our program files, builds fee/desc patches |
-| `build_language_centres.py` | builds the **new** `public/data/language-centres/` dataset |
-| `apply_patches.py` | applies patches to `public/data` with backups (`--dry-run` supported) |
+| `build_language_centres.py` | builds the **new** `content/language-centres/` dataset |
+| `apply_patches.py` | applies patches to `content` with backups (`--dry-run` supported) |
 
 Outputs land in `scrape/mapped/` (`university_matches.json`,
 `university_patches.json`, `program_patches.json`, `program_match_report.txt`).

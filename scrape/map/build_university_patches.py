@@ -3,7 +3,7 @@
 
 Reads the scraped records + scrape/mapped/university_matches.json and emits
 scrape/mapped/university_patches.json containing, per our slug, only the
-fields that are currently MISSING/empty in public/data/universities/<slug>/info.json.
+fields that are currently MISSING/empty in content/universities/<slug>/info.json.
 
 Priority per field is chosen by source reliability:
     abeer (structured long-form) > maiga (structured) > khutwatuk (editorial) > quickuni
@@ -19,7 +19,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 SCRAPE = os.path.dirname(HERE)
-DATA = os.path.join(ROOT, "public", "data")
+DATA = os.path.join(ROOT, "content")  # npm run content pull
 
 
 def load_jsonl(path: str) -> list[dict]:

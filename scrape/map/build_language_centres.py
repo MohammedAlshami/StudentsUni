@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a NEW additive dataset: public/data/language-centres/
+"""Build a NEW additive dataset: content/language-centres/
 
 Sources:
   maiga/centers.jsonl + maiga/courses.jsonl   (15 centres, 193 courses, fees)
@@ -7,8 +7,8 @@ Sources:
   quickuni/records.jsonl  (kind=course)       (Bright package prices)
 
 Writes:
-  public/data/language-centres/index.json
-  public/data/language-centres/<slug>.json
+  content/language-centres/index.json
+  content/language-centres/<slug>.json
 
 Nothing existing is modified. Run: python3 scrape/map/build_language_centres.py
 """
@@ -22,7 +22,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 SCRAPE = os.path.dirname(HERE)
-OUT = os.path.join(ROOT, "public", "data", "language-centres")
+OUT = os.path.join(ROOT, "content", "language-centres")
 sys.path.insert(0, HERE)
 from normalize import norm  # noqa: E402
 
@@ -188,7 +188,7 @@ def main() -> None:
         json.dump({"country": "Malaysia", "total": len(index), "centres": index}, fh,
                   ensure_ascii=False, indent=1)
 
-    print(f"wrote {len(index)} centres to public/data/language-centres/")
+    print(f"wrote {len(index)} centres to content/language-centres/")
     for i in index:
         print(f"  {i['slug']:30} courses={i['course_count']:>3} sources={i['sources']}  {i['name']}")
 

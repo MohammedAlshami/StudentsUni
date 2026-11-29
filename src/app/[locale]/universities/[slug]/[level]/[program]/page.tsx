@@ -4,10 +4,9 @@ import { BadgeCheck, Calendar, Clock, GraduationCap, ShieldCheck, Wallet } from 
 import { wrap, Label, Pill } from "@/components/marketing-ui";
 import { notFound } from "next/navigation";
 import { normalizeProgramsList, loadProgramDetail } from "@/lib/university-detail";
-import { getInstitutions, getProgramme, usingApi } from "@/lib/content";
+import { getInstitutions, getProgramme } from "@/lib/content";
 import { getUniversityGallery } from "@/lib/university-images";
 import { formatUsd } from "@/lib/fees";
-import { routing } from "@/i18n/routing";
 
 const LEVEL_LABEL_KEYS: Record<string, string> = {
   foundation: "foundation",
@@ -39,11 +38,8 @@ function Fact({ label, value }: { label: string; value: string | null | undefine
   );
 }
 
-export async function generateStaticParams() {
-  if (usingApi) return []; // rendered on first visit, then cached
-  const { listProgrammeParams } = await import("@/lib/content/files");
-  const params = listProgrammeParams();
-  return routing.locales.flatMap((locale) => params.map((p) => ({ locale, ...p })));
+export function generateStaticParams() {
+  return []; // rendered on first visit, then cached
 }
 
 export default async function ProgramDetailPage({

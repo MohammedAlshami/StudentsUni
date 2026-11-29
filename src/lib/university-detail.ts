@@ -1,5 +1,4 @@
-// Pure normalisation of university documents. The documents come from
-// src/lib/content (local JSON files or the content API).
+// Pure normalisation of university documents from the content API.
 
 export type UniversitySource = {
   slug: string;

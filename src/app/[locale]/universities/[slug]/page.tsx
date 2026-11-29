@@ -7,9 +7,8 @@ import { detectLevels, getProgramsByLevel } from "@/lib/university-detail";
 import { UniversityProgramsExplorer } from "@/components/university-programs-explorer";
 import { InstitutionDetail } from "@/components/institution-detail";
 import { institutionTypeLabel } from "@/components/marketing-ui";
-import { routing } from "@/i18n/routing";
 import { notFound } from "next/navigation";
-import { getInstitutions, getUniversity, usingApi } from "@/lib/content";
+import { getInstitutions, getUniversity } from "@/lib/content";
 
 const LEVEL_LABEL_KEYS: Record<string, string> = {
   foundation: "foundation",
@@ -33,10 +32,8 @@ type Info = {
   sources?: Array<{ url: string; publisher: string; fetched_at: string }>;
 };
 
-export async function generateStaticParams() {
-  if (usingApi) return []; // rendered on first visit, then cached
-  const { listUniversitySlugs } = await import("@/lib/content/files");
-  return routing.locales.flatMap((locale) => listUniversitySlugs().map((slug) => ({ locale, slug })));
+export function generateStaticParams() {
+  return []; // rendered on first visit, then cached
 }
 
 export default async function UniversityDetailPage({

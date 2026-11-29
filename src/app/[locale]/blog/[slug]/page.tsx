@@ -2,18 +2,15 @@ import { Link } from "@/i18n/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { CalendarDays, Clock, User } from "lucide-react";
 import { wrap, Label, Pill } from "@/components/marketing-ui";
-import { routing } from "@/i18n/routing";
 import { notFound } from "next/navigation";
-import { getBlogPost, getBlogPosts, usingApi } from "@/lib/content";
+import { getBlogPost, getBlogPosts } from "@/lib/content";
 
 function formatDate(iso: string): string {
   return new Date(iso).toLocaleDateString("en-MY", { day: "numeric", month: "long", year: "numeric" });
 }
 
-export async function generateStaticParams() {
-  if (usingApi) return []; // rendered on first visit, then cached
-  const posts = await getBlogPosts();
-  return routing.locales.flatMap((locale) => posts.map((p) => ({ locale, slug: p.slug })));
+export function generateStaticParams() {
+  return []; // rendered on first visit, then cached
 }
 
 export default async function BlogPostPage({

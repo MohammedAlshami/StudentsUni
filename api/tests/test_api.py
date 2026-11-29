@@ -10,7 +10,8 @@ import pytest
 from fastapi.testclient import TestClient
 from pymongo import MongoClient
 
-from app.import_content import InvalidContent, build_collections, write
+from app.export_content import export
+from app.import_content import InvalidContent, build_collections, digest, write
 from app.main import create_app
 
 KEY = "k" * 40
@@ -130,3 +131,11 @@ def test_broken_file_stops_the_import(tmp_path):
     (data / "blog" / "hello.json").write_text("{not json")
     with pytest.raises(InvalidContent):
         build_collections(data, catalog, derived, warnings=[])
+
+
+def test_export_then_import_is_lossless(database, tmp_path):
+    _, catalog, derived = fixture(tmp_path / "unused")
+    export(database, tmp_path / "out")
+    again = build_collections(tmp_path / "out", catalog, derived, warnings=[])
+    for name in ("universities", "offerings", "blog_posts", "language_centres"):
+        assert digest(again[name]) == digest(list(database[name].find())), name

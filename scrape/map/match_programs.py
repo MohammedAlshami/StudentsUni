@@ -24,7 +24,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 SCRAPE = os.path.dirname(HERE)
-DATA = os.path.join(ROOT, "public", "data")
+DATA = os.path.join(ROOT, "content")  # npm run content pull
 sys.path.insert(0, HERE)
 sys.path.insert(0, SCRAPE)
 from normalize import best_name_match, norm, sig_tokens  # noqa: E402

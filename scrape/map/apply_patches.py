@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Apply fill-only patches to public/data. Backs up every touched file first.
+"""Apply fill-only patches to content. Backs up every touched file first.
 
 Usage:
     python3 scrape/map/apply_patches.py --universities [--dry-run]
@@ -13,7 +13,7 @@ Rules:
   * requirements: only set when missing/empty.
   * sources: append if the URL isn't already present; set last_updated.
 
-Backups go to scrape/_backup/<path-relative-to-public/data> (first write only).
+Backups go to scrape/_backup/<path-relative-to-content> (first write only).
 """
 from __future__ import annotations
 
@@ -26,7 +26,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 SCRAPE = os.path.dirname(HERE)
-DATA = os.path.join(ROOT, "public", "data")
+DATA = os.path.join(ROOT, "content")  # npm run content pull
 BACKUP = os.path.join(SCRAPE, "_backup")
 TODAY = "2026-10-07"
 

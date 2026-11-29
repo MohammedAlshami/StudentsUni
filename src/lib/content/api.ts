@@ -10,9 +10,10 @@ const TIMEOUT_MS = 10_000;
 /** 404 means "no such record". Every other failure throws, so Next.js never
  *  caches an outage as a missing page. */
 async function request<T>(path: string): Promise<T | null> {
+  const base = process.env.CONTENT_API_URL;
   const key = process.env.CONTENT_API_KEY;
-  if (!key) throw new Error("CONTENT_API_KEY is not set");
-  const response = await fetch(`${process.env.CONTENT_API_URL!.replace(/\/$/, "")}${path}`, {
+  if (!base || !key) throw new Error("Set CONTENT_API_URL and CONTENT_API_KEY (see api/README.md)");
+  const response = await fetch(`${base.replace(/\/$/, "")}${path}`, {
     headers: { "x-api-key": key },
     signal: AbortSignal.timeout(TIMEOUT_MS),
     next: { revalidate: REVALIDATE_SECONDS },

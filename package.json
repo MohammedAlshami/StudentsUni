@@ -7,10 +7,11 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "catalog": "node scripts/build-program-catalog.mjs",
-    "derived": "esbuild scripts/build-derived.ts --bundle --platform=node --log-level=warning --alias:@=./src | node",
+    "derived": "esbuild scripts/build-derived.ts --bundle --platform=node --log-level=warning --alias:@=./src --outfile=node_modules/.cache/build-derived.cjs && node node_modules/.cache/build-derived.cjs",
     "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
-    "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy"
+    "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
+    "content": "sh scripts/content.sh",
+    "dev:db": "sh scripts/dev-db.sh"
   },
   "dependencies": {
     "@base-ui/react": "^1.8.0",

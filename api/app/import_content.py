@@ -1,7 +1,9 @@
 """Load the site's JSON content into MongoDB.
 
-    python -m app.import_content --data ../public/data \
-        --catalog ../src/lib/program-catalog.data.json --derived derived.json
+    python -m app.import_content --data ../transfer/data \
+        --catalog ../transfer/catalog.json --derived ../transfer/derived.json
+
+Normally run through `npm run content push` (scripts/content.sh).
 
 Everything is parsed and checked first. Each collection is then built under a
 temporary name, verified against the source, and swapped in. --dry-run stops
@@ -186,8 +188,8 @@ def write(db, collections: dict[str, list[dict]]) -> None:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--data", type=Path, required=True, help="public/data directory")
-    parser.add_argument("--catalog", type=Path, required=True, help="program-catalog.data.json")
+    parser.add_argument("--data", type=Path, required=True, help="content folder, as written by app.export_content")
+    parser.add_argument("--catalog", type=Path, required=True, help="output of scripts/build-program-catalog.mjs")
     parser.add_argument("--derived", type=Path, required=True, help="output of `npm run derived`")
     parser.add_argument("--dry-run", action="store_true", help="check the files only")
     args = parser.parse_args()

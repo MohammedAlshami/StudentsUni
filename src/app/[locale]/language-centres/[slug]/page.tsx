@@ -4,14 +4,11 @@ import { ArrowLeft, BadgeCheck, GraduationCap, MapPin, Users, Wallet } from "luc
 import { getLanguageCentreImage } from "@/lib/language-centre-images";
 import { notFound } from "next/navigation";
 import { formatCentreFee as money } from "@/lib/language-centres";
-import { getLanguageCentre, getLanguageCentreIndex, usingApi } from "@/lib/content";
+import { getLanguageCentre, getLanguageCentreIndex } from "@/lib/content";
 import { InstitutionDetail } from "@/components/institution-detail";
-import { routing } from "@/i18n/routing";
 
-export async function generateStaticParams() {
-  if (usingApi) return []; // rendered on first visit, then cached
-  const centres = await getLanguageCentreIndex();
-  return routing.locales.flatMap((locale) => centres.map((c) => ({ locale, slug: c.slug })));
+export function generateStaticParams() {
+  return []; // rendered on first visit, then cached
 }
 
 export default async function LanguageCentrePage({

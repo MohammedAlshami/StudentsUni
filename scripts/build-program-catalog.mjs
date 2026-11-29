@@ -4,8 +4,10 @@ import { fileURLToPath } from "url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, "..");
-const UNIVERSITIES_DIR = path.join(root, "public/data/universities");
-const OUT = path.join(root, "src/lib/program-catalog.data.json");
+// Usage: node scripts/build-program-catalog.mjs <content folder> <output file>
+const [CONTENT_DIR, OUT] = process.argv.slice(2).map((p) => path.resolve(p));
+if (!CONTENT_DIR || !OUT) throw new Error("usage: build-program-catalog.mjs <content folder> <output file>");
+const UNIVERSITIES_DIR = path.join(CONTENT_DIR, "universities");
 
 const NOISE = new Set([
   "hons", "honours", "with", "by", "coursework", "research", "mixed", "mode",
@@ -212,7 +214,7 @@ function offeringFrom(raw, uniSlug, university, level) {
   };
 }
 
-const institutions = readJSON(path.join(root, "public/data/institutions.json"))?.institutions ?? [];
+const institutions = readJSON(path.join(CONTENT_DIR, "institutions.json"))?.institutions ?? [];
 const nameBySlug = new Map(institutions.map((i) => [i.slug, i.name]));
 
 const groups = new Map();
@@ -264,7 +266,7 @@ for (const [slug, group] of groups) {
 catalog.sort((a, b) => b.universityCount - a.universityCount || a.title.localeCompare(b.title));
 
 fs.writeFileSync(OUT, JSON.stringify(catalog));
-console.log(`wrote ${catalog.length} canonical programs to ${path.relative(root, OUT)}`);
+console.log(`wrote ${catalog.length} canonical programs to ${OUT}`);
 console.log(`offerings: ${catalog.reduce((n, p) => n + p.offerings.length, 0)}`);
 console.log(`with >=2 universities: ${catalog.filter((p) => p.universityCount >= 2).length}`);
 const bySlug = new Map(catalog.map((p) => [p.slug, p]));
