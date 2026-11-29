@@ -66,9 +66,9 @@ export default async function CanonicalProgramPage({
   const totalRange = formatUsdRange(program.feeTotalMin, program.feeTotalMax, feeCurrency);
 
   return (
-    <div className="bg-white font-sans text-[#242927]">
+    <div className="bg-white font-sans text-[#222837]">
       {/* Hero */}
-      <div className="flex h-[520px] items-end bg-[#285b50] pb-[52px] text-white">
+      <div className="flex h-[520px] items-end bg-[#1f3f77] pb-[52px] text-white">
         <div className={wrap}>
           <div className="flex flex-wrap items-center gap-[6px] text-[12px] text-white/60">
             <Link href="/programs" className="hover:underline">
@@ -98,7 +98,7 @@ export default async function CanonicalProgramPage({
           {/* Comparison */}
           <section>
             <h2 className="flex items-center gap-[8px] border-b border-black/10 pb-[10px] text-[21px] font-bold">
-              <Wallet size={20} className="text-[#285b50]" /> {t("compareTitle")}
+              <Wallet size={20} className="text-[#1f3f77]" /> {t("compareTitle")}
             </h2>
             <ProgramOfferingsTable offerings={offerings} />
             <p className="mt-[10px] text-[12px] italic text-black/45">{t("feeNote")}</p>
@@ -146,7 +146,7 @@ export default async function CanonicalProgramPage({
               ))}
             </div>
           </div>
-          <div className="border border-black/10 bg-[#285b50] p-[21px] text-white">
+          <div className="border border-black/10 bg-[#1f3f77] p-[21px] text-white">
             <p className="text-[12px] font-bold uppercase tracking-[.08em] text-white/60">{t("needHelp")}</p>
             <p className="mt-[8px] text-[13px] leading-relaxed text-white/80">{t("needHelpBody")}</p>
             <div className="mt-[16px]">

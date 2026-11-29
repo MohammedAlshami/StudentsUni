@@ -30,10 +30,10 @@ export default async function BlogPostPage({
     related.length > 0 ? related : allPosts.filter((p) => p.slug !== slug).slice(0, 3);
 
   return (
-    <div className="bg-white font-sans text-[#242927]">
+    <div className="bg-white font-sans text-[#222837]">
       {/* Header */}
       <div
-        className="relative bg-[#285b50] bg-cover bg-center text-white"
+        className="relative bg-[#1f3f77] bg-cover bg-center text-white"
         style={{
           backgroundImage: `linear-gradient(90deg,rgba(0,0,0,.82),rgba(0,0,0,.55)),url(${post.coverImage})`,
         }}
@@ -81,7 +81,7 @@ export default async function BlogPostPage({
                 <ul className="mt-[16px] space-y-[8px]">
                   {section.list.map((item, k) => (
                     <li key={k} className="flex gap-[10px] text-[15px] leading-relaxed text-black/70">
-                      <span className="mt-[8px] h-[6px] w-[6px] shrink-0 rounded-full bg-[#285b50]" />
+                      <span className="mt-[8px] h-[6px] w-[6px] shrink-0 rounded-full bg-[#1f3f77]" />
                       {item}
                     </li>
                   ))}
@@ -91,7 +91,7 @@ export default async function BlogPostPage({
                 <div className="mt-[21px] overflow-x-auto border border-black/10">
                   <table className="w-full min-w-[480px] border-collapse text-left text-[14px]">
                     <thead>
-                      <tr className="bg-[#285b50] text-white">
+                      <tr className="bg-[#1f3f77] text-white">
                         {section.table.headers.map((h, k) => (
                           <th key={k} className="px-[16px] py-[10px] text-[12px] font-bold uppercase tracking-[.04em]">
                             {h}
@@ -149,7 +149,7 @@ export default async function BlogPostPage({
 
         {/* Sidebar */}
         <aside className="space-y-[16px]">
-          <div className="border border-black/10 bg-[#285b50] p-[21px] text-white">
+          <div className="border border-black/10 bg-[#1f3f77] p-[21px] text-white">
             <p className="text-[12px] font-bold uppercase tracking-[.08em] text-white/60">
               Need Personal Guidance?
             </p>

@@ -84,7 +84,7 @@ export default function ProgramsClient({ programs }: { programs: CanonicalProgra
     <div>
       {/* Search & filters — straddles the header photo and the white body */}
       <div className={`${wrap} -mt-[70px]`}>
-        <div className="border-x border-b border-t-[4px] border-x-black/10 border-b-black/10 border-t-[#285b50] bg-white p-[32px]">
+        <div className="border-x border-b border-t-[4px] border-x-black/10 border-b-black/10 border-t-[#1f3f77] bg-white p-[32px]">
           <div className="flex items-center justify-between gap-[16px]">
             <Label>{t("searchFilter")}</Label>
             <span className="hidden items-center gap-[6px] text-[12px] font-semibold text-black/40 sm:flex">
@@ -93,7 +93,7 @@ export default function ProgramsClient({ programs }: { programs: CanonicalProgra
           </div>
           <div className="flex flex-col gap-[16px] md:flex-row md:items-center">
             <div className="flex min-w-0 flex-1 items-center gap-[10px] rounded-full border border-black/15 bg-[#f5efeb] px-[21px] py-[13px]">
-              <Search size={18} className="shrink-0 text-[#285b50]" />
+              <Search size={18} className="shrink-0 text-[#1f3f77]" />
               <input
                 type="text"
                 placeholder={t("searchPlaceholderProgrammes")}
@@ -109,7 +109,7 @@ export default function ProgramsClient({ programs }: { programs: CanonicalProgra
                   type="button"
                   onClick={() => updateLevel(value)}
                   className={`rounded-full px-[16px] py-[9px] text-[13px] font-semibold transition-colors ${
-                    level === value ? "bg-[#285b50] text-white" : "text-black/60 hover:bg-black/5"
+                    level === value ? "bg-[#1f3f77] text-white" : "text-black/60 hover:bg-black/5"
                   }`}
                 >
                   {t(`levelFilters.${value}`)}
@@ -118,7 +118,7 @@ export default function ProgramsClient({ programs }: { programs: CanonicalProgra
             </div>
           </div>
           <div className="mt-[21px] flex items-center gap-[10px] border-t border-black/10 pt-[16px] text-[13px] text-black/50">
-            <Landmark size={14} className="text-[#285b50]" />
+            <Landmark size={14} className="text-[#1f3f77]" />
             {t("showingProgrammes", {
               from: filtered.length === 0 ? 0 : pageStart + 1,
               to: filtered.length > 0 ? Math.min(pageStart + PAGE_SIZE, filtered.length) : 0,
@@ -137,16 +137,16 @@ export default function ProgramsClient({ programs }: { programs: CanonicalProgra
               <Link
                 key={p.slug}
                 href={`/programs/${p.slug}`}
-                className="group flex flex-col border border-black/10 bg-white transition-colors hover:border-[#285b50]"
+                className="group flex flex-col border border-black/10 bg-white transition-colors hover:border-[#1f3f77]"
               >
                 <div className="flex h-[80px] items-center justify-between gap-[10px] border-b border-black/10 bg-[#f5efeb] px-[21px]">
                   <span className="flex items-center gap-[10px]">
-                    <GraduationCap size={18} className="shrink-0 text-[#285b50]" />
-                    <span className="text-[12px] font-bold uppercase tracking-[.08em] text-[#285b50]">
+                    <GraduationCap size={18} className="shrink-0 text-[#1f3f77]" />
+                    <span className="text-[12px] font-bold uppercase tracking-[.08em] text-[#1f3f77]">
                       {p.field || tLevels(LEVEL_LABEL_KEYS[p.levels[0]] as "foundation")}
                     </span>
                   </span>
-                  <span className="shrink-0 rounded-full bg-white px-[10px] py-[4px] text-[12px] font-bold text-[#285b50]">
+                  <span className="shrink-0 rounded-full bg-white px-[10px] py-[4px] text-[12px] font-bold text-[#1f3f77]">
                     {p.universityCount}
                   </span>
                 </div>
@@ -161,7 +161,7 @@ export default function ProgramsClient({ programs }: { programs: CanonicalProgra
                   </div>
                   {feeRange && (
                     <p className="mt-auto flex items-center gap-[6px] pt-[16px] text-[13px] text-black/55">
-                      <Wallet size={13} className="text-[#285b50]" />
+                      <Wallet size={13} className="text-[#1f3f77]" />
                       {feeRange}
                     </p>
                   )}
@@ -200,7 +200,7 @@ export default function ProgramsClient({ programs }: { programs: CanonicalProgra
                   type="button"
                   onClick={() => setPage(p)}
                   className={`flex h-[36px] w-[36px] items-center justify-center rounded-full text-[13px] font-semibold transition-colors ${
-                    p === currentPage ? "bg-[#285b50] text-white" : "hover:bg-[#f5efeb]"
+                    p === currentPage ? "bg-[#1f3f77] text-white" : "hover:bg-[#f5efeb]"
                   }`}
                 >
                   {p}

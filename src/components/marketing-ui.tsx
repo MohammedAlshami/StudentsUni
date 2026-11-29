@@ -37,7 +37,7 @@ export function Pill({
     <Link
       href={href}
       className={`inline-flex items-center gap-[10px] rounded-full px-[21px] py-[10px] text-[13px] font-bold uppercase tracking-wide transition-opacity hover:opacity-90 ${
-        white ? "bg-white text-[#242927]" : "bg-[#285b50] text-white"
+        white ? "bg-white text-[#222837]" : "bg-[#1f3f77] text-white"
       }`}
     >
       {children}

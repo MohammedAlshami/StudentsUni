@@ -6,8 +6,8 @@
   "compatibility_flags": ["nodejs_compat"],
   "account_id": "e2f9e8d1485dce72d1a18307ed32a47a",
   "routes": [
-    { "pattern": "arabicera.com/*", "zone_name": "arabicera.com" },
-    { "pattern": "www.arabicera.com/*", "zone_name": "arabicera.com" }
+    { "pattern": "malaysia2study.com/*", "zone_name": "malaysia2study.com" },
+    { "pattern": "www.malaysia2study.com/*", "zone_name": "malaysia2study.com" }
   ],
   "assets": {
     "directory": ".open-next/assets",

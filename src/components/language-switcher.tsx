@@ -33,7 +33,7 @@ export function LanguageSwitcher({ variant = "dark" }: { variant?: "dark" | "lig
         aria-expanded={open}
         className={
           isLight
-            ? "flex items-center gap-[6px] rounded-full border border-black/15 px-[14px] py-[8px] text-[13px] font-semibold text-[#242927]"
+            ? "flex items-center gap-[6px] rounded-full border border-black/15 px-[14px] py-[8px] text-[13px] font-semibold text-[#222837]"
             : "flex items-center gap-[6px] rounded-full border border-white/25 px-[14px] py-[8px] text-[13px] font-semibold text-white"
         }
       >
@@ -43,7 +43,7 @@ export function LanguageSwitcher({ variant = "dark" }: { variant?: "dark" | "lig
       </button>
       {open && (
         <div
-          className="absolute end-0 top-[calc(100%+8px)] z-30 min-w-[140px] overflow-hidden rounded-[14px] border border-black/10 bg-white text-[#242927] shadow-[0_16px_40px_rgba(0,0,0,.15)]"
+          className="absolute end-0 top-[calc(100%+8px)] z-30 min-w-[140px] overflow-hidden rounded-[14px] border border-black/10 bg-white text-[#222837] shadow-[0_16px_40px_rgba(0,0,0,.15)]"
           role="menu"
         >
           {locales.map((l) => (
@@ -54,7 +54,7 @@ export function LanguageSwitcher({ variant = "dark" }: { variant?: "dark" | "lig
               locale={l}
               onClick={() => setOpen(false)}
               className={`block px-[16px] py-[11px] text-[13px] font-semibold hover:bg-[#f5efeb] ${
-                l === locale ? "bg-[#f5efeb] text-[#285b50]" : ""
+                l === locale ? "bg-[#f5efeb] text-[#1f3f77]" : ""
               }`}
               role="menuitem"
             >

@@ -13,7 +13,7 @@ const COPY: Record<string, { title: string; body: string; retry: string }> = {
 export default function ErrorPage({ retry }: { error: Error & { digest?: string }; retry: () => void }) {
   const copy = COPY[useLocale()] ?? COPY.en;
   return (
-    <div className="bg-white px-[21px] py-[140px] text-center font-sans text-[#242927]">
+    <div className="bg-white px-[21px] py-[140px] text-center font-sans text-[#222837]">
       <h1 className="text-[21px] font-bold">{copy.title}</h1>
       <p className="mt-[10px] text-[15px] text-black/60">{copy.body}</p>
       <button type="button" onClick={() => retry()} className="mt-[16px] text-[14px] underline">

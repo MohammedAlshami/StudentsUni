@@ -8,11 +8,11 @@ export async function SiteFooter() {
   const tNav = await getTranslations("nav");
 
   return (
-    <footer className="m-[16px] rounded-[24px] bg-[#285b50] py-[42px] font-sans text-white">
+    <footer className="m-[16px] rounded-[24px] bg-[#1f3f77] py-[42px] font-sans text-white">
       <div className={wrap}>
         <Link href="/" className="flex flex-col items-center gap-[10px] py-[26px] text-[44px] font-bold tracking-[-.05em] md:text-[64px]">
           <img src="/logo-light.svg" alt="" className="h-[52px] w-auto" />
-          Arabic Era
+          Malaysia2Study
         </Link>
         <div className="mt-[36px] flex flex-wrap items-center justify-between gap-[26px]">
           <div className="flex flex-wrap gap-[26px] text-[13px] font-semibold">

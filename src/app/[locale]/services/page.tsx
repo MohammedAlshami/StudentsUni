@@ -20,7 +20,7 @@ export default async function ServicesPage({ params }: { params: Promise<{ local
   const processSteps = t.raw("process.steps") as Array<{ title: string; desc: string }>;
 
   return (
-    <div className="bg-white font-sans text-[#242927]">
+    <div className="bg-white font-sans text-[#222837]">
       {/* Hero */}
       <div
         className="flex h-[620px] items-center bg-cover bg-center text-white"
@@ -48,9 +48,9 @@ export default async function ServicesPage({ params }: { params: Promise<{ local
               return (
                 <div
                   key={service.title}
-                  className="group flex flex-col border border-black/10 bg-white p-[26px] transition-colors hover:border-[#285b50] md:p-[32px]"
+                  className="group flex flex-col border border-black/10 bg-white p-[26px] transition-colors hover:border-[#1f3f77] md:p-[32px]"
                 >
-                  <div className="flex h-[42px] w-[42px] items-center justify-center rounded-full bg-[#f5efeb] text-[#285b50] transition-colors group-hover:bg-[#285b50] group-hover:text-white">
+                  <div className="flex h-[42px] w-[42px] items-center justify-center rounded-full bg-[#f5efeb] text-[#1f3f77] transition-colors group-hover:bg-[#1f3f77] group-hover:text-white">
                     <Icon size={22} />
                   </div>
                   <h2 className="mt-[21px] text-[19px] font-bold tracking-[-.02em]">{service.title}</h2>
@@ -58,7 +58,7 @@ export default async function ServicesPage({ params }: { params: Promise<{ local
                   <ol className="mt-[21px] space-y-[8px] border-t border-black/5 pt-[16px]">
                     {service.steps.map((step, j) => (
                       <li key={step} className="flex items-start gap-[10px] text-[13px] text-black/60">
-                        <span className="flex h-[20px] w-[20px] shrink-0 items-center justify-center rounded-full bg-[#f5efeb] text-[11px] font-bold text-[#285b50]">
+                        <span className="flex h-[20px] w-[20px] shrink-0 items-center justify-center rounded-full bg-[#f5efeb] text-[11px] font-bold text-[#1f3f77]">
                           {j + 1}
                         </span>
                         {step}
@@ -73,7 +73,7 @@ export default async function ServicesPage({ params }: { params: Promise<{ local
       </section>
 
       {/* Process */}
-      <section className="bg-[#285b50] py-[62px] text-white">
+      <section className="bg-[#1f3f77] py-[62px] text-white">
         <div className={wrap}>
           <Heading className="text-center text-[29px] md:text-[36px]">{t("process.title")}</Heading>
           <div className="mt-[42px] grid grid-cols-1 gap-[26px] sm:grid-cols-2 md:grid-cols-4">

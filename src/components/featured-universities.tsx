@@ -48,7 +48,7 @@ export function FeaturedUniversities({ items }: { items: FeaturedUniversity[] })
             </div>
           </Link>
           <div className="px-[21px]">
-            <p className="mt-[21px] text-[12px] font-bold uppercase tracking-[.1em] text-[#285b50]">
+            <p className="mt-[21px] text-[12px] font-bold uppercase tracking-[.1em] text-[#1f3f77]">
               {institutionTypeLabel(tCommon, u.type)}
             </p>
             <Link href={`/universities/${u.slug}`}>
@@ -63,7 +63,7 @@ export function FeaturedUniversities({ items }: { items: FeaturedUniversity[] })
             )}
             <Link
               href={`/universities/${u.slug}`}
-              className="mt-[16px] inline-flex items-center gap-[6px] text-[13px] font-bold uppercase tracking-wide text-[#285b50] hover:underline"
+              className="mt-[16px] inline-flex items-center gap-[6px] text-[13px] font-bold uppercase tracking-wide text-[#1f3f77] hover:underline"
             >
               {tCommon("viewProgrammes")} <ArrowRight size={14} className="rtl:rotate-180" />
             </Link>

@@ -42,12 +42,12 @@ export function SiteHeader() {
   return (
     <>
       <header
-        className={`fixed inset-x-0 top-0 z-20 transition-colors duration-300 ${darkText ? "text-[#242927]" : "text-white"} ${menuOpen || (!transparent && !lifted) ? "bg-[#285b50]" : "bg-transparent"}`}
+        className={`fixed inset-x-0 top-0 z-20 transition-colors duration-300 ${darkText ? "text-[#222837]" : "text-white"} ${menuOpen || (!transparent && !lifted) ? "bg-[#1f3f77]" : "bg-transparent"}`}
       >
         <div
           className={`flex items-center text-[14px] font-semibold uppercase tracking-wide transition-all duration-300 ease-out ${
             lifted
-              ? "mx-auto my-[14px] h-[62px] w-[min(1140px,calc(100%-2.6rem))] gap-[26px] rounded-[24px] bg-[#285b50] px-[22px] shadow-[0_12px_34px_rgba(0,0,0,0.20)] md:w-[min(1140px,calc(100%-5.2rem))] md:px-[26px]"
+              ? "mx-auto my-[14px] h-[62px] w-[min(1140px,calc(100%-2.6rem))] gap-[26px] rounded-[24px] bg-[#1f3f77] px-[22px] shadow-[0_12px_34px_rgba(0,0,0,0.20)] md:w-[min(1140px,calc(100%-5.2rem))] md:px-[26px]"
               : `${wrap} h-[83px] gap-[42px]`
           }`}
         >
@@ -57,7 +57,7 @@ export function SiteHeader() {
               alt=""
               className={`w-auto transition-[height] duration-300 ${lifted ? "h-[25px]" : "h-[31px]"}`}
             />
-            Arabic Era
+            Malaysia2Study
           </Link>
           <nav className="hidden gap-[31px] md:flex">
             <Link href="/universities">{t("universities")}</Link>
@@ -78,7 +78,7 @@ export function SiteHeader() {
           </button>
         </div>
         {menuOpen && (
-          <nav className="border-t border-white/15 bg-[#285b50] md:hidden">
+          <nav className="border-t border-white/15 bg-[#1f3f77] md:hidden">
             <div className={`${wrap} flex flex-col gap-[4px] py-[16px] text-[15px] font-semibold uppercase tracking-wide`}>
               <Link href="/universities" className="py-[12px]" onClick={() => setMenuOpen(false)}>{t("universities")}</Link>
               <Link href="/programs" className="py-[12px]" onClick={() => setMenuOpen(false)}>{t("programs")}</Link>

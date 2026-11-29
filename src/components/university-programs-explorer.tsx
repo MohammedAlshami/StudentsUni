@@ -24,7 +24,7 @@ import { formatUsd } from "@/lib/fees";
 import { getProgramImage } from "@/lib/program-images";
 
 const PAGE_SIZE = 6;
-const BRAND = "#285b50";
+const BRAND = "#1f3f77";
 
 type FlatProgram = ProgramSummary & { levelKey: string };
 
@@ -190,7 +190,7 @@ export function UniversityProgramsExplorer({
       {/* Header + level pills */}
       <div className="flex flex-col gap-[16px] lg:flex-row lg:items-end lg:justify-between">
         <div>
-          <h2 className="text-[24px] font-bold tracking-[-.03em] text-[#242927] md:text-[28px]">
+          <h2 className="text-[24px] font-bold tracking-[-.03em] text-[#222837] md:text-[28px]">
             {t("title")}
           </h2>
         </div>
@@ -246,7 +246,7 @@ export function UniversityProgramsExplorer({
             }}
             placeholder={t("searchPlaceholder")}
             aria-label={t("searchPlaceholder")}
-            className="w-full rounded-[10px] border border-black/12 bg-white py-[10px] pl-[40px] pr-[38px] text-[14px] outline-none placeholder:text-black/35 focus:border-[#285b50]"
+            className="w-full rounded-[10px] border border-black/12 bg-white py-[10px] pl-[40px] pr-[38px] text-[14px] outline-none placeholder:text-black/35 focus:border-[#1f3f77]"
           />
           {searchQuery && (
             <button
@@ -272,7 +272,7 @@ export function UniversityProgramsExplorer({
               setCurrentPage(1);
             }}
             aria-label={t("sortLabel")}
-            className="cursor-pointer bg-transparent text-[13px] font-semibold text-[#242927] outline-none"
+            className="cursor-pointer bg-transparent text-[13px] font-semibold text-[#222837] outline-none"
           >
             <option value="default">{t("sortDefault")}</option>
             <option value="fee-desc">{t("sortFeeDesc")}</option>
@@ -286,7 +286,7 @@ export function UniversityProgramsExplorer({
       {filtered.length === 0 ? (
         <div className="mt-[26px] rounded-[16px] border border-black/12 bg-white py-[62px] text-center">
           <GraduationCap size={44} className="mx-auto text-black/25" />
-          <p className="mt-[12px] text-[17px] font-semibold text-[#242927]">{t("emptyTitle")}</p>
+          <p className="mt-[12px] text-[17px] font-semibold text-[#222837]">{t("emptyTitle")}</p>
           <p className="mt-[4px] text-[13px] text-black/45">{t("emptyBody")}</p>
           <button
             type="button"
@@ -308,7 +308,7 @@ export function UniversityProgramsExplorer({
               return (
                 <article
                   key={`${p.levelKey}-${p.slug}`}
-                  className="group flex cursor-pointer flex-col justify-between overflow-hidden rounded-[16px] border border-black/12 bg-white transition-colors hover:border-[#285b50]"
+                  className="group flex cursor-pointer flex-col justify-between overflow-hidden rounded-[16px] border border-black/12 bg-white transition-colors hover:border-[#1f3f77]"
                   onClick={() => openProgram(p)}
                 >
                   <div>
@@ -320,7 +320,7 @@ export function UniversityProgramsExplorer({
                         loading="lazy"
                         className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
                       />
-                      <span className="absolute left-[12px] top-[12px] rounded-[6px] border border-black/10 bg-white px-[10px] py-[4px] text-[10px] font-bold uppercase tracking-[.08em] text-[#242927]">
+                      <span className="absolute left-[12px] top-[12px] rounded-[6px] border border-black/10 bg-white px-[10px] py-[4px] text-[10px] font-bold uppercase tracking-[.08em] text-[#222837]">
                         {levelLabel(p.levelKey)}
                       </span>
                     </div>
@@ -328,7 +328,7 @@ export function UniversityProgramsExplorer({
                       <span className="block text-[11px] font-semibold uppercase tracking-[.1em] text-black/45">
                         {localised(p, p.field, p.field_ar, p.field_zh)}
                       </span>
-                      <h3 className="mt-[4px] text-[16px] font-bold leading-snug text-[#242927] transition-colors group-hover:text-[#285b50]">
+                      <h3 className="mt-[4px] text-[16px] font-bold leading-snug text-[#222837] transition-colors group-hover:text-[#1f3f77]">
                         {localised(p, p.name, p.name_ar, p.name_zh)}
                       </h3>
                       {p.description && (
@@ -341,7 +341,7 @@ export function UniversityProgramsExplorer({
                   <div className="mt-auto space-y-[10px] border-t border-black/8 p-[18px] pt-[14px]">
                     <div className="flex items-center justify-between text-[13px]">
                       <span className="text-black/45">{t("duration")}</span>
-                      <span className="flex items-center gap-[6px] font-medium text-[#242927]">
+                      <span className="flex items-center gap-[6px] font-medium text-[#222837]">
                         <Clock size={14} className="text-black/45" />
                         {p.duration ?? "—"}
                       </span>
@@ -452,12 +452,12 @@ export function UniversityProgramsExplorer({
                   type="button"
                   onClick={() => setSelected(null)}
                   aria-label={t("close")}
-                  className="absolute right-[12px] top-[12px] rounded-full border border-black/10 bg-white p-[8px] text-[#242927] transition-colors hover:bg-[#f5efeb]"
+                  className="absolute right-[12px] top-[12px] rounded-full border border-black/10 bg-white p-[8px] text-[#222837] transition-colors hover:bg-[#f5efeb]"
                 >
                   <X size={16} />
                 </button>
                 <div className="absolute bottom-[12px] left-[16px] flex gap-[8px]">
-                  <span className="rounded-[6px] border border-black/10 bg-white px-[10px] py-[4px] text-[11px] font-semibold text-[#242927]">
+                  <span className="rounded-[6px] border border-black/10 bg-white px-[10px] py-[4px] text-[11px] font-semibold text-[#222837]">
                     {levelLabel(selected.levelKey)}
                   </span>
                   <span className="rounded-[6px] px-[10px] py-[4px] text-[11px] font-semibold text-white" style={{ background: BRAND }}>
@@ -468,13 +468,13 @@ export function UniversityProgramsExplorer({
 
               {/* Title + quick info */}
               <div className="border-b border-black/8 p-[22px] pb-[16px]">
-                <h2 className="text-[21px] font-bold leading-snug text-[#242927] sm:text-[24px]">
+                <h2 className="text-[21px] font-bold leading-snug text-[#222837] sm:text-[24px]">
                   {localised(selected, selected.name, selected.name_ar, selected.name_zh)}
                 </h2>
                 <div className="mt-[14px] grid grid-cols-2 gap-[10px] text-[12px] sm:grid-cols-4">
                   <div className="rounded-[10px] border border-black/8 bg-[#f8f4f1] p-[10px]">
                     <span className="block text-[10px] font-bold uppercase tracking-[.08em] text-black/45">{t("duration")}</span>
-                    <span className="mt-[2px] block font-semibold text-[#242927]">{selected.duration ?? "—"}</span>
+                    <span className="mt-[2px] block font-semibold text-[#222837]">{selected.duration ?? "—"}</span>
                   </div>
                   <div className="rounded-[10px] border border-black/8 bg-[#f8f4f1] p-[10px]">
                     <span className="block text-[10px] font-bold uppercase tracking-[.08em] text-black/45">{t("tuition")}</span>
@@ -484,13 +484,13 @@ export function UniversityProgramsExplorer({
                   </div>
                   <div className="rounded-[10px] border border-black/8 bg-[#f8f4f1] p-[10px]">
                     <span className="block text-[10px] font-bold uppercase tracking-[.08em] text-black/45">{t("intakes")}</span>
-                    <span className="mt-[2px] block font-semibold text-[#242927]">
+                    <span className="mt-[2px] block font-semibold text-[#222837]">
                       {selected.intakes?.length ? selected.intakes.join(", ") : "—"}
                     </span>
                   </div>
                   <div className="rounded-[10px] border border-black/8 bg-[#f8f4f1] p-[10px]">
                     <span className="block text-[10px] font-bold uppercase tracking-[.08em] text-black/45">{t("studyMode")}</span>
-                    <span className="mt-[2px] block font-semibold text-[#242927]">{selected.mode ?? "—"}</span>
+                    <span className="mt-[2px] block font-semibold text-[#222837]">{selected.mode ?? "—"}</span>
                   </div>
                 </div>
 
@@ -526,7 +526,7 @@ export function UniversityProgramsExplorer({
                   <motion.div initial={{ opacity: 0, y: 4 }} animate={{ opacity: 1, y: 0 }} className="space-y-[14px]">
                     {selected.description && (
                       <div>
-                        <h4 className="mb-[6px] text-[14px] font-bold text-[#242927]">{t("description")}</h4>
+                        <h4 className="mb-[6px] text-[14px] font-bold text-[#222837]">{t("description")}</h4>
                         <p>{selected.description}</p>
                       </div>
                     )}
@@ -542,7 +542,7 @@ export function UniversityProgramsExplorer({
                           <div key={x.label} className="flex items-start gap-[8px] rounded-[10px] border border-black/8 p-[10px]">
                             <x.icon size={16} className="mt-[2px] shrink-0" style={{ color: BRAND }} />
                             <div>
-                              <span className="block font-semibold text-[#242927]">{x.label}</span>
+                              <span className="block font-semibold text-[#222837]">{x.label}</span>
                               <span className="text-[11px] text-black/55">{x.value}</span>
                             </div>
                           </div>
@@ -553,13 +553,13 @@ export function UniversityProgramsExplorer({
 
                 {tab === "requirements" && (
                   <motion.div initial={{ opacity: 0, y: 4 }} animate={{ opacity: 1, y: 0 }} className="space-y-[8px]">
-                    <h4 className="text-[14px] font-bold text-[#242927]">{t("requirementsTitle")}</h4>
+                    <h4 className="text-[14px] font-bold text-[#222837]">{t("requirementsTitle")}</h4>
                     <ul className="space-y-[8px]">
                       {requirementsList.map((r) => (
                         <li key={r.label} className="flex items-start gap-[8px] rounded-[10px] border border-black/8 bg-[#f8f4f1] p-[10px]">
                           <CheckCircle2 size={16} className="mt-[2px] shrink-0" style={{ color: BRAND }} />
                           <span className="text-[#3a3a3a]">
-                            <b className="font-semibold text-[#242927]">{r.label}:</b> {r.value}
+                            <b className="font-semibold text-[#222837]">{r.label}:</b> {r.value}
                           </span>
                         </li>
                       ))}
@@ -569,7 +569,7 @@ export function UniversityProgramsExplorer({
 
                 {tab === "details" && (
                   <motion.div initial={{ opacity: 0, y: 4 }} animate={{ opacity: 1, y: 0 }} className="space-y-[8px]">
-                    <h4 className="text-[14px] font-bold text-[#242927]">{t("detailsTitle")}</h4>
+                    <h4 className="text-[14px] font-bold text-[#222837]">{t("detailsTitle")}</h4>
                     <div className="grid grid-cols-1 gap-[8px] sm:grid-cols-2">
                       {[
                         { icon: GraduationCap, label: t("level"), value: levelLabel(selected.levelKey) },
@@ -585,7 +585,7 @@ export function UniversityProgramsExplorer({
                             <x.icon size={16} className="mt-[2px] shrink-0" style={{ color: BRAND }} />
                             <div>
                               <span className="block text-[10px] font-bold uppercase tracking-[.08em] text-black/45">{x.label}</span>
-                              <span className="font-semibold text-[#242927]">{x.value}</span>
+                              <span className="font-semibold text-[#222837]">{x.value}</span>
                             </div>
                           </div>
                         ))}

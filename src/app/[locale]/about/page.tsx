@@ -21,7 +21,7 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
   const tCommon = await getTranslations("common");
   const missionItems = t.raw("mission.items") as Array<{ title: string; desc: string }>;
   return (
-    <div className="bg-white font-sans text-[#242927]">
+    <div className="bg-white font-sans text-[#222837]">
       {/* Hero */}
       <div
         className="flex h-[762px] items-center bg-cover bg-center text-white"
@@ -66,7 +66,7 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
               const Icon = MISSION_ICONS[i];
               return (
                 <div key={item.title} className="border border-black/10 bg-white p-[26px] text-center">
-                  <Icon size={28} className="mx-auto text-[#285b50]" />
+                  <Icon size={28} className="mx-auto text-[#1f3f77]" />
                   <p className="mt-[16px] text-[16px] font-bold">{item.title}</p>
                   <p className="mt-[8px] text-[13px] leading-relaxed text-black/55">{item.desc}</p>
                 </div>

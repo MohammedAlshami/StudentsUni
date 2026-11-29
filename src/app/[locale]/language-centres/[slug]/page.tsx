@@ -138,7 +138,7 @@ export default async function LanguageCentrePage({
                 key={`${o.label ?? i}-${i}`}
               >
                 <span className="text-[14px] font-semibold">{o.label}</span>
-                <span className="whitespace-nowrap text-[14px] font-bold text-[#285b50]">
+                <span className="whitespace-nowrap text-[14px] font-bold text-[#1f3f77]">
                   {money(o.price_myr ?? o.price, o.price_myr != null ? "MYR" : o.currency)}
                 </span>
               </li>

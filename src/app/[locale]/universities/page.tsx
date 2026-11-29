@@ -25,7 +25,7 @@ export default async function UniversitiesPage({ params }: { params: Promise<{ l
   const tCommon = await getTranslations("common");
 
   return (
-    <div className="bg-white font-sans text-[#242927]">
+    <div className="bg-white font-sans text-[#222837]">
       <div
         className="flex h-[762px] items-center bg-cover bg-center text-white"
         style={{
@@ -49,7 +49,7 @@ export default async function UniversitiesPage({ params }: { params: Promise<{ l
       {/* Consultation CTA */}
       <div className="bg-[#f5efeb] py-[83px]">
         <div className={wrap}>
-          <div className="mx-auto mb-[21px] grid h-[52px] w-[52px] place-items-center rounded-full border-[3px] border-[#285b50] text-[#285b50]">
+          <div className="mx-auto mb-[21px] grid h-[52px] w-[52px] place-items-center rounded-full border-[3px] border-[#1f3f77] text-[#1f3f77]">
             <ArrowUpRight size={25} className="rtl:rotate-90" />
           </div>
           <div className="grid grid-cols-[130px_1fr_130px] items-center gap-[16px] bg-white p-[26px] text-center md:grid-cols-[237px_1fr_231px] md:gap-[26px] md:p-[42px]">

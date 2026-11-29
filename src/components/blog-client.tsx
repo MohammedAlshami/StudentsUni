@@ -71,10 +71,10 @@ export default function BlogClient({ posts }: { posts: BlogPostSummary[] }) {
     <div>
       {/* Search & filters — straddles the header photo and the white body */}
       <div className={`${wrap} -mt-[70px]`}>
-        <div className="border-x border-b border-t-[4px] border-x-black/10 border-b-black/10 border-t-[#285b50] bg-white p-[32px]">
+        <div className="border-x border-b border-t-[4px] border-x-black/10 border-b-black/10 border-t-[#1f3f77] bg-white p-[32px]">
           <Label>{t("searchFilter")}</Label>
           <div className="flex items-center gap-[10px] rounded-full border border-black/15 bg-[#f5efeb] px-[21px] py-[13px]">
-            <Search size={18} className="shrink-0 text-[#285b50]" />
+            <Search size={18} className="shrink-0 text-[#1f3f77]" />
             <input
               type="text"
               placeholder={t("searchPlaceholderArticles")}
@@ -90,7 +90,7 @@ export default function BlogClient({ posts }: { posts: BlogPostSummary[] }) {
                 type="button"
                 onClick={() => updateCategory(c)}
                 className={`rounded-full px-[16px] py-[8px] text-[13px] font-semibold transition-colors ${
-                  category === c ? "bg-[#285b50] text-white" : "bg-[#f5efeb] text-black/60 hover:bg-black/10"
+                  category === c ? "bg-[#1f3f77] text-white" : "bg-[#f5efeb] text-black/60 hover:bg-black/10"
                 }`}
               >
                 {c}
@@ -98,7 +98,7 @@ export default function BlogClient({ posts }: { posts: BlogPostSummary[] }) {
             ))}
           </div>
           <div className="mt-[21px] flex items-center gap-[10px] border-t border-black/10 pt-[16px] text-[13px] text-black/50">
-            <Layers size={14} className="text-[#285b50]" />
+            <Layers size={14} className="text-[#1f3f77]" />
             {t("showingArticles", {
               from: filtered.length === 0 ? 0 : pageStart + 1,
               to: filtered.length > 0 ? Math.min(pageStart + PAGE_SIZE, filtered.length) : 0,
@@ -115,7 +115,7 @@ export default function BlogClient({ posts }: { posts: BlogPostSummary[] }) {
             <Link
               key={post.slug}
               href={`/blog/${post.slug}`}
-              className="group block border border-black/10 bg-white transition-colors hover:border-[#285b50]"
+              className="group block border border-black/10 bg-white transition-colors hover:border-[#1f3f77]"
             >
               <img
                 src={post.coverImage}
@@ -123,7 +123,7 @@ export default function BlogClient({ posts }: { posts: BlogPostSummary[] }) {
                 className="h-[187px] w-full border-b border-black/10 object-cover"
               />
               <div className="p-[21px]">
-                <p className="text-[12px] font-bold uppercase tracking-[.08em] text-[#285b50]">
+                <p className="text-[12px] font-bold uppercase tracking-[.08em] text-[#1f3f77]">
                   {post.category}
                 </p>
                 <h3 className="mt-[8px] text-[17px] font-bold leading-snug group-hover:underline">
@@ -174,7 +174,7 @@ export default function BlogClient({ posts }: { posts: BlogPostSummary[] }) {
                   type="button"
                   onClick={() => setPage(p)}
                   className={`flex h-[36px] w-[36px] items-center justify-center rounded-full text-[13px] font-semibold transition-colors ${
-                    p === currentPage ? "bg-[#285b50] text-white" : "hover:bg-[#f5efeb]"
+                    p === currentPage ? "bg-[#1f3f77] text-white" : "hover:bg-[#f5efeb]"
                   }`}
                 >
                   {p}

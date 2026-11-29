@@ -93,10 +93,10 @@ export function InstitutionDetail(props: InstitutionDetailProps) {
   const ctaHasPhotos = Boolean(ctaPhotoLeft && ctaPhotoRight);
 
   return (
-    <div className="bg-white font-sans text-[#242927]">
+    <div className="bg-white font-sans text-[#222837]">
       {/* Header */}
       <div
-        className="relative bg-[#285b50] bg-cover bg-center text-white"
+        className="relative bg-[#1f3f77] bg-cover bg-center text-white"
         style={
           coverPhoto
             ? { backgroundImage: `linear-gradient(90deg,rgba(0,0,0,.82),rgba(0,0,0,.55)),url(${coverPhoto})` }
@@ -123,7 +123,7 @@ export function InstitutionDetail(props: InstitutionDetailProps) {
                   }
                 />
               ) : (
-                <span className="text-[25px] font-bold text-[#285b50]">{avatarFallback}</span>
+                <span className="text-[25px] font-bold text-[#1f3f77]">{avatarFallback}</span>
               )}
             </div>
             <div className="flex-1">
@@ -165,7 +165,7 @@ export function InstitutionDetail(props: InstitutionDetailProps) {
         <div className="grid grid-cols-2 gap-[21px] rounded-[28px] border border-black/10 bg-[#f5efeb] px-[26px] py-[26px] sm:grid-cols-4 sm:rounded-full">
           {stats.map((stat, i) => (
             <div className="flex items-center gap-[10px]" key={i}>
-              <stat.icon size={20} className="shrink-0 text-[#285b50]" />
+              <stat.icon size={20} className="shrink-0 text-[#1f3f77]" />
               <div>
                 <p className="text-[16px] font-bold leading-none">{stat.value}</p>
                 <p className="mt-[4px] text-[12px] text-black/55">{stat.label}</p>
@@ -216,7 +216,7 @@ export function InstitutionDetail(props: InstitutionDetailProps) {
       {/* CTA */}
       <div className="bg-white pb-[62px]">
         <div className={wrap}>
-          <div className="mx-auto mb-[21px] grid h-[52px] w-[52px] place-items-center rounded-full border-[3px] border-[#285b50] text-[#285b50]">
+          <div className="mx-auto mb-[21px] grid h-[52px] w-[52px] place-items-center rounded-full border-[3px] border-[#1f3f77] text-[#1f3f77]">
             <ArrowUpRight size={25} className="rtl:rotate-90" />
           </div>
           <div

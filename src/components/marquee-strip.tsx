@@ -23,7 +23,7 @@ export function MarqueeStrip({ text }: { text: string }) {
   return (
     <div
       dir="ltr"
-      className="absolute bottom-0 flex h-[104px] w-full items-center overflow-hidden bg-[#123f38]"
+      className="absolute bottom-0 flex h-[104px] w-full items-center overflow-hidden bg-[#142d5a]"
     >
       <motion.div
         className="flex shrink-0 items-center"

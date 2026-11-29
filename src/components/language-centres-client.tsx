@@ -39,7 +39,7 @@ export default function LanguageCentresClient({ items }: { items: LanguageCentre
   return (
     <div className={wrap}>
       <div className="flex items-center gap-[12px] rounded-full border border-black/10 bg-white px-[18px] py-[12px] shadow-sm">
-        <Search size={18} className="shrink-0 text-[#285b50]" />
+        <Search size={18} className="shrink-0 text-[#1f3f77]" />
         <input
           type="search"
           value={search}
@@ -72,13 +72,13 @@ export default function LanguageCentresClient({ items }: { items: LanguageCentre
                       />
                     ) : (
                       <div className="flex h-[202px] w-full items-center justify-center bg-white">
-                        <NiLighthouse width={168} className="text-[#285b50]" />
+                        <NiLighthouse width={168} className="text-[#1f3f77]" />
                       </div>
                     )}
                   </div>
                 </a>
                 <div className="px-[21px]">
-                  <p className="mt-[21px] text-[12px] font-bold uppercase tracking-[.1em] text-[#285b50]">
+                  <p className="mt-[21px] text-[12px] font-bold uppercase tracking-[.1em] text-[#1f3f77]">
                     {tHome("category")}
                   </p>
                   <a href={`/language-centres/${c.slug}`}>
@@ -96,7 +96,7 @@ export default function LanguageCentresClient({ items }: { items: LanguageCentre
                   </p>
                   <a
                     href={`/language-centres/${c.slug}`}
-                    className="mt-[16px] inline-flex items-center gap-[6px] text-[13px] font-bold uppercase tracking-wide text-[#285b50] hover:underline"
+                    className="mt-[16px] inline-flex items-center gap-[6px] text-[13px] font-bold uppercase tracking-wide text-[#1f3f77] hover:underline"
                   >
                     {tCommon("viewProgrammes")} <ArrowRight size={14} className="rtl:rotate-180" />
                   </a>

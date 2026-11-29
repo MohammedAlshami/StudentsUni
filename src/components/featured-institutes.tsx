@@ -49,13 +49,13 @@ export function FeaturedInstitutes({ items }: { items: FeaturedCentre[] }) {
                   />
                 ) : (
                   <div className="flex h-[202px] w-full items-center justify-center bg-[#f5efeb]">
-                    <NiLighthouse width={168} className="text-[#285b50]"/>
+                    <NiLighthouse width={168} className="text-[#1f3f77]"/>
                   </div>
                 )}
               </div>
             </Link>
             <div className="px-[21px]">
-              <p className="mt-[21px] text-[12px] font-bold uppercase tracking-[.1em] text-[#285b50]">
+              <p className="mt-[21px] text-[12px] font-bold uppercase tracking-[.1em] text-[#1f3f77]">
                 {t("category")}
               </p>
               <Link href={`/language-centres/${c.slug}`}>
@@ -70,7 +70,7 @@ export function FeaturedInstitutes({ items }: { items: FeaturedCentre[] }) {
               )}
               <Link
                 href={`/language-centres/${c.slug}`}
-                className="mt-[16px] inline-flex items-center gap-[6px] text-[13px] font-bold uppercase tracking-wide text-[#285b50] hover:underline"
+                className="mt-[16px] inline-flex items-center gap-[6px] text-[13px] font-bold uppercase tracking-wide text-[#1f3f77] hover:underline"
               >
                 {tCommon("viewProgrammes")} <ArrowRight size={14} className="rtl:rotate-180" />
               </Link>

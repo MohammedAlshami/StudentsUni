@@ -32,12 +32,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Arabic Era - Find Your University in Malaysia",
+  title: "Malaysia2Study - Find Your University in Malaysia",
   description: "Browse Malaysian universities and programs. We help students find and register in the right university.",
   manifest: "/manifest.webmanifest",
   appleWebApp: {
     capable: true,
-    title: "Arabic Era",
+    title: "Malaysia2Study",
     statusBarStyle: "black-translucent",
   },
   icons: {
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#285b50",
+  themeColor: "#1f3f77",
   width: "device-width",
   initialScale: 1,
 };

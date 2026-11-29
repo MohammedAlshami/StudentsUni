@@ -57,7 +57,7 @@ function UniversityMark({ slug, name, abbr }: { slug: string; name: string; abbr
   }
 
   return (
-    <div className="flex h-[202px] w-full items-center justify-center border-b border-black/10 bg-gradient-to-br from-[#285b50] to-[#16352d]">
+    <div className="flex h-[202px] w-full items-center justify-center border-b border-black/10 bg-gradient-to-br from-[#1f3f77] to-[#142a52]">
       <span className="text-[34px] font-bold tracking-[-.03em] text-white/90">{abbr}</span>
     </div>
   );
@@ -124,7 +124,7 @@ export default function UniversitiesClient({
     <div>
       {/* Search & filters — straddles the header photo and the white body */}
       <div className={`${wrap} -mt-[70px]`}>
-        <div className="border-x border-b border-t-[4px] border-x-black/10 border-b-black/10 border-t-[#285b50] bg-white p-[32px]">
+        <div className="border-x border-b border-t-[4px] border-x-black/10 border-b-black/10 border-t-[#1f3f77] bg-white p-[32px]">
           <div className="flex items-center justify-between gap-[16px]">
             <Label>{t("searchFilter")}</Label>
             <span className="hidden items-center gap-[6px] text-[12px] font-semibold text-black/40 sm:flex">
@@ -133,7 +133,7 @@ export default function UniversitiesClient({
           </div>
           <div className="flex flex-col gap-[16px] md:flex-row md:items-center">
             <div className="flex min-w-0 flex-1 items-center gap-[10px] rounded-full border border-black/15 bg-[#f5efeb] px-[21px] py-[13px]">
-              <Search size={18} className="shrink-0 text-[#285b50]" />
+              <Search size={18} className="shrink-0 text-[#1f3f77]" />
               <input
                 type="text"
                 placeholder={t("searchPlaceholderUniversities")}
@@ -149,7 +149,7 @@ export default function UniversitiesClient({
                   type="button"
                   onClick={() => updateTypeFilter(value)}
                   className={`rounded-full px-[16px] py-[9px] text-[13px] font-semibold transition-colors ${
-                    typeFilter === value ? "bg-[#285b50] text-white" : "text-black/60 hover:bg-black/5"
+                    typeFilter === value ? "bg-[#1f3f77] text-white" : "text-black/60 hover:bg-black/5"
                   }`}
                 >
                   {t(`typeFilters.${TYPE_FILTER_KEYS[value]}`)}
@@ -158,7 +158,7 @@ export default function UniversitiesClient({
             </div>
           </div>
           <div className="mt-[21px] flex items-center gap-[10px] border-t border-black/10 pt-[16px] text-[13px] text-black/50">
-            <Landmark size={14} className="text-[#285b50]" />
+            <Landmark size={14} className="text-[#1f3f77]" />
             {t("showingUniversities", {
               from: filtered.length === 0 ? 0 : pageStart + 1,
               to: filtered.length > 0 ? Math.min(pageStart + PAGE_SIZE, filtered.length) : 0,
@@ -178,11 +178,11 @@ export default function UniversitiesClient({
               <Link
                 key={inst.slug}
                 href={`/universities/${inst.slug}`}
-                className="group block border border-black/10 bg-white transition-colors hover:border-[#285b50]"
+                className="group block border border-black/10 bg-white transition-colors hover:border-[#1f3f77]"
               >
                 <UniversityMark slug={inst.slug} name={getLocalizedName(inst)} abbr={inst.abbr} />
                 <div className="px-[21px] pb-[21px]">
-                  <p className="mt-[21px] text-[12px] font-bold uppercase tracking-[.1em] text-[#285b50]">
+                  <p className="mt-[21px] text-[12px] font-bold uppercase tracking-[.1em] text-[#1f3f77]">
                     {institutionTypeLabel(tCommon, inst.type)}
                   </p>
                   <h3 className="mt-[6px] text-[18px] font-bold leading-tight group-hover:underline">
@@ -196,13 +196,13 @@ export default function UniversitiesClient({
                   <div className="mt-[16px] flex flex-wrap gap-x-[16px] gap-y-[6px] border-t border-black/10 pt-[16px] text-[13px] text-black/70">
                     {s && s.totalPrograms > 0 && (
                       <span className="flex items-center gap-[6px]">
-                        <GraduationCap size={14} className="text-[#285b50]" />
+                        <GraduationCap size={14} className="text-[#1f3f77]" />
                         {s.totalPrograms} {t("programmesSuffix")}
                       </span>
                     )}
                     {feeRange && (
                       <span className="flex items-center gap-[6px]">
-                        <Wallet size={14} className="text-[#285b50]" />
+                        <Wallet size={14} className="text-[#1f3f77]" />
                         {feeRange}
                       </span>
                     )}
@@ -245,7 +245,7 @@ export default function UniversitiesClient({
                   type="button"
                   onClick={() => setPage(p)}
                   className={`flex h-[36px] w-[36px] items-center justify-center rounded-full text-[13px] font-semibold transition-colors ${
-                    p === currentPage ? "bg-[#285b50] text-white" : "hover:bg-[#f5efeb]"
+                    p === currentPage ? "bg-[#1f3f77] text-white" : "hover:bg-[#f5efeb]"
                   }`}
                 >
                   {p}

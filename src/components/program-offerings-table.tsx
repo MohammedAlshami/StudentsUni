@@ -150,7 +150,7 @@ export function ProgramOfferingsTable({ offerings }: { offerings: ProgramOfferin
                 type="button"
                 onClick={() => setPage(p)}
                 className={`flex h-[36px] w-[36px] items-center justify-center rounded-full text-[13px] font-semibold transition-colors ${
-                  p === currentPage ? "bg-[#285b50] text-white" : "hover:bg-[#f5efeb]"
+                  p === currentPage ? "bg-[#1f3f77] text-white" : "hover:bg-[#f5efeb]"
                 }`}
               >
                 {p}
