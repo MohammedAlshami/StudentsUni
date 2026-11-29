@@ -1,7 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import { notFound } from "next/navigation";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
-import { setRequestLocale } from "next-intl/server";
+import { getMessages, setRequestLocale } from "next-intl/server";
+import { pickClientMessages } from "@/i18n/client-messages";
 import { Geist_Mono } from "next/font/google";
 import localFont from "next/font/local";
 import { SiteHeader } from "@/components/site-header";
@@ -71,6 +72,8 @@ export default async function RootLayout({
   setRequestLocale(locale);
   const dir = rtlLocales.includes(locale as Locale) ? "rtl" : "ltr";
 
+  const clientMessages = pickClientMessages(await getMessages());
+
   return (
     <html
       lang={locale}
@@ -78,7 +81,7 @@ export default async function RootLayout({
       className={`${shubbak.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col font-sans">
-        <NextIntlClientProvider>
+        <NextIntlClientProvider messages={clientMessages}>
           <DevScripts />
           <ServiceWorkerRegistration />
           <div className="relative flex-1">

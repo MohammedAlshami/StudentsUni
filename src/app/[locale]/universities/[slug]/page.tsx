@@ -1,8 +1,5 @@
-import fs from "fs";
-import path from "path";
-import { Link } from "@/i18n/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { ArrowLeft, BadgeCheck, GraduationCap, Layers, MapPin, Wallet } from "lucide-react";
+import { BadgeCheck, GraduationCap, Layers, MapPin, Wallet } from "lucide-react";
 import { getUniversityImage, getUniversityGallery, UNIVERSITY_PHOTOS } from "@/lib/university-images";
 import { formatUsdRange } from "@/lib/fees";
 import { getUniversityStats } from "@/lib/university-stats";
@@ -11,6 +8,8 @@ import { UniversityProgramsExplorer } from "@/components/university-programs-exp
 import { InstitutionDetail } from "@/components/institution-detail";
 import { institutionTypeLabel } from "@/components/marketing-ui";
 import { routing } from "@/i18n/routing";
+import { notFound } from "next/navigation";
+import { getInstitutions, getUniversity, usingApi } from "@/lib/content";
 
 const LEVEL_LABEL_KEYS: Record<string, string> = {
   foundation: "foundation",
@@ -34,10 +33,10 @@ type Info = {
   sources?: Array<{ url: string; publisher: string; fetched_at: string }>;
 };
 
-export function generateStaticParams() {
-  const uniDir = path.join(process.cwd(), "public/data/universities");
-  const folders = fs.readdirSync(uniDir);
-  return routing.locales.flatMap((locale) => folders.map((slug) => ({ locale, slug })));
+export async function generateStaticParams() {
+  if (usingApi) return []; // rendered on first visit, then cached
+  const { listUniversitySlugs } = await import("@/lib/content/files");
+  return routing.locales.flatMap((locale) => listUniversitySlugs().map((slug) => ({ locale, slug })));
 }
 
 export default async function UniversityDetailPage({
@@ -52,34 +51,15 @@ export default async function UniversityDetailPage({
   const tLevels = await getTranslations("levels");
   const tProgram = await getTranslations("programDetail");
 
-  const uniDir = path.join(process.cwd(), "public/data/universities", slug);
-  const infoPath = path.join(uniDir, "info.json");
-
-  if (!fs.existsSync(infoPath)) {
-    return (
-      <div className="bg-white py-[83px] text-center font-sans text-[#242927]">
-        <h1 className="text-[21px] font-bold">{tProgram("universityNotFound")}</h1>
-        <Link href="/universities" className="mt-[16px] inline-flex items-center gap-[6px] text-[15px] underline">
-          <ArrowLeft size={15} className="rtl:rotate-180" /> {tProgram("backToUniversities")}
-        </Link>
-      </div>
-    );
-  }
-
-  const info: Info = JSON.parse(fs.readFileSync(infoPath, "utf-8"));
+  const source = await getUniversity(slug);
+  if (!source?.info) notFound();
+  const info = source.info as Info;
 
   // institutions.json is built programmatically and is guaranteed to have a
   // real name/abbr for all 96 universities, unlike the scraped info.json
   // files (which drifted across passes: some use `name`, others `university`,
   // and a few omit it entirely). Prefer it as the source of truth for identity.
-  const institutionsPath = path.join(process.cwd(), "public/data/institutions.json");
-  const institutionsList = JSON.parse(fs.readFileSync(institutionsPath, "utf-8")).institutions as Array<{
-    slug: string;
-    name: string;
-    name_ar?: string;
-    name_zh?: string;
-    abbr: string;
-  }>;
+  const institutionsList = await getInstitutions();
   const canonical = institutionsList.find((i) => i.slug === slug);
 
   const displayName = locale === "ar" ? (canonical?.name_ar || canonical?.name || info.name || info.university || slug)
@@ -90,9 +70,9 @@ export default async function UniversityDetailPage({
   const coverPhoto = UNIVERSITY_PHOTOS[slug] ?? null;
   const gallery = getUniversityGallery(slug);
 
-  const levels = detectLevels(slug);
-  const levelPrograms = getProgramsByLevel(displayName, slug, levels);
-  const stats = getUniversityStats(slug);
+  const levels = detectLevels(source);
+  const levelPrograms = getProgramsByLevel(displayName, source);
+  const stats = getUniversityStats(source);
   const sourceCount = info.sources?.length ?? 0;
   const typeLabel = institutionTypeLabel(tCommon, info.type);
 

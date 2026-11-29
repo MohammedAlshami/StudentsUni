@@ -1,5 +1,3 @@
-import fs from "fs";
-import path from "path";
 import { Link } from "@/i18n/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
@@ -12,7 +10,7 @@ import { wrap, Pic, Label, Pill, Heading } from "@/components/marketing-ui";
 import { MarqueeStrip } from "@/components/marquee-strip";
 import { FeaturedUniversities, type FeaturedUniversity } from "@/components/featured-universities";
 import { FEATURED_UNIVERSITY_SLUGS } from "@/lib/university-images";
-import { normalizeProgramsList } from "@/lib/university-detail";
+import { getBlogPosts, getDerived, getInstitutions, getLanguageCentreIndex, type LanguageCentreSummary } from "@/lib/content";
 
 const u = (id: string) => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=1400&q=85`;
 const p = { hero:u("photo-1562774053-701939374585"), graduates:u("photo-1523580846011-d3a5bc25702b"), woman:u("photo-1494790108377-be9c29b29330"), student:u("photo-1524504388940-b1c1722653e1"), students:u("photo-1523240795612-9a054b0db644"), campus:u("photo-1541339907198-e08756dedf3f") };
@@ -39,74 +37,6 @@ const FIELD_CATEGORIES = [
 const HOW_WE_HELP_ICONS = [NiGuides, NiClipboardCheck, NiPaperPlane];
 const HOW_WE_HELP_HREFS = ["/universities", "/contact", "/contact"];
 
-type LanguageCentre = {
-  slug: string;
-  name: string;
-  name_ar?: string;
-  city?: string | null;
-  logo?: string | null;
-  description?: string | null;
-  student_count?: number | null;
-  course_count?: number;
-  website?: string | null;
-};
-
-function getLanguageCentres(): LanguageCentre[] {
-  const dataPath = path.join(process.cwd(), "public/data/language-centres/index.json");
-  const raw = JSON.parse(fs.readFileSync(dataPath, "utf-8")) as { centres: LanguageCentre[] };
-  return raw.centres ?? [];
-}
-
-function getFeaturedUniversities(): FeaturedUniversity[] {
-  const dataPath = path.join(process.cwd(), "public/data/institutions.json");
-  const raw = JSON.parse(fs.readFileSync(dataPath, "utf-8"));
-  const bySlug = new Map(raw.institutions.map((i: FeaturedUniversity) => [i.slug, i]));
-  return FEATURED_UNIVERSITY_SLUGS.map((slug) => bySlug.get(slug)).filter(
-    (i): i is FeaturedUniversity => Boolean(i)
-  );
-}
-
-function getFieldCounts(): Record<string, number> {
-  const counts: Record<string, number> = {};
-  for (const cat of FIELD_CATEGORIES) counts[cat.keyword] = 0;
-
-  const uniDir = path.join(process.cwd(), "public/data/universities");
-  for (const uniSlug of fs.readdirSync(uniDir)) {
-    const uniPath = path.join(uniDir, uniSlug);
-    if (!fs.statSync(uniPath).isDirectory()) continue;
-    for (const level of fs.readdirSync(uniPath)) {
-      const indexPath = path.join(uniPath, level, "index.json");
-      if (!fs.existsSync(indexPath)) continue;
-      const raw = JSON.parse(fs.readFileSync(indexPath, "utf-8"));
-      for (const prog of normalizeProgramsList(raw)) {
-        if (typeof prog === "string") continue;
-        const field = String(prog.field ?? "").toLowerCase();
-        if (!field) continue;
-        for (const cat of FIELD_CATEGORIES) {
-          if (field.includes(cat.keyword)) counts[cat.keyword]++;
-        }
-      }
-    }
-  }
-  return counts;
-}
-
-type BlogPostSummary = {
-  slug: string;
-  title: string;
-  category: string;
-  coverImage: string;
-  date: string;
-  readTimeMin: number;
-  excerpt: string;
-};
-
-function getLatestPosts(count: number): BlogPostSummary[] {
-  const indexPath = path.join(process.cwd(), "public/data/blog/index.json");
-  const raw = JSON.parse(fs.readFileSync(indexPath, "utf-8"));
-  return raw.posts.slice(0, count);
-}
-
 function formatDate(iso: string, locale: string): string {
   const localeMap: Record<string, string> = { en: "en-MY", ar: "ar", zh: "zh-CN" };
   return new Date(iso).toLocaleDateString(localeMap[locale] ?? "en-MY", { day: "numeric", month: "short", year: "numeric" });
@@ -121,14 +51,21 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   setRequestLocale(locale);
   const t = await getTranslations("home");
   const tCommon = await getTranslations("common");
-  const featured = getFeaturedUniversities();
-  const latestPosts = getLatestPosts(3);
-  const fieldCounts = getFieldCounts();
-  const allCentres = getLanguageCentres();
+  const [institutions, posts, { fieldCounts }, allCentres] = await Promise.all([
+    getInstitutions(),
+    getBlogPosts(),
+    getDerived(),
+    getLanguageCentreIndex(),
+  ]);
+  const bySlug = new Map<string, FeaturedUniversity>(institutions.map((i) => [i.slug, i]));
+  const featured = FEATURED_UNIVERSITY_SLUGS.map((slug) => bySlug.get(slug)).filter(
+    (i): i is FeaturedUniversity => Boolean(i)
+  );
+  const latestPosts = posts.slice(0, 3);
   // Landing shows a curated subset — same count as the featured universities.
   const institutes = FEATURED_LANGUAGE_CENTRE_SLUGS
     .map((slug) => allCentres.find((c) => c.slug === slug))
-    .filter((c): c is LanguageCentre => Boolean(c));
+    .filter((c): c is LanguageCentreSummary => Boolean(c));
   const howWeHelpSteps = t.raw("howWeHelp.steps") as Array<{ title: string; desc: string; action: string }>;
   const faqItems = t.raw("faq.items") as Array<{ q: string; a: string }>;
   return <main className="overflow-x-hidden bg-[#f5efeb] font-sans text-[#242927]">

@@ -2,7 +2,7 @@ import { Suspense } from "react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import LanguageCentresClient from "@/components/language-centres-client";
 import { wrap, Label } from "@/components/marketing-ui";
-import { loadAllLanguageCentres } from "@/lib/language-centres";
+import { getLanguageCentres } from "@/lib/content";
 import { routing } from "@/i18n/routing";
 
 export function generateStaticParams() {
@@ -16,7 +16,7 @@ export default async function LanguageCentresPage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
-  const centres = loadAllLanguageCentres();
+  const centres = await getLanguageCentres();
   const t = await getTranslations("languageCentresPage");
 
   return (

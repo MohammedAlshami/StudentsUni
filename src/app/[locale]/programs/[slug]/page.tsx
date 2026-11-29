@@ -5,8 +5,9 @@ import { BadgeCheck, GraduationCap, Wallet } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { wrap, Label, Heading, Pill } from "@/components/marketing-ui";
 import { ProgramOfferingsTable } from "@/components/program-offerings-table";
-import { getCanonicalProgram, sortOfferings, type ProgramLevelGroup } from "@/lib/program-catalog";
+import { sortOfferings, type ProgramLevelGroup } from "@/lib/program-catalog";
 import { formatUsdRange } from "@/lib/fees";
+import { getCatalogProgram } from "@/lib/content";
 
 const LEVEL_KEYS: Record<ProgramLevelGroup, string> = {
   foundation: "foundation",
@@ -19,13 +20,17 @@ const LEVEL_KEYS: Record<ProgramLevelGroup, string> = {
   other: "other",
 };
 
+export function generateStaticParams() {
+  return []; // rendered on first visit, then cached
+}
+
 export async function generateMetadata({
   params,
 }: {
   params: Promise<{ locale: string; slug: string }>;
 }): Promise<Metadata> {
   const { locale, slug } = await params;
-  const program = getCanonicalProgram(slug);
+  const program = await getCatalogProgram(slug);
   if (!program) return {};
   const t = await getTranslations({ locale, namespace: "programPage" });
   const title = `${program.title} in Malaysia — Universities, Fees & Requirements`;
@@ -42,7 +47,7 @@ export default async function CanonicalProgramPage({
 }) {
   const { locale, slug } = await params;
   setRequestLocale(locale);
-  const program = getCanonicalProgram(slug);
+  const program = await getCatalogProgram(slug);
   if (!program) notFound();
 
   const t = await getTranslations("programPage");

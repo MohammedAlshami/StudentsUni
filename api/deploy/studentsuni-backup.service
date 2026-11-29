@@ -1,0 +1,8 @@
+[Unit]
+Description=Back up the studentsuni MongoDB database
+After=mongodb.service
+Wants=mongodb.service
+
+[Service]
+Type=oneshot
+ExecStart=/bin/sh %h/projects/studentsuni-api/api/deploy/backup.sh

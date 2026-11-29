@@ -1,44 +1,19 @@
-import fs from "fs";
-import path from "path";
 import { Link } from "@/i18n/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { CalendarDays, Clock, User } from "lucide-react";
 import { wrap, Label, Pill } from "@/components/marketing-ui";
 import { routing } from "@/i18n/routing";
-
-type BlogPost = {
-  slug: string;
-  title: string;
-  category: string;
-  tags: string[];
-  coverImage: string;
-  author: string;
-  date: string;
-  readTimeMin: number;
-  excerpt: string;
-  intro: string[];
-  sections: Array<{
-    heading: string;
-    paragraphs: string[];
-    list?: string[];
-    table?: { caption?: string; headers: string[]; rows: string[][] };
-  }>;
-  faqs?: Array<{ question: string; answer: string }>;
-};
-
-type BlogPostSummary = Omit<BlogPost, "intro" | "sections">;
-
-const BLOG_DIR = path.join(process.cwd(), "public/data/blog");
+import { notFound } from "next/navigation";
+import { getBlogPost, getBlogPosts, usingApi } from "@/lib/content";
 
 function formatDate(iso: string): string {
   return new Date(iso).toLocaleDateString("en-MY", { day: "numeric", month: "long", year: "numeric" });
 }
 
-export function generateStaticParams() {
-  const raw = JSON.parse(fs.readFileSync(path.join(BLOG_DIR, "index.json"), "utf-8"));
-  return routing.locales.flatMap((locale) =>
-    raw.posts.map((p: BlogPostSummary) => ({ locale, slug: p.slug }))
-  );
+export async function generateStaticParams() {
+  if (usingApi) return []; // rendered on first visit, then cached
+  const posts = await getBlogPosts();
+  return routing.locales.flatMap((locale) => posts.map((p) => ({ locale, slug: p.slug })));
 }
 
 export default async function BlogPostPage({
@@ -49,23 +24,10 @@ export default async function BlogPostPage({
   const { locale, slug } = await params;
   setRequestLocale(locale);
   const t = await getTranslations("blogPage");
-  const postPath = path.join(BLOG_DIR, `${slug}.json`);
+  const post = await getBlogPost(slug);
+  if (!post) notFound();
 
-  if (!fs.existsSync(postPath)) {
-    return (
-      <div className="bg-white py-[83px] text-center font-sans text-[#242927]">
-        <h1 className="text-[21px] font-bold">{t("articleNotFound")}</h1>
-        <Link href="/blog" className="mt-[16px] inline-block text-[14px] underline">
-          <span className="inline-block rtl:-scale-x-100">&larr;</span> {t("backToBlog")}
-        </Link>
-      </div>
-    );
-  }
-
-  const post: BlogPost = JSON.parse(fs.readFileSync(postPath, "utf-8"));
-
-  const indexRaw = JSON.parse(fs.readFileSync(path.join(BLOG_DIR, "index.json"), "utf-8"));
-  const allPosts: BlogPostSummary[] = indexRaw.posts;
+  const allPosts = await getBlogPosts();
   const related = allPosts.filter((p) => p.slug !== slug && p.category === post.category).slice(0, 3);
   const fallbackRelated =
     related.length > 0 ? related : allPosts.filter((p) => p.slug !== slug).slice(0, 3);

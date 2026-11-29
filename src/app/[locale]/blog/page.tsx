@@ -1,22 +1,11 @@
-import fs from "fs";
-import path from "path";
 import { ArrowUpRight } from "lucide-react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import BlogClient from "@/components/blog-client";
 import { wrap, Pic, Label, Heading, Pill } from "@/components/marketing-ui";
 import { routing } from "@/i18n/routing";
+import { getBlogPosts } from "@/lib/content";
 
-export type BlogPostSummary = {
-  slug: string;
-  title: string;
-  category: string;
-  tags: string[];
-  coverImage: string;
-  author: string;
-  date: string;
-  readTimeMin: number;
-  excerpt: string;
-};
+export type { BlogPostSummary } from "@/lib/content";
 
 const HERO_IMG =
   "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=1600&q=85";
@@ -25,12 +14,6 @@ const CTA_IMG_1 =
 const CTA_IMG_2 =
   "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=80";
 
-function loadPosts(): BlogPostSummary[] {
-  const indexPath = path.join(process.cwd(), "public/data/blog/index.json");
-  const raw = JSON.parse(fs.readFileSync(indexPath, "utf-8"));
-  return raw.posts;
-}
-
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
@@ -38,7 +21,7 @@ export function generateStaticParams() {
 export default async function BlogPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   setRequestLocale(locale);
-  const posts = loadPosts();
+  const posts = await getBlogPosts();
   const t = await getTranslations("blogPage");
   const tCommon = await getTranslations("common");
 

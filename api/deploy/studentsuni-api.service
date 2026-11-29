@@ -1,0 +1,31 @@
+[Unit]
+Description=StudentsUni content API (FastAPI, 127.0.0.1:5020)
+After=mongodb.service
+Wants=mongodb.service
+StartLimitIntervalSec=0
+
+[Service]
+WorkingDirectory=%h/projects/studentsuni-api/api
+EnvironmentFile=%h/projects/studentsuni-api/api.env
+# systemd's own filesystem sandboxing is silently ignored in user units on this
+# server, so bubblewrap does it. The API sees the system (read-only), its code and
+# its virtualenv: not the rest of the home directory, backups or api.env.
+ExecStart=/usr/bin/bwrap --die-with-parent --new-session --unshare-user --unshare-pid --unshare-ipc --unshare-uts --cap-drop ALL \
+  --ro-bind /usr /usr --symlink usr/bin /bin --symlink usr/lib /lib --symlink usr/lib64 /lib64 \
+  --ro-bind /etc /etc --proc /proc --dev /dev --tmpfs /tmp --tmpfs %h \
+  --ro-bind %h/projects/studentsuni-api/api %h/projects/studentsuni-api/api \
+  --ro-bind %h/projects/studentsuni-api/.venv %h/projects/studentsuni-api/.venv \
+  --remount-ro %h --chdir %h/projects/studentsuni-api/api \
+  %h/projects/studentsuni-api/.venv/bin/python -m uvicorn app.main:create_app --factory --host 127.0.0.1 --port 5020 --workers 1 --limit-concurrency 64 --no-proxy-headers --no-server-header
+Environment=PYTHONUNBUFFERED=1
+Environment=PYTHONDONTWRITEBYTECODE=1
+Restart=always
+RestartSec=5
+
+MemoryMax=300M
+TasksMax=64
+NoNewPrivileges=true
+UMask=0077
+
+[Install]
+WantedBy=default.target

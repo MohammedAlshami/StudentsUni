@@ -1,6 +1,3 @@
-import fs from "fs";
-import path from "path";
-
 export type Offer = {
   label?: string | null;
   price?: number | null;
@@ -37,25 +34,6 @@ export type LanguageCentre = {
   exclusions?: string[] | null;
   sources?: Array<{ url: string; publisher: string; fetched_at: string }> | null;
 };
-
-const CENTRES_DIR = path.join(process.cwd(), "public/data/language-centres");
-
-export function loadLanguageCentre(slug: string): LanguageCentre | null {
-  const file = path.join(CENTRES_DIR, `${slug}.json`);
-  if (!fs.existsSync(file)) return null;
-  return JSON.parse(fs.readFileSync(file, "utf-8")) as LanguageCentre;
-}
-
-export function loadAllLanguageCentres(): LanguageCentre[] {
-  const indexFile = path.join(CENTRES_DIR, "index.json");
-  if (!fs.existsSync(indexFile)) return [];
-  const index = JSON.parse(fs.readFileSync(indexFile, "utf-8")) as {
-    centres: Array<{ slug: string }>;
-  };
-  return index.centres
-    .map((c) => loadLanguageCentre(c.slug))
-    .filter((c): c is LanguageCentre => Boolean(c));
-}
 
 export function formatCentreFee(
   value: number | null | undefined,

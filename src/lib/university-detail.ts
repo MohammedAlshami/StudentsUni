@@ -1,5 +1,15 @@
-import fs from "fs";
-import path from "path";
+// Pure normalisation of university documents. The documents come from
+// src/lib/content (local JSON files or the content API).
+
+export type UniversitySource = {
+  slug: string;
+  info: Record<string, unknown> | null;
+  levels: Array<{
+    level: string;
+    index: unknown;
+    details: Record<string, unknown>;
+  }>;
+};
 
 export type ProgramSummary = {
   slug: string;
@@ -78,16 +88,6 @@ export type NormalizedProgramDetail = {
   hasDetail: boolean;
 };
 
-const UNIVERSITIES_DIR = path.join(process.cwd(), "public/data/universities");
-
-function readJSON(filePath: string): unknown | null {
-  try {
-    return JSON.parse(fs.readFileSync(filePath, "utf-8"));
-  } catch {
-    return null;
-  }
-}
-
 function slugify(s: string): string {
   return s
     .toLowerCase()
@@ -151,14 +151,9 @@ export function normalizeProgramsList(index: unknown): Array<string | Record<str
   return [];
 }
 
-export function detectLevels(slug: string): string[] {
-  const uniDir = path.join(UNIVERSITIES_DIR, slug);
-  if (!fs.existsSync(uniDir)) return [];
-  return fs
-    .readdirSync(uniDir, { withFileTypes: true })
-    .filter((e) => e.isDirectory() && e.name !== "_meta")
-    .map((e) => e.name)
-    .filter((name) => fs.existsSync(path.join(uniDir, name, "index.json")));
+/** Levels that publish a programme index. */
+export function detectLevels(source: UniversitySource): string[] {
+  return source.levels.filter((l) => l.index !== null).map((l) => l.level);
 }
 
 export function entrySlug(raw: string | Record<string, unknown>): string {
@@ -233,16 +228,15 @@ export function loadProgramDetail(
   universityName: string,
   uniSlug: string,
   level: string,
-  raw: string | Record<string, unknown>
+  raw: string | Record<string, unknown>,
+  details: Record<string, unknown>
 ): NormalizedProgramDetail {
   const slugFromEntry = entrySlug(raw);
   const fallbackName = entryFallbackName(raw, slugFromEntry);
   const slug = slugFromEntry || slugify(fallbackName);
-  const uniDir = path.join(UNIVERSITIES_DIR, uniSlug);
 
-  // Schema 1: separate detail file.
-  const detailPath = path.join(uniDir, level, `${slug}.json`);
-  const fileDetail = readJSON(detailPath) as Record<string, unknown> | null;
+  // Schema 1: separate detail document.
+  const fileDetail = (Object.hasOwn(details, slug) ? details[slug] : null) as Record<string, unknown> | null;
   if (fileDetail && typeof fileDetail === "object") {
     const fees = (fileDetail.fees as Record<string, unknown>) ?? {};
     const requirements = (fileDetail.requirements as Record<string, unknown>) ?? {};
@@ -337,15 +331,14 @@ export function loadProgramDetail(
   };
 }
 
-export function getProgramsByLevel(universityName: string, slug: string, levels: string[]): LevelPrograms[] {
-  const uniDir = path.join(UNIVERSITIES_DIR, slug);
+export function getProgramsByLevel(universityName: string, source: UniversitySource): LevelPrograms[] {
+  const slug = source.slug;
 
-  return levels.map((level) => {
-    const indexPath = path.join(uniDir, level, "index.json");
-    const rawPrograms = normalizeProgramsList(readJSON(indexPath));
+  return source.levels.filter((l) => l.index !== null).map(({ level, index, details }) => {
+    const rawPrograms = normalizeProgramsList(index);
 
     const programs: ProgramSummary[] = rawPrograms.map((raw) => {
-      const detail = loadProgramDetail(universityName, slug, level, raw);
+      const detail = loadProgramDetail(universityName, slug, level, raw, details);
       return {
         slug: entrySlug(raw) || slugify(detail.program_name),
         level,

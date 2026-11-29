@@ -1,11 +1,10 @@
-import fs from "fs";
-import path from "path";
 import { Link } from "@/i18n/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { BadgeCheck, Calendar, Clock, GraduationCap, ShieldCheck, Wallet } from "lucide-react";
 import { wrap, Label, Pill } from "@/components/marketing-ui";
-import { normalizeProgramsList, loadProgramDetail, entrySlug } from "@/lib/university-detail";
-import { getCanonicalProgramForOffering } from "@/lib/program-catalog";
+import { notFound } from "next/navigation";
+import { normalizeProgramsList, loadProgramDetail } from "@/lib/university-detail";
+import { getInstitutions, getProgramme, usingApi } from "@/lib/content";
 import { getUniversityGallery } from "@/lib/university-images";
 import { formatUsd } from "@/lib/fees";
 import { routing } from "@/i18n/routing";
@@ -40,39 +39,10 @@ function Fact({ label, value }: { label: string; value: string | null | undefine
   );
 }
 
-function readJSON(filePath: string): unknown | null {
-  try {
-    return JSON.parse(fs.readFileSync(filePath, "utf-8"));
-  } catch {
-    return null;
-  }
-}
-
-export function generateStaticParams() {
-  const uniDir = path.join(process.cwd(), "public/data/universities");
-  const params: Array<{ slug: string; level: string; program: string }> = [];
-
-  for (const slug of fs.readdirSync(uniDir)) {
-    const uniPath = path.join(uniDir, slug);
-    if (!fs.statSync(uniPath).isDirectory()) continue;
-
-    const levels = fs
-      .readdirSync(uniPath, { withFileTypes: true })
-      .filter((e) => e.isDirectory() && e.name !== "_meta")
-      .map((e) => e.name)
-      .filter((name) => fs.existsSync(path.join(uniPath, name, "index.json")));
-
-    for (const level of levels) {
-      const indexPath = path.join(uniPath, level, "index.json");
-      const rawPrograms = normalizeProgramsList(readJSON(indexPath));
-      for (const raw of rawPrograms) {
-        const program = typeof raw === "string" ? raw : entrySlug(raw);
-        if (!program) continue;
-        params.push({ slug, level, program });
-      }
-    }
-  }
-
+export async function generateStaticParams() {
+  if (usingApi) return []; // rendered on first visit, then cached
+  const { listProgrammeParams } = await import("@/lib/content/files");
+  const params = listProgrammeParams();
   return routing.locales.flatMap((locale) => params.map((p) => ({ locale, ...p })));
 }
 
@@ -86,36 +56,19 @@ export default async function ProgramDetailPage({
   const t = await getTranslations("programDetail");
   const tLevels = await getTranslations("levels");
 
-  const uniDir = path.join(process.cwd(), "public/data/universities", slug);
-  const indexPath = path.join(uniDir, level, "index.json");
-  const infoPath = path.join(uniDir, "info.json");
+  const [found, institutionsList] = await Promise.all([getProgramme(slug, level, program), getInstitutions()]);
+  if (!found) notFound();
+  const { university, canonical } = found;
+  const [{ index, details }] = university.levels;
+  const [rawEntry] = normalizeProgramsList(index);
+  const info = university.info as { name?: string; university?: string } | null;
 
-  const rawPrograms = normalizeProgramsList(readJSON(indexPath));
-  const rawEntry = rawPrograms.find((p) => {
-    const s = typeof p === "string" ? p : (p.slug as string) || (p.program_slug as string);
-    return s === program;
-  });
-
-  const info = readJSON(infoPath) as { name?: string; university?: string } | null;
-  const institutionsPath = path.join(process.cwd(), "public/data/institutions.json");
-  const institutionsList = (readJSON(institutionsPath) as { institutions: Array<{ slug: string; name: string; name_ar?: string; name_zh?: string }> } | null)?.institutions ?? [];
   const canonicalName = institutionsList.find((i) => i.slug === slug);
   const universityName = locale === "ar" ? (canonicalName?.name_ar || canonicalName?.name || info?.name || info?.university || slug)
     : locale === "zh" ? (canonicalName?.name_zh || canonicalName?.name || info?.name || info?.university || slug)
     : (canonicalName?.name || info?.name || info?.university || slug);
 
-  if (!rawEntry) {
-    return (
-      <div className="bg-white py-[83px] text-center font-sans text-[#242927]">
-        <h1 className="text-[21px] font-bold">{t("programNotFound")}</h1>
-        <Link href={`/universities/${slug}`} className="mt-[16px] inline-block text-[14px] underline">
-          <span className="inline-block rtl:-scale-x-100">&larr;</span> {t("backToUniversity")}
-        </Link>
-      </div>
-    );
-  }
-
-  const prog = loadProgramDetail(universityName, slug, level, rawEntry);
+  const prog = loadProgramDetail(universityName, slug, level, rawEntry, details);
   const displayName = locale === "ar" ? (prog.program_name_ar || prog.program_name)
     : locale === "zh" ? (prog.program_name_zh || prog.program_name)
     : prog.program_name;
@@ -127,7 +80,6 @@ export default async function ProgramDetailPage({
   const reqs = prog.requirements;
   const hasReqs = Object.values(reqs).some(Boolean);
   const levelLabel = LEVEL_LABEL_KEYS[prog.level] ? tLevels(LEVEL_LABEL_KEYS[prog.level] as "foundation") : prog.level;
-  const canonical = getCanonicalProgramForOffering(slug, level, program);
   const headerImage = getUniversityGallery(slug)[0];
 
   return (

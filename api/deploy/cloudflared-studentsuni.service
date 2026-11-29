@@ -1,0 +1,12 @@
+[Unit]
+Description=Cloudflare Tunnel "studentsuni" (api.malaysia2study.com -> 127.0.0.1:5020)
+After=network-online.target studentsuni-api.service
+Wants=network-online.target
+
+[Service]
+ExecStart=%h/projects/db/opt/cloudflared/cloudflared --no-autoupdate --config %h/projects/studentsuni-api/tunnel/config.yml tunnel run
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

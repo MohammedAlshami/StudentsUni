@@ -1,23 +1,10 @@
-import fs from "fs";
-import path from "path";
 import { Suspense } from "react";
 import { ArrowUpRight } from "lucide-react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import UniversitiesClient from "@/components/universities-client";
 import { wrap, Pic, Label, Heading, Pill } from "@/components/marketing-ui";
-import { getAllUniversityStats } from "@/lib/university-stats";
+import { getDerived, getInstitutions } from "@/lib/content";
 import { routing } from "@/i18n/routing";
-
-type Institution = {
-  slug: string;
-  name: string;
-  name_ar?: string;
-  name_zh?: string;
-  abbr: string;
-  type: string;
-  state: string | null;
-  city: string | null;
-};
 
 const HERO_IMG =
   "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1600&q=85";
@@ -33,10 +20,7 @@ export function generateStaticParams() {
 export default async function UniversitiesPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   setRequestLocale(locale);
-  const dataPath = path.join(process.cwd(), "public/data/institutions.json");
-  const raw = JSON.parse(fs.readFileSync(dataPath, "utf-8"));
-  const institutions: Institution[] = raw.institutions;
-  const stats = getAllUniversityStats(institutions.map((i) => i.slug));
+  const [institutions, { universityStats: stats }] = await Promise.all([getInstitutions(), getDerived()]);
   const t = await getTranslations("universitiesPage");
   const tCommon = await getTranslations("common");
 

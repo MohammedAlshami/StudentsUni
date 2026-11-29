@@ -3,7 +3,7 @@ import { ArrowUpRight } from "lucide-react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import ProgramsClient, { type CanonicalProgramRow } from "@/components/programs-client";
 import { wrap, Pic, Label, Heading, Pill } from "@/components/marketing-ui";
-import { PROGRAM_CATALOG } from "@/lib/program-catalog";
+import { getCatalog } from "@/lib/content";
 import { routing } from "@/i18n/routing";
 
 const HERO_IMG = "https://pub-9f312be7e4a94c53b384bfcf5701085e.r2.dev/studentsuni/images/blog/1509062522246-3755977927d7.jpg";
@@ -20,7 +20,8 @@ export default async function ProgramsPage({ params }: { params: Promise<{ local
   const t = await getTranslations("programsPage");
   const tCommon = await getTranslations("common");
 
-  const programs: CanonicalProgramRow[] = PROGRAM_CATALOG.map((p) => ({
+  const catalog = await getCatalog();
+  const programs: CanonicalProgramRow[] = catalog.programs.map((p) => ({
     slug: p.slug,
     title: p.title,
     field: p.field,
@@ -29,9 +30,7 @@ export default async function ProgramsPage({ params }: { params: Promise<{ local
     feePerYearMin: p.feePerYearMin,
     feePerYearMax: p.feePerYearMax,
   }));
-  const universityCount = new Set(
-    PROGRAM_CATALOG.flatMap((p) => p.offerings.map((o) => o.university_slug))
-  ).size;
+  const universityCount = catalog.universityCount;
 
   return (
     <div className="bg-white font-sans text-[#242927]">

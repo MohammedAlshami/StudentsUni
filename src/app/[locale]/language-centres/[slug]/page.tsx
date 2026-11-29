@@ -2,18 +2,16 @@ import { Link } from "@/i18n/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ArrowLeft, BadgeCheck, GraduationCap, MapPin, Users, Wallet } from "lucide-react";
 import { getLanguageCentreImage } from "@/lib/language-centre-images";
-import {
-  formatCentreFee as money,
-  loadAllLanguageCentres,
-  loadLanguageCentre,
-} from "@/lib/language-centres";
+import { notFound } from "next/navigation";
+import { formatCentreFee as money } from "@/lib/language-centres";
+import { getLanguageCentre, getLanguageCentreIndex, usingApi } from "@/lib/content";
 import { InstitutionDetail } from "@/components/institution-detail";
 import { routing } from "@/i18n/routing";
 
-export function generateStaticParams() {
-  return routing.locales.flatMap((locale) =>
-    loadAllLanguageCentres().map((c) => ({ locale, slug: c.slug }))
-  );
+export async function generateStaticParams() {
+  if (usingApi) return []; // rendered on first visit, then cached
+  const centres = await getLanguageCentreIndex();
+  return routing.locales.flatMap((locale) => centres.map((c) => ({ locale, slug: c.slug })));
 }
 
 export default async function LanguageCentrePage({
@@ -23,22 +21,13 @@ export default async function LanguageCentrePage({
 }) {
   const { locale, slug } = await params;
   setRequestLocale(locale);
-  const centre = loadLanguageCentre(slug);
+  const centre = await getLanguageCentre(slug);
 
   const t = await getTranslations("languageCentrePage");
   const tHome = await getTranslations("home.englishInstitutes");
   const tCommon = await getTranslations("common");
 
-  if (!centre) {
-    return (
-      <div className="bg-white py-[83px] text-center font-sans text-[#242927]">
-        <h1 className="text-[21px] font-bold">{t("notFound")}</h1>
-        <Link href="/language-centres" className="mt-[16px] inline-flex items-center gap-[6px] text-[15px] underline">
-          <ArrowLeft size={15} className="rtl:rotate-180" /> {t("backToList")}
-        </Link>
-      </div>
-    );
-  }
+  if (!centre) notFound();
 
   const image = getLanguageCentreImage(slug);
   const courses = centre.courses ?? [];

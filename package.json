@@ -8,6 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "catalog": "node scripts/build-program-catalog.mjs",
+    "derived": "esbuild scripts/build-derived.ts --bundle --platform=node --log-level=warning --alias:@=./src | node",
     "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
     "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy"
   },
@@ -30,6 +31,7 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "esbuild": "^0.25.4",
     "eslint": "^9",
     "eslint-config-next": "16.3.5",
     "playwright": "^1.63.0",
