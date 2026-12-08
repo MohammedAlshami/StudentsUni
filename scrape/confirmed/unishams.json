@@ -1,0 +1,37 @@
+{
+ "checked": "2026-12-08",
+ "fees": {
+  "degree/bachelor-in-counselling-with-honours": {
+   "total_myr": 39325,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor in Counselling with Honours",
+   "url": "https://unishams.edu.my/component/content/article/bachelor-in-counselling-with-honours?catid=11",
+   "note": "International tuition from the programme page; excludes SST and registration/admin fees.",
+   "matched_by": "hand"
+  },
+  "phd/doctor-of-philosophy": {
+   "total_myr": 22250,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Philosophy",
+   "url": "https://unishams.edu.my/component/content/article/doctor-of-philosophy?catid=11",
+   "note": "International tuition from the programme page; excludes SST and registration/admin fees.",
+   "matched_by": "hand"
+  },
+  "phd/doctor-of-philosophy-in-education": {
+   "total_myr": 16950,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Philosophy in Education",
+   "url": "https://unishams.edu.my/component/content/article/doctor-of-philosophy-in-education?catid=11",
+   "note": "International tuition from the programme page; excludes SST and registration/admin fees.",
+   "matched_by": "hand"
+  },
+  "postgraduate-diploma/postgraduate-diploma-in-education-dpli": {
+   "total_myr": 12000,
+   "per_year_myr": null,
+   "name_in_source": "Postgraduate Diploma in Education",
+   "url": "https://unishams.edu.my/component/content/article/postgraduate-diploma-in-education?catid=11",
+   "note": "International tuition from the programme page; excludes SST and registration/admin fees.",
+   "matched_by": "hand"
+  }
+ }
+}

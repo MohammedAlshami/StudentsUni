@@ -1,0 +1,309 @@
+{
+ "checked": "2026-12-08",
+ "fees": {
+  "bachelor/bachelor-of-communication-hons": {
+   "total_myr": 32900,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Communication with Honours",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-media-technology-hons": {
+   "total_myr": 32900,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Media Technology with Honours",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-science-multimedia-hons": {
+   "total_myr": 32900,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science with Honours (Multimedia)",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-creative-industry-management-hons": {
+   "total_myr": 32900,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Creative Industry Management with Honours",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-science-information-technology-hons": {
+   "total_myr": 32900,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science with Honours (Information Technology)",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-computer-science-hons": {
+   "total_myr": 32900,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Computer Science with Honours",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-science-business-mathematics-hons": {
+   "total_myr": 29400,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science with Honours (Business Mathematics)",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-science-industrial-statistics-hons": {
+   "total_myr": 29400,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science with Honours (Industrial Statistics)",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-science-economics-hons": {
+   "total_myr": 29400,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science Economics with Honours",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-risk-management-insurance-hons": {
+   "total_myr": 29400,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Risk Management and Insurance with Honours",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-science-agribusiness-management-hons": {
+   "total_myr": 29400,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science Agribusiness Management with Honours",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-public-management-hons": {
+   "total_myr": 29400,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Public Management with Honours",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-development-management-hons": {
+   "total_myr": 29400,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Development Management with Honours",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-business-administration-hons": {
+   "total_myr": 29400,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Business Administration with Honours",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-entrepreneurship-hons": {
+   "total_myr": 29400,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Entrepreneurship with Honours",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-international-business-management-hons": {
+   "total_myr": 29400,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of International Business Management with Honours",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-international-affairs-management-hons": {
+   "total_myr": 29400,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of International Affairs Management with Honours",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-technology-management-hons": {
+   "total_myr": 29400,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Technology Management with Honours",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-business-administration-logistics-transportation-hons": {
+   "total_myr": 29400,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Business Administration (Logistics and Transportation) with Honours",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-operations-management-hons": {
+   "total_myr": 29400,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Operations Management with Honours",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-tourism-management-hons": {
+   "total_myr": 29400,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Tourism Management with Honours",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-event-management-hons": {
+   "total_myr": 29400,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Event Management with Honours",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-accountancy-hons": {
+   "total_myr": 35000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Accountancy with Honours",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-accountancy-information-system-hons": {
+   "total_myr": 35000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Accountancy (Information System) with Honours",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-finance-hons": {
+   "total_myr": 33600,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Finance with Honours",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-islamic-finance-banking-hons": {
+   "total_myr": 33600,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Islamic Finance and Banking with Honours",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-muamalat-administration-hons": {
+   "total_myr": 33600,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Muamalat Administration with Honours",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-human-resource-management-hons": {
+   "total_myr": 33600,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Human Resource Management with Honours",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-marketing-hons": {
+   "total_myr": 33600,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Marketing with Honours",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-counselling-hons": {
+   "total_myr": 33600,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Counselling with Honours",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-social-work-management-hons": {
+   "total_myr": 33600,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Social Work Management with Honours",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-business-administration-golf-management-hons": {
+   "total_myr": 33600,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Business Administration (Golf Management) with Honours",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-hospitality-management-hons": {
+   "total_myr": 33600,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Hospitality Management with Honours",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-applied-linguistics-business-administration-hons": {
+   "total_myr": 33600,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Applied Linguistics and Business Administration with Honours",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-applied-history-hons": {
+   "total_myr": 33600,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Applied History with Honours",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-law-hons": {
+   "total_myr": 40000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Law with Honours",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-arts-linguistics-information-technology-hons": {
+   "total_myr": 37600,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Arts in Linguistics and Information Technology (Honours)",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-arts-contemporary-literature-creative-industry-management-hons": {
+   "total_myr": 37600,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Arts in Contemporary Literature and Creative Industry Management (Honours)",
+   "url": "https://drive.google.com/file/d/1ZBVne2hdOeI7gqIGaaGLyklMKNMRppOE/view",
+   "note": "International total tuition from UUM's bachelor fee sheet for 2025/2026; registration, service, accommodation and bond are extra.",
+   "matched_by": "hand"
+  }
+ }
+}

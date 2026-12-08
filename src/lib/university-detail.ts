@@ -24,6 +24,7 @@ export type ProgramSummary = {
   intakes: string[];
   fee: number | null;
   fee_per_year: number | null;
+  not_open_to_international: boolean;
   currency: string;
   description: string | null;
   requirements: NormalizedProgramDetail["requirements"];
@@ -59,6 +60,7 @@ export type NormalizedProgramDetail = {
     currency: string;
     total: number | null;
     per_year: number | null;
+    not_open_to_international?: boolean;
     notes: string;
   };
   requirements: {
@@ -172,6 +174,9 @@ export function entryField(raw: string | Record<string, unknown>): string {
 
 function normalizeFees(fees: Record<string, unknown>): NormalizedProgramDetail["fees"] {
   const notes = (fees.notes as string) || "";
+  if (fees.status === "not_open_to_international") {
+    return { currency: (fees.currency as string) || "MYR", total: null, per_year: null, notes, not_open_to_international: true };
+  }
   if (/unverified|estimated/i.test(notes)) {
     return { currency: (fees.currency as string) || "MYR", total: null, per_year: null, notes };
   }
@@ -352,6 +357,7 @@ export function getProgramsByLevel(universityName: string, source: UniversitySou
         intakes: detail.intakes,
         fee: detail.fees.total,
         fee_per_year: detail.fees.per_year,
+        not_open_to_international: Boolean(detail.fees.not_open_to_international),
         currency: detail.fees.currency,
         description: detail.description,
         requirements: detail.requirements,

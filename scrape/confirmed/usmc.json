@@ -1,0 +1,29 @@
+{
+ "checked": "2026-12-08",
+ "fees": {
+  "pre-university/engineering-foundation-year": {
+   "total_myr": 36200,
+   "per_year_myr": 36200,
+   "name_in_source": "Engineering Foundation Year",
+   "url": "https://www.southampton.ac.uk/my/foundation_programme/foundation_fees.page",
+   "note": "International total for the one-year foundation; visa fees extra. The page does not state the fee year.",
+   "matched_by": "hand"
+  },
+  "bachelors/engineering-foundation-year": {
+   "total_myr": 36200,
+   "per_year_myr": 36200,
+   "name_in_source": "Engineering Foundation Year",
+   "url": "https://www.southampton.ac.uk/my/foundation_programme/foundation_fees.page",
+   "note": "International total for the one-year foundation; visa fees extra. The page does not state the fee year.",
+   "matched_by": "hand"
+  },
+  "bachelors/master-of-engineering-in-electrical-and-electronic-engineering": {
+   "total_myr": null,
+   "per_year_myr": 59950,
+   "name_in_source": "MEng engineering course fees",
+   "url": "https://www.southampton.ac.uk/my/undergraduate/fees_and_funding.page",
+   "note": "Per year for Years 1 and 2 in Malaysia only (Years 3-4 are in the UK, billed in GBP). Page shows 2024/2025 fees.",
+   "matched_by": "hand"
+  }
+ }
+}

@@ -1,0 +1,509 @@
+{
+ "checked": "2026-12-08",
+ "fees": {
+  "bachelor/bachelor-of-communication-strategic-communication-hons": {
+   "total_myr": 71000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor in Communication (Strategic Communication)",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-of-engineering-hons-electronics-majoring-in-telecommunications": {
+   "total_myr": 104000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Engineering Electronics majoring in Telecommunications",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-of-engineering-hons-electronics": {
+   "total_myr": 104000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Engineering Electronics",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-of-engineering-hons-electrical": {
+   "total_myr": 104000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Electrical and Electronics Engineering",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-of-cinematic-arts-hons": {
+   "total_myr": 85000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor in Cinematic Arts",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-of-science-hons-intelligent-robotics": {
+   "total_myr": 85000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science in Intelligent Robotics",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-of-digital-enterprise-management-hons": {
+   "total_myr": 74000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor in Digital Enterprise Management",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-of-analytical-economics-hons": {
+   "total_myr": 74000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor in Analytical Economics",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-of-accounting-hons": {
+   "total_myr": 86000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor in Accounting",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-of-management-hons-odl": {
+   "total_myr": 42000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor in Management (Online Distance Education)",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-marketing-hons": {
+   "total_myr": 74000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor in Marketing",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-of-business-management-hons": {
+   "total_myr": 74000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor in Business Management",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-of-multimedia-hons-advertising-design": {
+   "total_myr": 85000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Multimedia (Advertising Design)",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-of-finance-hons": {
+   "total_myr": 74000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor in Finance",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-of-engineering-hons-electronics-majoring-in-computer": {
+   "total_myr": 104000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Engineering Electronics majoring in Computer",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-of-information-technology-hons": {
+   "total_myr": 85000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Information Technology",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-of-computer-science-hons-artificial-intelligence": {
+   "total_myr": 85000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Computer Science (Artificial Intelligence)",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-of-information-technology-hons-security-technology": {
+   "total_myr": 85000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Information Technology (Security Technology)",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-of-information-technology-hons-data-communications-and-networking": {
+   "total_myr": 85000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Information Technology (Data Communication and Networking)",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-of-information-technology-hons-business-intelligence-and-analytics": {
+   "total_myr": 85000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Information Technology (Business Intelligence and Analytics)",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-of-science-hons-applied-artificial-intelligence": {
+   "total_myr": 85000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science in Applied Artificial Intelligence",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-of-engineering-hons-mechanical": {
+   "total_myr": 104000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Mechanical Engineering",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-of-electronics-engineering-robotics-and-automation-hons": {
+   "total_myr": 104000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Electronics Engineering (Robotics & Automation)",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-of-digital-technology-hons": {
+   "total_myr": 85000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Digital Technology",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-of-business-administration-hons-human-resource-management": {
+   "total_myr": 74000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor in Business Administration (Human Resource Management)",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-of-business-administration-hons-marketing-management": {
+   "total_myr": 74000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor in Business Administration (Marketing Management)",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-of-business-administration-hons-banking-and-finance": {
+   "total_myr": 74000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor in Business Administration (Banking and Finance)",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-of-business-administration-hons-international-business": {
+   "total_myr": 74000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Business Administration (International Business)",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-of-business-administration-hons-digital-business-management": {
+   "total_myr": 74000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Business Administration (Digital Business Management)",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-applied-communication": {
+   "total_myr": 29000,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Applied Communication",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-creative-multimedia": {
+   "total_myr": 33000,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Creative Multimedia",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-cinematography": {
+   "total_myr": 33000,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Cinematography",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-information-technology": {
+   "total_myr": 31000,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Information Technology",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-finance": {
+   "total_myr": 29000,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Finance",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-management": {
+   "total_myr": 29000,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Management",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-3d-modelling-and-animation": {
+   "total_myr": 34000,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in 3D Modelling and Animation",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-creative-audio": {
+   "total_myr": 33000,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Creative Audio",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-accounting": {
+   "total_myr": 35000,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Accounting",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-business-administration": {
+   "total_myr": 29000,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Business Administration",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-digital-business": {
+   "total_myr": 29000,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Digital Business",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-electronic-engineering": {
+   "total_myr": 34000,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Electronic Engineering",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-mechanical-engineering": {
+   "total_myr": 34000,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Mechanical Engineering",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "foundation/foundation-in-communication": {
+   "total_myr": 12000,
+   "per_year_myr": null,
+   "name_in_source": "Foundation in Communication",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "foundation/foundation-in-creative-multimedia": {
+   "total_myr": 12000,
+   "per_year_myr": null,
+   "name_in_source": "Foundation in Creative Multimedia",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "foundation/foundation-in-engineering": {
+   "total_myr": 12000,
+   "per_year_myr": null,
+   "name_in_source": "Foundation in Engineering",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "foundation/foundation-in-management": {
+   "total_myr": 12000,
+   "per_year_myr": null,
+   "name_in_source": "Foundation in Management",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "foundation/foundation-in-business": {
+   "total_myr": 12000,
+   "per_year_myr": null,
+   "name_in_source": "Foundation in Business",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/October-2026-Pricing-16-JUNE-2026-update-UG-Fee-International-Fee-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "same name"
+  },
+  "master/master-of-creative-multimedia-by-coursework": {
+   "total_myr": 24650,
+   "per_year_myr": null,
+   "name_in_source": "Master in Creative Multimedia",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/2026-Pricing-30-JUNE-2026-UPDATE-PG-Fee-Structure-International-Update-21-04-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "hand"
+  },
+  "master/master-of-philosophy-communication-by-research": {
+   "total_myr": 10650,
+   "per_year_myr": null,
+   "name_in_source": "Master of Philosophy in Communication",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/2026-Pricing-30-JUNE-2026-UPDATE-PG-Fee-Structure-International-Update-21-04-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "hand"
+  },
+  "master/master-of-computer-science-software-engineering-via-odl-by-coursework": {
+   "total_myr": 18400,
+   "per_year_myr": null,
+   "name_in_source": "Master in Computer Science (online)",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/2026-Pricing-30-JUNE-2026-UPDATE-PG-Fee-Structure-International-Update-21-04-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "hand"
+  },
+  "master/master-of-science-creative-multimedia-by-research": {
+   "total_myr": 6150,
+   "per_year_myr": null,
+   "name_in_source": "Master of Science in Creative Multimedia",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/2026-Pricing-30-JUNE-2026-UPDATE-PG-Fee-Structure-International-Update-21-04-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "hand"
+  },
+  "master/master-of-engineering-in-telecommunications-by-coursework": {
+   "total_myr": 25875,
+   "per_year_myr": null,
+   "name_in_source": "Master of Engineering in Telecommunications",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/2026-Pricing-30-JUNE-2026-UPDATE-PG-Fee-Structure-International-Update-21-04-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "hand"
+  },
+  "master/master-of-engineering-science-by-research": {
+   "total_myr": 6150,
+   "per_year_myr": null,
+   "name_in_source": "Master of Engineering Science",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/2026-Pricing-30-JUNE-2026-UPDATE-PG-Fee-Structure-International-Update-21-04-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "hand"
+  },
+  "master/master-of-philosophy-management-by-research": {
+   "total_myr": 8100,
+   "per_year_myr": null,
+   "name_in_source": "Master of Philosophy in Management",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/2026-Pricing-30-JUNE-2026-UPDATE-PG-Fee-Structure-International-Update-21-04-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "hand"
+  },
+  "master/master-of-business-administration-by-coursework": {
+   "total_myr": 23600,
+   "per_year_myr": null,
+   "name_in_source": "Master in Business Administration",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/2026-Pricing-30-JUNE-2026-UPDATE-PG-Fee-Structure-International-Update-21-04-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "hand"
+  },
+  "master/master-of-science-in-engineering-business-management-by-coursework": {
+   "total_myr": 25250,
+   "per_year_myr": null,
+   "name_in_source": "Master of Science in Engineering Business Management",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/2026-Pricing-30-JUNE-2026-UPDATE-PG-Fee-Structure-International-Update-21-04-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "hand"
+  },
+  "master/executive-master-of-business-administration-via-odl-by-coursework": {
+   "total_myr": 16500,
+   "per_year_myr": null,
+   "name_in_source": "Executive Master in Business Administration",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/2026-Pricing-30-JUNE-2026-UPDATE-PG-Fee-Structure-International-Update-21-04-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "hand"
+  },
+  "phd/phd-engineering-by-research": {
+   "total_myr": 12750,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Philosophy in Engineering",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/2026-Pricing-30-JUNE-2026-UPDATE-PG-Fee-Structure-International-Update-21-04-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "hand"
+  },
+  "phd/phd-management-by-research": {
+   "total_myr": 14700,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Philosophy in Management",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/2026-Pricing-30-JUNE-2026-UPDATE-PG-Fee-Structure-International-Update-21-04-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "hand"
+  },
+  "phd/phd-creative-multimedia-by-research": {
+   "total_myr": 12750,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Philosophy in Creative Multimedia",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/2026-Pricing-30-JUNE-2026-UPDATE-PG-Fee-Structure-International-Update-21-04-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "hand"
+  },
+  "phd/phd-communication-by-research": {
+   "total_myr": 17250,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Philosophy (Communication)",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/2026-Pricing-30-JUNE-2026-UPDATE-PG-Fee-Structure-International-Update-21-04-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "hand"
+  },
+  "phd/doctor-of-business-administration-by-coursework-and-dissertation": {
+   "total_myr": 27600,
+   "per_year_myr": null,
+   "name_in_source": "Doctor in Business Administration",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/2026-Pricing-30-JUNE-2026-UPDATE-PG-Fee-Structure-International-Update-21-04-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "hand"
+  },
+  "phd/phd-law-by-research": {
+   "total_myr": 19200,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Philosophy in Law",
+   "url": "https://www.mmu.edu.my/wp-content/uploads/2026/06/2026-Pricing-30-JUNE-2026-UPDATE-PG-Fee-Structure-International-Update-21-04-2026.pdf",
+   "note": "MMU 2026 international fee schedule; before 6% SST.",
+   "matched_by": "hand"
+  }
+ }
+}

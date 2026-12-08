@@ -1,0 +1,333 @@
+{
+ "checked": "2026-12-08",
+ "fees": {
+  "bachelor/bachelor-accounting": {
+   "total_myr": 59000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor in Accounting",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-business-administration": {
+   "total_myr": 54000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Business Administration",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-property-management": {
+   "total_myr": 54000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Property Management",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-computer-graphic-design": {
+   "total_myr": 56500,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor in Computer Graphic Design",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-industrial-design": {
+   "total_myr": 69000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor in Industrial Design",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-software-engineering": {
+   "total_myr": 49000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Software Engineering",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-electronic-engineering": {
+   "total_myr": 60500,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Electronic Engineering with Honours",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-traditional-chinese-medicine": {
+   "total_myr": 92000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Traditional Chinese Medicine",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-early-childhood-education": {
+   "total_myr": 49000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Early Childhood Education",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "bachelor/bachelor-psychology": {
+   "total_myr": 53500,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Psychology",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-marketing": {
+   "total_myr": 40800,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Marketing",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-logistics-management": {
+   "total_myr": 40800,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Logistics Management",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-international-business": {
+   "total_myr": 40800,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in International Business",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-business-administration": {
+   "total_myr": 40800,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Business Administration",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-financial-analysis": {
+   "total_myr": 40800,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Financial Analysis",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-tourism-management": {
+   "total_myr": 41800,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Tourism Management",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-accountancy": {
+   "total_myr": 40800,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Accountancy",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-advertising-design": {
+   "total_myr": 44300,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Advertising Design",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-industrial-design": {
+   "total_myr": 45300,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Industrial Design",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-multimedia-design": {
+   "total_myr": 44500,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Multimedia Design",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-visual-art": {
+   "total_myr": 41300,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Visual Art",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-computer-science": {
+   "total_myr": 41800,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Computer Science",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-information-technology": {
+   "total_myr": 41800,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Information Technology",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-electrical-electronic-engineering": {
+   "total_myr": 42800,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Electrical and Electronic Engineering",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-journalism": {
+   "total_myr": 41800,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Journalism",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-english-language": {
+   "total_myr": 39800,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in English Language",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-early-childhood-education": {
+   "total_myr": 39800,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Early Childhood Education",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-chinese-studies": {
+   "total_myr": 39800,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Chinese Studies",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "foundation/foundation-in-traditional-chinese-medicine": {
+   "total_myr": 27000,
+   "per_year_myr": null,
+   "name_in_source": "Foundation in Traditional Chinese Medicine",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "postgraduate/master-business-administration": {
+   "total_myr": 43000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Business Administration",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "postgraduate/master-science-computer-science": {
+   "total_myr": 39000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Science in Computer Science",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "postgraduate/master-engineering-science": {
+   "total_myr": 39000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Engineering Science",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "postgraduate/master-communication": {
+   "total_myr": 25000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Communication",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "postgraduate/master-education": {
+   "total_myr": 41610,
+   "per_year_myr": null,
+   "name_in_source": "Master in Education",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "postgraduate/master-english-language-studies": {
+   "total_myr": 40600,
+   "per_year_myr": null,
+   "name_in_source": "Master in English Language Studies",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "postgraduate/master-arts-chinese-studies": {
+   "total_myr": 27000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Arts in Chinese Studies",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "postgraduate/master-chinese-studies": {
+   "total_myr": 40600,
+   "per_year_myr": null,
+   "name_in_source": "Master of Chinese Studies",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "postgraduate/doctor-business-administration": {
+   "total_myr": 39340,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Business Administration",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "postgraduate/doctor-philosophy-chinese-studies": {
+   "total_myr": 93660,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Chinese Studies",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "postgraduate/doctor-chinese-studies": {
+   "total_myr": 93660,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Chinese Studies",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  },
+  "postgraduate/doctor-philosophy-global-chinese-cultural-studies": {
+   "total_myr": 39660,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Philosophy in Global Chinese and Cultural Studies",
+   "url": "https://www.southern.edu.my/wp-content/uploads/2025/12/2026-INT-STUDENT-SCHOOL-FEE.REV_.pdf",
+   "note": "International tuition and miscellaneous fees, 2026; other charges (RM7,500) are extra.",
+   "matched_by": "same name"
+  }
+ }
+}

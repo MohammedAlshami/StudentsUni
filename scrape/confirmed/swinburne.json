@@ -1,0 +1,45 @@
+{
+ "checked": "2026-12-08",
+ "fees": {
+  "bachelors-degree/bachelor-of-engineering-civil-hons": {
+   "total_myr": null,
+   "per_year_myr": 51520,
+   "name_in_source": "Civil (Engineering)",
+   "url": "https://swinburne.edu.my/wp-content/uploads/2026/Tuition%20Fees_2026_Potrait_19%20Nov_Digital.pdf",
+   "note": "International tuition from the Swinburne Sarawak 2026 tuition fee sheet; SST is extra. Per year.",
+   "matched_by": "hand"
+  },
+  "bachelors-degree/bachelor-of-engineering-electrical-and-electronic": {
+   "total_myr": null,
+   "per_year_myr": 51520,
+   "name_in_source": "Electrical and Electronic (Engineering)",
+   "url": "https://swinburne.edu.my/wp-content/uploads/2026/Tuition%20Fees_2026_Potrait_19%20Nov_Digital.pdf",
+   "note": "International tuition from the Swinburne Sarawak 2026 tuition fee sheet; SST is extra. Per year.",
+   "matched_by": "hand"
+  },
+  "bachelors-degree/bachelor-of-engineering-mechanical-engineering": {
+   "total_myr": null,
+   "per_year_myr": 51520,
+   "name_in_source": "Mechanical (Engineering)",
+   "url": "https://swinburne.edu.my/wp-content/uploads/2026/Tuition%20Fees_2026_Potrait_19%20Nov_Digital.pdf",
+   "note": "International tuition from the Swinburne Sarawak 2026 tuition fee sheet; SST is extra. Per year.",
+   "matched_by": "hand"
+  },
+  "bachelors-degree/bachelor-of-commerce-accounting-finance": {
+   "total_myr": null,
+   "per_year_myr": 39440,
+   "name_in_source": "Accounting and Finance (Business)",
+   "url": "https://swinburne.edu.my/wp-content/uploads/2026/Tuition%20Fees_2026_Potrait_19%20Nov_Digital.pdf",
+   "note": "International tuition from the Swinburne Sarawak 2026 tuition fee sheet; SST is extra. Per year.",
+   "matched_by": "hand"
+  },
+  "pre-university-foundation-studies/swinburne-foundation-studies-information-technology-multimedia": {
+   "total_myr": 29040,
+   "per_year_myr": null,
+   "name_in_source": "Foundation Studies - IT/Multimedia",
+   "url": "https://swinburne.edu.my/wp-content/uploads/2026/Tuition%20Fees_2026_Potrait_19%20Nov_Digital.pdf",
+   "note": "International tuition from the Swinburne Sarawak 2026 tuition fee sheet; SST is extra.",
+   "matched_by": "hand"
+  }
+ }
+}

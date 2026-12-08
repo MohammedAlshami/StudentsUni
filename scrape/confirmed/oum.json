@@ -1,0 +1,213 @@
+{
+ "checked": "2026-12-08",
+ "fees": {
+  "bachelors/bachelor-of-education-tesl-hons": {
+   "total_myr": 31104,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Education (TESL) with Honours",
+   "url": "https://www.oum.edu.my/programmes-offered-at-oum/undergraduate/bachelor-of-education-tesl-with-honours/",
+   "note": "International learner total from the OUM programme page; registration, processing, resource fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-islamic-studies-islamic-management-hons": {
+   "total_myr": 25632,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Islamic Studies (Islamic Management) with Honours",
+   "url": "https://www.oum.edu.my/programmes-offered-at-oum/undergraduate/bachelor-of-islamic-studies-islamic-management-with-honours/",
+   "note": "International learner total from the OUM programme page; registration, processing, resource fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-communication-hons": {
+   "total_myr": 26208,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Communication with Honours",
+   "url": "https://www.oum.edu.my/programmes-offered-at-oum/undergraduate/bachelor-of-communication-with-honours/",
+   "note": "International learner total from the OUM programme page; registration, processing, resource fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "doctorate/doctor-of-philosophy-science": {
+   "total_myr": 39804,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Philosophy (Science)",
+   "url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/doctor-of-philosophy-science/",
+   "note": "International learner total from the OUM programme page; registration, processing, resource fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "doctorate/doctor-of-nursing": {
+   "total_myr": 49380,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Nursing",
+   "url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/doctor-of-nursing/",
+   "note": "International learner total from the OUM programme page; registration, processing, resource fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "doctorate/phd-business-administration": {
+   "total_myr": 32554,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Philosophy (Business Administration)",
+   "url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/doctor-of-philosophy-business-administration/",
+   "note": "International learner total from the OUM programme page; registration, processing, resource fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "doctorate/doctor-of-education-edd": {
+   "total_myr": 37944,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Education",
+   "url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/doctor-of-education/",
+   "note": "International learner total from the OUM programme page; registration, processing, resource fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "doctorate/doctor-of-philosophy-education": {
+   "total_myr": 31608,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Philosophy (Education)",
+   "url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/doctor-of-philosophy-education/",
+   "note": "International learner total from the OUM programme page; registration, processing, resource fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "doctorate/doctor-of-business-administration": {
+   "total_myr": 51792,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Business Administration",
+   "url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/doctor-of-business-administration/",
+   "note": "International learner total from the OUM programme page; registration, processing, resource fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "doctorate/phd-information-technology": {
+   "total_myr": 36267,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Philosophy (Information Technology)",
+   "url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/doctor-of-philosophy-information-technology/",
+   "note": "International learner total from the OUM programme page; registration, processing, resource fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "masters/master-of-instructional-design-and-technology": {
+   "total_myr": 23840,
+   "per_year_myr": null,
+   "name_in_source": "Master of Instructional Design and Technology",
+   "url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/master-of-instructional-design-and-technology/",
+   "note": "International learner total from the OUM programme page; registration, processing, resource fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "masters/master-of-education": {
+   "total_myr": 22092,
+   "per_year_myr": null,
+   "name_in_source": "Master of Education",
+   "url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/master-of-education/",
+   "note": "International learner total from the OUM programme page; registration, processing, resource fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "masters/master-of-islamic-studies": {
+   "total_myr": 19280,
+   "per_year_myr": null,
+   "name_in_source": "Master of Islamic Studies",
+   "url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/master-of-islamic-studies/",
+   "note": "International learner total from the OUM programme page; registration, processing, resource fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "masters/master-of-management": {
+   "total_myr": 28938,
+   "per_year_myr": null,
+   "name_in_source": "Master of Management",
+   "url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/master-of-management/",
+   "note": "International learner total from the OUM programme page; registration, processing, resource fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "masters/master-of-nursing": {
+   "total_myr": 25280,
+   "per_year_myr": null,
+   "name_in_source": "Master of Nursing",
+   "url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/master-of-nursing/",
+   "note": "International learner total from the OUM programme page; registration, processing, resource fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "masters/master-of-occupational-safety-and-health-risk-management": {
+   "total_myr": 27258,
+   "per_year_myr": null,
+   "name_in_source": "Master of Occupational Safety and Health Risk Management",
+   "url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/master-of-occupational-safety-and-health-risk-management/",
+   "note": "International learner total from the OUM programme page; registration, processing, resource fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "masters/master-of-project-management": {
+   "total_myr": 26560,
+   "per_year_myr": null,
+   "name_in_source": "Master of Project Management",
+   "url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/master-of-project-management/",
+   "note": "International learner total from the OUM programme page; registration, processing, resource fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "masters/master-of-quality-management": {
+   "total_myr": 30240,
+   "per_year_myr": null,
+   "name_in_source": "Master of Quality Management (With SIRIM Certification)",
+   "url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/master-of-quality-management/",
+   "note": "International learner total from the OUM programme page; registration, processing, resource fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "masters/master-of-facility-management": {
+   "total_myr": 31200,
+   "per_year_myr": null,
+   "name_in_source": "Master of Facility Management (With SIRIM Certification)",
+   "url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/master-of-facility-management/",
+   "note": "International learner total from the OUM programme page; registration, processing, resource fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "masters/master-of-psychology": {
+   "total_myr": 24682,
+   "per_year_myr": null,
+   "name_in_source": "Master of Psychology",
+   "url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/master-of-psychology/",
+   "note": "International learner total from the OUM programme page; registration, processing, resource fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "masters/master-of-information-technology": {
+   "total_myr": 29920,
+   "per_year_myr": null,
+   "name_in_source": "Master of Information Technology",
+   "url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/master-of-information-technology/",
+   "note": "International learner total from the OUM programme page; registration, processing, resource fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "masters/master-of-human-resource-management": {
+   "total_myr": 28014,
+   "per_year_myr": null,
+   "name_in_source": "Master of Human Resource Management",
+   "url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/master-of-human-resource-management/",
+   "note": "International learner total from the OUM programme page; registration, processing, resource fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "masters/master-of-english-studies": {
+   "total_myr": 27930,
+   "per_year_myr": null,
+   "name_in_source": "Master of English Studies",
+   "url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/master-of-english-studies/",
+   "note": "International learner total from the OUM programme page; registration, processing, resource fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "masters/master-of-business-administration": {
+   "total_myr": 35490,
+   "per_year_myr": null,
+   "name_in_source": "Master of Business Administration",
+   "url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/master-of-business-administration/",
+   "note": "International learner total from the OUM programme page; registration, processing, resource fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "masters/master-of-early-childhood-education": {
+   "total_myr": 25200,
+   "per_year_myr": null,
+   "name_in_source": "Master of Early Childhood Education",
+   "url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/master-of-early-childhood-education/",
+   "note": "International learner total from the OUM programme page; registration, processing, resource fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "postgraduate-diploma/postgraduate-diploma-in-teaching-pgdt": {
+   "total_myr": 11100,
+   "per_year_myr": null,
+   "name_in_source": "Postgraduate Diploma in Teaching",
+   "url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/postgraduate-diploma-in-teaching/",
+   "note": "International learner total from the OUM programme page; registration, processing, resource fees and SST are extra.",
+   "matched_by": "hand"
+  }
+ }
+}

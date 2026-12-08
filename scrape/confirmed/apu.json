@@ -1,0 +1,317 @@
+{
+ "checked": "2026-12-08",
+ "fees": {
+  "diploma/diploma-ict": {
+   "total_myr": 54200,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Information & Communication Technology",
+   "url": "http://www.apu.edu.my/course/diploma-in-ict",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "mqa code"
+  },
+  "diploma/diploma-business-information-technology": {
+   "total_myr": 54200,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Business Information Technology",
+   "url": "http://www.apu.edu.my/course/diploma-in-business-information-technology",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "mqa code"
+  },
+  "diploma/diploma-business-administration": {
+   "total_myr": 54200,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Business Administration",
+   "url": "http://www.apu.edu.my/course/diploma-in-business-administration",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "mqa code"
+  },
+  "diploma/diploma-accounting": {
+   "total_myr": 54200,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Accounting",
+   "url": "http://www.apu.edu.my/course/diploma-in-accounting",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "mqa code"
+  },
+  "diploma/diploma-mechatronic-engineering": {
+   "total_myr": 54200,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Mechatronic Engineering",
+   "url": "http://www.apu.edu.my/course/diploma-in-mechatronic-engineering",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "mqa code"
+  },
+  "diploma/diploma-design-media": {
+   "total_myr": 54200,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Design & Media",
+   "url": "http://www.apu.edu.my/course/diploma-in-design-media",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-international-studies": {
+   "total_myr": 54200,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in International Studies",
+   "url": "http://www.apu.edu.my/course/diploma-in-international-studies",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-hotel-management": {
+   "total_myr": 54200,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Hotel Management",
+   "url": "http://www.apu.edu.my/course/diploma-in-hotel-management",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "mqa code"
+  },
+  "diploma/diploma-events-management": {
+   "total_myr": 54200,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Events Management",
+   "url": "http://www.apu.edu.my/course/diploma-in-events-management",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "mqa code"
+  },
+  "diploma/diploma-psychology": {
+   "total_myr": 54200,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Psychology",
+   "url": "http://www.apu.edu.my/course/diploma-in-psychology",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "same name"
+  },
+  "masters/msc-software-engineering": {
+   "total_myr": 42000,
+   "per_year_myr": null,
+   "name_in_source": "MSc in Software Engineering",
+   "url": "http://www.apu.edu.my/course/msc-in-software-engineering",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "mqa code"
+  },
+  "masters/msc-artificial-intelligence": {
+   "total_myr": 45800,
+   "per_year_myr": null,
+   "name_in_source": "Master of Science in Artificial Intelligence",
+   "url": "http://www.apu.edu.my/course/msc-in-artificial-intelligence",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "mqa code"
+  },
+  "masters/msc-cyber-security": {
+   "total_myr": 45800,
+   "per_year_myr": null,
+   "name_in_source": "Master of Science in Cyber Security",
+   "url": "http://www.apu.edu.my/course/msc-in-cyber-security",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "mqa code"
+  },
+  "masters/msc-data-science-business-analytics": {
+   "total_myr": 45800,
+   "per_year_myr": null,
+   "name_in_source": "MSc in Data Science and Business Analytics",
+   "url": "http://www.apu.edu.my/course/msc-in-data-science-and-business-analytics",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "same name"
+  },
+  "masters/msc-information-technology-management": {
+   "total_myr": 42000,
+   "per_year_myr": null,
+   "name_in_source": "MSc in Information Technology Management",
+   "url": "http://www.apu.edu.my/course/msc-information-technoloy-management",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "same name"
+  },
+  "masters/msc-digital-transformation": {
+   "total_myr": 42000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Science In Digital Transformation",
+   "url": "http://www.apu.edu.my/course/msc-in-digital-transformation",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "mqa code"
+  },
+  "masters/mba": {
+   "total_myr": 42000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Business Administration",
+   "url": "http://www.apu.edu.my/course/msc-of-business-administration",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "mqa code"
+  },
+  "masters/mba-digital-leadership": {
+   "total_myr": 42000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Business Administration with a specialism in Digital Leadership",
+   "url": "http://www.apu.edu.my/course/msc-of-business-administration-digital-leadership",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "same name"
+  },
+  "masters/mba-ai": {
+   "total_myr": 42000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Business Administration with a specialism in Artificial Intelligence (MBAi)",
+   "url": "http://www.apu.edu.my/course/msc-of-business-administration-ai",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "same name"
+  },
+  "masters/mba-oil-gas-management": {
+   "total_myr": 42000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Business Administration with a specialism in Oil and Gas Management",
+   "url": "http://www.apu.edu.my/course/msc-of-business-administration-oil-and-gas-management",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "same name"
+  },
+  "masters/msc-digital-marketing": {
+   "total_myr": 42000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Science in Digital Marketing",
+   "url": "http://www.apu.edu.my/course/msc-of-science-digital-marketing",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "mqa code"
+  },
+  "masters/master-project-management": {
+   "total_myr": 42000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Project Management",
+   "url": "http://www.apu.edu.my/course/msc-of-project-management",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "mqa code"
+  },
+  "masters/master-accounting": {
+   "total_myr": 42000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Accounting",
+   "url": "http://www.apu.edu.my/course/msc-in-accounting",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "mqa code"
+  },
+  "masters/master-accounting-forensic-analysis": {
+   "total_myr": 42000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Accounting in Forensic Analysis",
+   "url": "http://www.apu.edu.my/course/msc-in-accounting-forensic-analysis",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "same name"
+  },
+  "masters/master-finance": {
+   "total_myr": 42000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Finance",
+   "url": "http://www.apu.edu.my/course/msc-of-finance",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "mqa code"
+  },
+  "masters/msc-actuarial-science": {
+   "total_myr": 42000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Science in Actuarial Science",
+   "url": "http://www.apu.edu.my/course/msc-in-actuarial-science",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "mqa code"
+  },
+  "masters/msc-actuarial-science-business-analytics": {
+   "total_myr": 42000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Science in Actuarial Science with a specialism in Business Analytics",
+   "url": "http://www.apu.edu.my/course/msc-in-actuarial-science-business-analytics",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "same name"
+  },
+  "masters/msc-actuarial-science-economics": {
+   "total_myr": 42000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Science in Actuarial Science with a specialism in Economics",
+   "url": "http://www.apu.edu.my/course/msc-in-actuarial-science-economics",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "same name"
+  },
+  "masters/ma-design-innovation-management": {
+   "total_myr": 42000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Arts in Design Innovation Management",
+   "url": "http://www.apu.edu.my/course/msc-of-arts-innovation-management",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "mqa code"
+  },
+  "masters/mphil-engineering": {
+   "total_myr": 32000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Philosophy in Engineering",
+   "url": "http://www.apu.edu.my/course/msc-of-philosophy-engineering",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "mqa code"
+  },
+  "masters/msc-computing": {
+   "total_myr": 32000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Science in Computing",
+   "url": "http://www.apu.edu.my/course/msc-of-science-computing",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "mqa code"
+  },
+  "masters/mphil-immersive-technologies-video-game-studies": {
+   "total_myr": 32000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Philosophy in Immersive Technologies and Video Game Studies",
+   "url": "http://www.apu.edu.my/course/master-philosophy-immersive-technologies-video-game-studies",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "same name"
+  },
+  "masters/mphil-management": {
+   "total_myr": 32000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Philosophy in Management",
+   "url": "http://www.apu.edu.my/course/msc-of-philosophy-management",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "mqa code"
+  },
+  "masters/med-learning-design-technology": {
+   "total_myr": 34800,
+   "per_year_myr": null,
+   "name_in_source": "Master of Education in Learning Design and Technology",
+   "url": "http://www.apu.edu.my/course/msc-in-education-in-learning-design-and-technology",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "mqa code"
+  },
+  "phd/phd-computing": {
+   "total_myr": 50800,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Philosophy in Computing",
+   "url": "http://www.apu.edu.my/course/phd-in-computing",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "same name"
+  },
+  "phd/phd-technology": {
+   "total_myr": 50800,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Philosophy in Technology",
+   "url": "http://www.apu.edu.my/course/phd-in-technology",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "same name"
+  },
+  "phd/phd-management": {
+   "total_myr": 50800,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Philosophy in Management",
+   "url": "http://www.apu.edu.my/course/phd-in-management",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "same name"
+  },
+  "phd/phd-finance": {
+   "total_myr": 50800,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Philosophy in Finance",
+   "url": "http://www.apu.edu.my/course/phd-in-finance",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "same name"
+  },
+  "phd/phd-engineering": {
+   "total_myr": 50800,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Philosophy in Engineering",
+   "url": "http://www.apu.edu.my/course/phd-in-philosophy-engineering",
+   "note": "International total from the APU course page; deposits, other charges and 6% SST are extra.",
+   "matched_by": "same name"
+  }
+ }
+}

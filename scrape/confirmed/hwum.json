@@ -1,0 +1,181 @@
+{
+ "checked": "2026-12-08",
+ "fees": {
+  "foundation/foundation-in-business": {
+   "total_myr": 34200,
+   "per_year_myr": null,
+   "name_in_source": "Foundation in Business",
+   "url": "https://www.hw.ac.uk/document-library/malaysia/study/Fee-International.pdf",
+   "note": "International tuition total, 2026/27 fee structure (as of October 2026); 6% SST is extra.",
+   "matched_by": "hand"
+  },
+  "foundation/foundation-in-science": {
+   "total_myr": 37470,
+   "per_year_myr": null,
+   "name_in_source": "Foundation in Science",
+   "url": "https://www.hw.ac.uk/document-library/malaysia/study/Fee-International.pdf",
+   "note": "International tuition total, 2026/27 fee structure (as of October 2026); 6% SST is extra.",
+   "matched_by": "hand"
+  },
+  "degree/bachelor-of-business-administration": {
+   "total_myr": 144360,
+   "per_year_myr": null,
+   "name_in_source": "Business Administration",
+   "url": "https://www.hw.ac.uk/document-library/malaysia/study/Fee-International.pdf",
+   "note": "International tuition total, 2026/27 fee structure (as of October 2026); 6% SST is extra.",
+   "matched_by": "hand"
+  },
+  "degree/bsc-hons-psychology-with-management": {
+   "total_myr": 144360,
+   "per_year_myr": null,
+   "name_in_source": "Psychology with Management",
+   "url": "https://www.hw.ac.uk/document-library/malaysia/study/Fee-International.pdf",
+   "note": "International tuition total, 2026/27 fee structure (as of October 2026); 6% SST is extra.",
+   "matched_by": "hand"
+  },
+  "degree/ma-hons-accounting-and-business-finance": {
+   "total_myr": 144360,
+   "per_year_myr": null,
+   "name_in_source": "Accounting and Business Finance",
+   "url": "https://www.hw.ac.uk/document-library/malaysia/study/Fee-International.pdf",
+   "note": "International tuition total, 2026/27 fee structure (as of October 2026); 6% SST is extra.",
+   "matched_by": "hand"
+  },
+  "degree/ma-hons-business-and-finance": {
+   "total_myr": 144360,
+   "per_year_myr": null,
+   "name_in_source": "Business and Finance",
+   "url": "https://www.hw.ac.uk/document-library/malaysia/study/Fee-International.pdf",
+   "note": "International tuition total, 2026/27 fee structure (as of October 2026); 6% SST is extra.",
+   "matched_by": "hand"
+  },
+  "degree/ma-hons-international-business-management": {
+   "total_myr": 144360,
+   "per_year_myr": null,
+   "name_in_source": "International Business Management",
+   "url": "https://www.hw.ac.uk/document-library/malaysia/study/Fee-International.pdf",
+   "note": "International tuition total, 2026/27 fee structure (as of October 2026); 6% SST is extra.",
+   "matched_by": "hand"
+  },
+  "degree/bsc-hons-actuarial-science": {
+   "total_myr": 155760,
+   "per_year_myr": null,
+   "name_in_source": "Actuarial Science",
+   "url": "https://www.hw.ac.uk/document-library/malaysia/study/Fee-International.pdf",
+   "note": "International tuition total, 2026/27 fee structure (as of October 2026); 6% SST is extra.",
+   "matched_by": "hand"
+  },
+  "degree/bsc-hons-statistical-data-science": {
+   "total_myr": 155760,
+   "per_year_myr": null,
+   "name_in_source": "Statistical Data Science",
+   "url": "https://www.hw.ac.uk/document-library/malaysia/study/Fee-International.pdf",
+   "note": "International tuition total, 2026/27 fee structure (as of October 2026); 6% SST is extra.",
+   "matched_by": "hand"
+  },
+  "degree/bsc-hons-computing-science": {
+   "total_myr": 145200,
+   "per_year_myr": null,
+   "name_in_source": "Computing Science",
+   "url": "https://www.hw.ac.uk/document-library/malaysia/study/Fee-International.pdf",
+   "note": "International tuition total, 2026/27 fee structure (as of October 2026); 6% SST is extra.",
+   "matched_by": "hand"
+  },
+  "degree/bsc-hons-information-systems-with-data-analytics": {
+   "total_myr": 145200,
+   "per_year_myr": null,
+   "name_in_source": "Information Systems with Data Analytics",
+   "url": "https://www.hw.ac.uk/document-library/malaysia/study/Fee-International.pdf",
+   "note": "International tuition total, 2026/27 fee structure (as of October 2026); 6% SST is extra.",
+   "matched_by": "hand"
+  },
+  "degree/meng-chemical-engineering": {
+   "total_myr": 224640,
+   "per_year_myr": null,
+   "name_in_source": "Chemical Engineering",
+   "url": "https://www.hw.ac.uk/document-library/malaysia/study/Fee-International.pdf",
+   "note": "International tuition total, 2026/27 fee structure (as of October 2026); 6% SST is extra.",
+   "matched_by": "hand"
+  },
+  "degree/meng-electrical-and-electronic-engineering": {
+   "total_myr": 224640,
+   "per_year_myr": null,
+   "name_in_source": "Electrical and Electronic Engineering",
+   "url": "https://www.hw.ac.uk/document-library/malaysia/study/Fee-International.pdf",
+   "note": "International tuition total, 2026/27 fee structure (as of October 2026); 6% SST is extra.",
+   "matched_by": "hand"
+  },
+  "degree/meng-mechanical-engineering": {
+   "total_myr": 224640,
+   "per_year_myr": null,
+   "name_in_source": "Mechanical Engineering",
+   "url": "https://www.hw.ac.uk/document-library/malaysia/study/Fee-International.pdf",
+   "note": "International tuition total, 2026/27 fee structure (as of October 2026); 6% SST is extra.",
+   "matched_by": "hand"
+  },
+  "degree/meng-hons-civil-engineering": {
+   "total_myr": 224640,
+   "per_year_myr": null,
+   "name_in_source": "Civil Engineering",
+   "url": "https://www.hw.ac.uk/document-library/malaysia/study/Fee-International.pdf",
+   "note": "International tuition total, 2026/27 fee structure (as of October 2026); 6% SST is extra.",
+   "matched_by": "hand"
+  },
+  "masters/master-of-business-administration": {
+   "total_myr": 69750,
+   "per_year_myr": null,
+   "name_in_source": "Master of Business Administration",
+   "url": "https://www.hw.ac.uk/document-library/malaysia/study/Fee-International.pdf",
+   "note": "International tuition total, 2026/27 fee structure (as of October 2026); 6% SST is extra.",
+   "matched_by": "hand"
+  },
+  "masters/msc-business-strategy-leadership-and-change": {
+   "total_myr": 60260,
+   "per_year_myr": null,
+   "name_in_source": "Business Strategy, Leadership and Change",
+   "url": "https://www.hw.ac.uk/document-library/malaysia/study/Fee-International.pdf",
+   "note": "International tuition total, 2026/27 fee structure (as of October 2026); 6% SST is extra.",
+   "matched_by": "hand"
+  },
+  "masters/msc-petroleum-engineering": {
+   "total_myr": 60260,
+   "per_year_myr": null,
+   "name_in_source": "Petroleum Engineering",
+   "url": "https://www.hw.ac.uk/document-library/malaysia/study/Fee-International.pdf",
+   "note": "International tuition total, 2026/27 fee structure (as of October 2026); 6% SST is extra.",
+   "matched_by": "hand"
+  },
+  "phd/phd-building": {
+   "total_myr": null,
+   "per_year_myr": 44600,
+   "name_in_source": "Building",
+   "url": "https://www.hw.ac.uk/document-library/malaysia/study/Fee-International.pdf",
+   "note": "International full-time research tuition per year, 2026/27; 6% SST is extra.",
+   "matched_by": "hand"
+  },
+  "phd/phd-business-and-administration": {
+   "total_myr": null,
+   "per_year_myr": 40200,
+   "name_in_source": "Business and Administration",
+   "url": "https://www.hw.ac.uk/document-library/malaysia/study/Fee-International.pdf",
+   "note": "International full-time research tuition per year, 2026/27; 6% SST is extra.",
+   "matched_by": "hand"
+  },
+  "phd/phd-engineering-and-engineering-trades": {
+   "total_myr": null,
+   "per_year_myr": 44600,
+   "name_in_source": "Engineering and Engineering Trades",
+   "url": "https://www.hw.ac.uk/document-library/malaysia/study/Fee-International.pdf",
+   "note": "International full-time research tuition per year, 2026/27; 6% SST is extra.",
+   "matched_by": "hand"
+  },
+  "phd/phd-social-and-behavioural-science": {
+   "total_myr": null,
+   "per_year_myr": 40200,
+   "name_in_source": "Social and Behavioural Science",
+   "url": "https://www.hw.ac.uk/document-library/malaysia/study/Fee-International.pdf",
+   "note": "International full-time research tuition per year, 2026/27; 6% SST is extra.",
+   "matched_by": "hand"
+  }
+ }
+}

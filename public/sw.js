@@ -23,6 +23,8 @@ self.addEventListener("fetch", (event) => {
 
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
+  // Never keep copies of the admin page.
+  if (/(^|\/)admin(\/|$)/.test(url.pathname)) return;
 
   // Navigations: network-first, fall back to cache, then offline page.
   if (request.mode === "navigate") {

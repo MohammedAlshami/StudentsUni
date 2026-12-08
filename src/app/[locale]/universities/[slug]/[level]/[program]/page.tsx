@@ -161,8 +161,10 @@ export default async function ProgramDetailPage({
                 value={formatUsd(fee.per_year, fee.currency)}
               />
               {fee.notes && <p className="mt-[10px] text-[12px] italic text-black/50">{fee.notes}</p>}
-              {!hasFees && (
-                <p className="py-[12px] text-[13px] text-black/40">{t("feeComingSoon")}</p>
+              {fee.not_open_to_international ? (
+                <p className="py-[12px] text-[14px] font-semibold">{t("notOpenInternational")}</p>
+              ) : (
+                !hasFees && <p className="py-[12px] text-[13px] text-black/40">{t("feeComingSoon")}</p>
               )}
             </div>
           </section>

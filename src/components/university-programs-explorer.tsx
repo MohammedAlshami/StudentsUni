@@ -189,7 +189,7 @@ export function UniversityProgramsExplorer({
                 <span className="text-[14px] font-medium text-brand">{levelLabel(p.levelKey)}</span>
                 <span className={`${type.title} mt-3 block text-[23px] leading-[1.3] group-hover:text-brand`}>{localised(p, p.name, p.name_ar, p.name_zh)}</span>
                 <span className="mb-6 mt-2.5 block text-[14px] text-black/55">{[localised(p, p.field, p.field_ar, p.field_zh), p.duration].filter(Boolean).join(" · ")}</span>
-                <span className="mt-auto self-start rounded-full bg-[#f4f4f2] px-4 py-2 text-[13px] font-medium">{fee ?? t("feePending")}</span>
+                <span className="mt-auto self-start rounded-full bg-[#f4f4f2] px-4 py-2 text-[13px] font-medium">{fee ?? (p.not_open_to_international ? t("notOpenInternational") : t("feePending"))}</span>
               </span>
             </button>
           );
@@ -256,7 +256,7 @@ export function UniversityProgramsExplorer({
                   <div className="rounded-[16px] bg-[#f4f4f2] p-[14px]">
                     <span className="block text-[10px] font-bold uppercase tracking-[.08em] text-black/45">{t("tuition")}</span>
                     <span className="mt-[2px] block font-semibold text-brand">
-                      {feeText ?? t("feePending")}
+                      {feeText ?? (selected.not_open_to_international ? t("notOpenInternational") : t("feePending"))}
                     </span>
                   </div>
                   <div className="rounded-[16px] bg-[#f4f4f2] p-[14px]">

@@ -1,0 +1,413 @@
+{
+ "checked": "2026-12-08",
+ "fees": {
+  "bachelor/bachelor-of-arts-and-social-sciences": {
+   "total_myr": null,
+   "per_year_myr": 53280,
+   "name_in_source": "Bachelor of Arts and Social Sciences",
+   "url": "https://www.monash.edu.my/study/undergraduate/arts-social-sciences/bachelor-arts-social-sciences",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-digital-media-and-communication": {
+   "total_myr": null,
+   "per_year_myr": 53280,
+   "name_in_source": "Bachelor of Digital Media and Communication",
+   "url": "https://www.monash.edu.my/study/undergraduate/arts-social-sciences/bachelor-of-digital-media-and-communication",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-arts-honours": {
+   "total_myr": null,
+   "per_year_myr": 51360,
+   "name_in_source": "Bachelor of Arts (Honours)",
+   "url": "https://www.monash.edu.my/study/undergraduate/arts-social-sciences/bachelor-arts-honours",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-business-and-commerce": {
+   "total_myr": null,
+   "per_year_myr": 54240,
+   "name_in_source": "Bachelor of Business and Commerce",
+   "url": "https://www.monash.edu.my/study/undergraduate/business/bachelor-business-commerce",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-business-and-commerce-honours": {
+   "total_myr": null,
+   "per_year_myr": 54240,
+   "name_in_source": "Bachelor of Business and Commerce (Honours)",
+   "url": "https://www.monash.edu.my/study/undergraduate/business/bachelor-business-commerce-honours",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-business-and-commerce-bachelor-of-digital-media-and-communication": {
+   "total_myr": null,
+   "per_year_myr": 54240,
+   "name_in_source": "Bachelor of Business and Commerce and Bachelor of Digital Media and Communication",
+   "url": "https://www.monash.edu.my/study/undergraduate/business/bachelor-business-commerce-bachelor-communication",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-business-and-commerce-bachelor-of-computer-science": {
+   "total_myr": null,
+   "per_year_myr": 57600,
+   "name_in_source": "Bachelor of Business and Commerce and Bachelor of Computer Science",
+   "url": "https://www.monash.edu.my/study/undergraduate/business/bachelor-business-commerce-bachelor-computer-science",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-digital-business": {
+   "total_myr": null,
+   "per_year_myr": 54240,
+   "name_in_source": "Bachelor of Digital Business",
+   "url": "https://www.monash.edu.my/study/undergraduate/business/bachelor-of-digital-business",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-in-actuarial-analytics": {
+   "total_myr": null,
+   "per_year_myr": 57600,
+   "name_in_source": "Bachelor in Actuarial Analytics",
+   "url": "https://www.monash.edu.my/study/undergraduate/business/bachelor-in-actuarial-analytics",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-civil-engineering-honours": {
+   "total_myr": null,
+   "per_year_myr": 68160,
+   "name_in_source": "Bachelor of Civil Engineering (Honours)",
+   "url": "https://www.monash.edu.my/study/undergraduate/engineering/bachelor-of-engineering-honours-in-civil-engineering",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-chemical-engineering-honours": {
+   "total_myr": null,
+   "per_year_myr": 68160,
+   "name_in_source": "Bachelor of Chemical Engineering (Honours)",
+   "url": "https://www.monash.edu.my/study/undergraduate/engineering/bachelor-of-engineering-honours-in-chemical-engineering",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-electrical-and-computer-systems-engineering-honours": {
+   "total_myr": null,
+   "per_year_myr": 68160,
+   "name_in_source": "Bachelor of Electrical and Computer Systems Engineering (Honours)",
+   "url": "https://www.monash.edu.my/study/undergraduate/engineering/bachelor-of-engineering-honours-in-electrical-and-computer-systems-engineering",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-mechanical-engineering-honours": {
+   "total_myr": null,
+   "per_year_myr": 68160,
+   "name_in_source": "Bachelor of Mechanical Engineering (Honours)",
+   "url": "https://www.monash.edu.my/study/undergraduate/engineering/bachelor-of-engineering-honours-in-mechanical-engineering",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-robotics-and-mechatronics-engineering-honours": {
+   "total_myr": null,
+   "per_year_myr": 68160,
+   "name_in_source": "Bachelor of Robotics and Mechatronics Engineering (Honours)",
+   "url": "https://www.monash.edu.my/study/undergraduate/engineering/bachelor-of-engineering-honours-in-mechatronics-engineering",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-software-engineering-honours": {
+   "total_myr": null,
+   "per_year_myr": 68160,
+   "name_in_source": "Bachelor of Software Engineering (Honours)",
+   "url": "https://www.monash.edu.my/study/undergraduate/engineering/bachelor-of-software-engineering-honours",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-materials-engineering-honours": {
+   "total_myr": null,
+   "per_year_myr": 68160,
+   "name_in_source": "Bachelor of Materials Engineering (Honours)",
+   "url": "https://www.monash.edu.my/study/undergraduate/engineering/bachelor-of-materials-engineering-honours",
+   "note": "International annual tuition for 2027 for years 1 and 2 in Malaysia; years 3 and 4 are in Australia and priced in AUD.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-biomedical-engineering-honours": {
+   "total_myr": null,
+   "per_year_myr": 68160,
+   "name_in_source": "Bachelor of Biomedical Engineering (Honours)",
+   "url": "https://www.monash.edu.my/study/undergraduate/engineering/bachelor-of-biomedical-engineering-honours",
+   "note": "International annual tuition for 2027 for years 1 and 2 in Malaysia; years 3 and 4 are in Australia and priced in AUD.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-computer-science": {
+   "total_myr": null,
+   "per_year_myr": 57600,
+   "name_in_source": "Bachelor of Computer Science",
+   "url": "https://www.monash.edu.my/study/undergraduate/information-technology/bachelor-computer-science",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-computer-science-honours": {
+   "total_myr": null,
+   "per_year_myr": 57120,
+   "name_in_source": "Bachelor of Computer Science (Honours)",
+   "url": "https://www.monash.edu.my/study/undergraduate/information-technology/bachelor-of-computer-science-honours",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-computer-science-in-data-science": {
+   "total_myr": null,
+   "per_year_myr": 57600,
+   "name_in_source": "Bachelor of Computer Science in Data Science",
+   "url": "https://www.monash.edu.my/study/undergraduate/information-technology/bachelor-of-computer-science-in-data-science",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-computer-science-in-artificial-intelligence": {
+   "total_myr": null,
+   "per_year_myr": 57600,
+   "name_in_source": "Bachelor of Computer Science in Artificial Intelligence",
+   "url": "https://www.monash.edu.my/study/undergraduate/information-technology/bachelor-of-computer-science-in-artificial-intelligence",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-medical-science-and-doctor-of-medicine": {
+   "total_myr": null,
+   "per_year_myr": 148320,
+   "name_in_source": "Bachelor of Medical Science and Doctor of Medicine",
+   "url": "https://www.monash.edu.my/study/undergraduate/jeffrey-cheah-school-medicine-health-sciences/bachelor-medical-science-doctor-medicine",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-human-nutrition": {
+   "total_myr": null,
+   "per_year_myr": 63360,
+   "name_in_source": "Bachelor of Human Nutrition",
+   "url": "https://www.monash.edu.my/study/undergraduate/jeffrey-cheah-school-medicine-health-sciences/bachelor-of-human-nutrition",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-medical-science-honours": {
+   "total_myr": null,
+   "per_year_myr": 62880,
+   "name_in_source": "Bachelor of Medical Science (Honours)",
+   "url": "https://www.monash.edu.my/study/undergraduate/jeffrey-cheah-school-medicine-health-sciences/bachelor-medical-science-honours",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-health-sciences-honours": {
+   "total_myr": null,
+   "per_year_myr": 53760,
+   "name_in_source": "Bachelor of Health Sciences (Honours)",
+   "url": "https://www.monash.edu.my/study/undergraduate/jeffrey-cheah-school-medicine-health-sciences/bachelor-of-health-sciences-honours",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-psychology": {
+   "total_myr": null,
+   "per_year_myr": 53280,
+   "name_in_source": "Bachelor of Psychology",
+   "url": "https://www.monash.edu.my/study/undergraduate/jeffrey-cheah-school-medicine-health-sciences/bachelor-of-psychology",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-psychological-science-and-business": {
+   "total_myr": null,
+   "per_year_myr": 54240,
+   "name_in_source": "Bachelor of Psychology and Business",
+   "url": "https://www.monash.edu.my/study/undergraduate/jeffrey-cheah-school-medicine-health-sciences/bachelor-psychology-and-business",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-psychological-science-honours": {
+   "total_myr": null,
+   "per_year_myr": 53760,
+   "name_in_source": "Bachelor of Psychology (Honours)",
+   "url": "https://www.monash.edu.my/study/undergraduate/jeffrey-cheah-school-medicine-health-sciences/bachelor-psychology-honours",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-pharmacy-honours": {
+   "total_myr": null,
+   "per_year_myr": 74400,
+   "name_in_source": "Bachelor of Pharmacy (Honours)",
+   "url": "https://www.monash.edu.my/study/undergraduate/pharmacy/bachelor-pharmacy",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-pharmaceutical-science": {
+   "total_myr": null,
+   "per_year_myr": 63360,
+   "name_in_source": "Bachelor of Pharmaceutical Science",
+   "url": "https://www.monash.edu.my/study/undergraduate/pharmacy/bachelor-of-pharmaceutical-science",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-science": {
+   "total_myr": null,
+   "per_year_myr": 63360,
+   "name_in_source": "Bachelor of Science",
+   "url": "https://www.monash.edu.my/study/undergraduate/science/bachelor-science",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-medical-bioscience": {
+   "total_myr": null,
+   "per_year_myr": 64800,
+   "name_in_source": "Bachelor of Medical Bioscience",
+   "url": "https://www.monash.edu.my/study/undergraduate/science/bachelor-science-medical-bioscience",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-food-science-and-technology": {
+   "total_myr": null,
+   "per_year_myr": 63360,
+   "name_in_source": "Bachelor of Food Science and Technology",
+   "url": "https://www.monash.edu.my/study/undergraduate/science/bachelor-science-food-science-technology",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-science-honours": {
+   "total_myr": null,
+   "per_year_myr": 62400,
+   "name_in_source": "Bachelor of Science (Honours)",
+   "url": "https://www.monash.edu.my/study/undergraduate/science/bachelor-science-honours",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-applied-data-science": {
+   "total_myr": null,
+   "per_year_myr": 63360,
+   "name_in_source": "Bachelor of Applied Data Science",
+   "url": "https://www.monash.edu.my/study/undergraduate/science/bachelor-of-applied-data-science",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "master/master-of-biomedical-science": {
+   "total_myr": null,
+   "per_year_myr": 57600,
+   "name_in_source": "Master of Biomedical Science",
+   "url": "https://www.monash.edu.my/study/postgraduate-and-research/medicine-health-sciences/master-biomedical-science",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "master/master-of-engineering-science-research": {
+   "total_myr": null,
+   "per_year_myr": 57600,
+   "name_in_source": "Master of Engineering Science (Research)",
+   "url": "https://www.monash.edu.my/study/postgraduate-and-research/engineering/master-engineering-science-research",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "master/master-of-philosophy-business": {
+   "total_myr": null,
+   "per_year_myr": 57600,
+   "name_in_source": "Master of Philosophy (Business)",
+   "url": "https://www.monash.edu.my/study/postgraduate-and-research/business/master-philosophy",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "master/master-of-philosophy-information-technology": {
+   "total_myr": null,
+   "per_year_myr": 57600,
+   "name_in_source": "Master of Philosophy (Information Technology)",
+   "url": "https://www.monash.edu.my/study/postgraduate-and-research/information-technology/master-philosophy",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "master/master-of-science-research": {
+   "total_myr": null,
+   "per_year_myr": 57600,
+   "name_in_source": "Master of Science (Research)",
+   "url": "https://www.monash.edu.my/study/postgraduate-and-research/science/master-science",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "master/master-of-pharmaceutical-science": {
+   "total_myr": null,
+   "per_year_myr": 57600,
+   "name_in_source": "Master of Pharmaceutical Science",
+   "url": "https://www.monash.edu.my/study/postgraduate-and-research/pharmacy/master-of-pharmaceutical-science",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "master/master-of-international-business": {
+   "total_myr": 77760,
+   "per_year_myr": null,
+   "name_in_source": "Master of International Business",
+   "url": "https://www.monash.edu.my/study/postgraduate-and-research/business/master-international-business",
+   "note": "International total course fee for 2027, two-year entry level; shorter entry levels cost less.",
+   "matched_by": "hand"
+  },
+  "master/master-of-business-information-systems": {
+   "total_myr": 77760,
+   "per_year_myr": null,
+   "name_in_source": "Master of Business Information Systems",
+   "url": "https://www.monash.edu.my/study/postgraduate-and-research/information-technology/master-business-information-systems",
+   "note": "International total course fee for 2027, two-year entry level; shorter entry levels cost less.",
+   "matched_by": "hand"
+  },
+  "phd/doctor-of-philosophy-science": {
+   "total_myr": null,
+   "per_year_myr": 57600,
+   "name_in_source": "Doctor of Philosophy (Science)",
+   "url": "https://www.monash.edu.my/study/postgraduate-and-research/science/phd",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "phd/doctor-of-philosophy-information-technology": {
+   "total_myr": null,
+   "per_year_myr": 57600,
+   "name_in_source": "Doctor of Philosophy (Information Technology)",
+   "url": "https://www.monash.edu.my/study/postgraduate-and-research/information-technology/phd",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "phd/doctor-of-philosophy-medicine-and-health-science": {
+   "total_myr": null,
+   "per_year_myr": 57600,
+   "name_in_source": "Doctor of Philosophy (Medicine and Health Science)",
+   "url": "https://www.monash.edu.my/study/postgraduate-and-research/medicine-health-sciences/phd",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "phd/doctor-of-philosophy-arts-and-social-sciences": {
+   "total_myr": null,
+   "per_year_myr": 57600,
+   "name_in_source": "Doctor of Philosophy (Arts and Social Sciences)",
+   "url": "https://www.monash.edu.my/study/postgraduate-and-research/arts-social-sciences/phd",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "phd/doctor-of-philosophy-business": {
+   "total_myr": null,
+   "per_year_myr": 57600,
+   "name_in_source": "Doctor of Philosophy (Business)",
+   "url": "https://www.monash.edu.my/study/postgraduate-and-research/business/phd",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "phd/doctor-of-philosophy-engineering": {
+   "total_myr": null,
+   "per_year_myr": 57600,
+   "name_in_source": "Doctor of Philosophy (Engineering)",
+   "url": "https://www.monash.edu.my/study/postgraduate-and-research/engineering/phd",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "phd/doctor-of-philosophy-pharmacy": {
+   "total_myr": null,
+   "per_year_myr": 57600,
+   "name_in_source": "Doctor of Philosophy (Pharmacy)",
+   "url": "https://www.monash.edu.my/study/postgraduate-and-research/pharmacy/doctor-of-philosophy-phd",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  },
+  "postgraduate-diploma/postgraduate-diploma-in-business-and-commerce": {
+   "total_myr": null,
+   "per_year_myr": 49440,
+   "name_in_source": "Postgraduate Diploma in Business and Commerce",
+   "url": "https://www.monash.edu.my/study/postgraduate-and-research/business/diploma-business-commerce",
+   "note": "International annual tuition for 2027 from the Monash Malaysia course page.",
+   "matched_by": "hand"
+  }
+ }
+}

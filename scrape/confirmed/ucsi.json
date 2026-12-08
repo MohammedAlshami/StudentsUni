@@ -1,0 +1,653 @@
+{
+ "checked": "2026-12-08",
+ "fees": {
+  "bachelor/ba-hons-branding-and-advertising": {
+   "total_myr": 86869,
+   "per_year_myr": null,
+   "name_in_source": "BA (Hons) Branding and Advertising",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/ba-hons-business-administration": {
+   "total_myr": 87100,
+   "per_year_myr": null,
+   "name_in_source": "BA (Hons) Business Administration",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/ba-hons-english-language-communication": {
+   "total_myr": 89528,
+   "per_year_myr": null,
+   "name_in_source": "BA (Hons) English Language & Communication",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/ba-hons-fashion-design-with-marketing": {
+   "total_myr": 97830,
+   "per_year_myr": null,
+   "name_in_source": "BA (Hons) Fashion Design with Marketing",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/ba-hons-game-design": {
+   "total_myr": 92673,
+   "per_year_myr": null,
+   "name_in_source": "BA (Hons) Game Design",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/ba-hons-supply-chain-operations-management": {
+   "total_myr": 82795,
+   "per_year_myr": null,
+   "name_in_source": "BA (Hons) Supply Chain Operations Management",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-arts-hons-accounting": {
+   "total_myr": 90265,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Arts (Hons) Accounting",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-arts-hons-accounting-finance": {
+   "total_myr": 90265,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Arts (Hons) Accounting & Finance",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-arts-hons-graphic-design": {
+   "total_myr": 90862,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Arts (Hons) in Graphic Design",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-arts-hons-interior-architecture": {
+   "total_myr": 83140,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Arts (Hons) Interior Architecture",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-arts-hons-logistics-management": {
+   "total_myr": 81715,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Arts (Hons) Logistics Management",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-arts-hons-marketing": {
+   "total_myr": 86740,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Arts (Hons) Marketing",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-arts-hons-multimedia-design": {
+   "total_myr": 98853,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Arts (Hons) Multimedia Design",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-arts-hons-psychology": {
+   "total_myr": 95010,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Arts (Hons) Psychology",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-computer-engineering-artificial-intelligence-with-honours": {
+   "total_myr": 122590,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Computer Engineering (Artificial Intelligence) with Honours",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-creative-arts-hons-3d-animation-design": {
+   "total_myr": 95381,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Creative Arts (Hons) in 3D Animation Design",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-electrical-electronic-engineering-with-honours": {
+   "total_myr": 120950,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Electrical & Electronic Engineering with Honours",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-financial-economics-hons": {
+   "total_myr": 87010,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Financial Economics (Hons)",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-hons-chemical-engineering": {
+   "total_myr": 114550,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of (Hons) Chemical Engineering",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-hons-civil-engineering": {
+   "total_myr": 114400,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of (Hons) Civil Engineering",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-hons-mechanical-engineering": {
+   "total_myr": 114700,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of (Hons) Mechanical Engineering",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-hons-mechatronic-engineering": {
+   "total_myr": 120000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of (Hons) Mechatronic Engineering",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-hons-petroleum-engineering": {
+   "total_myr": 115000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of (Hons) Petroleum Engineering",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-hospitality-administration": {
+   "total_myr": 89545,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Hospitality Administration",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-music-hons-classical-music": {
+   "total_myr": 134000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Music (Hons) Classical Music",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-music-hons-contemporary-music": {
+   "total_myr": 134000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Music (Hons) Contemporary Music",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-nursing-hons": {
+   "total_myr": 95060,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Nursing (Hons)",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra. Springhill campus.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-optometry-hons": {
+   "total_myr": 131400,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Optometry (Hons)",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-pharmacy-hons": {
+   "total_myr": 182500,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Pharmacy (Hons)",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-quantity-surveying-hons": {
+   "total_myr": 83110,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Quantity Surveying (Hons)",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-science-hons-actuarial-science": {
+   "total_myr": 91945,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science (Hons) Actuarial Science",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-science-hons-actuarial-science-finance": {
+   "total_myr": 92200,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science (Hons) Actuarial Science and Finance",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-science-hons-aquatic-science": {
+   "total_myr": 102115,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science (Hons) Aquatic Science",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-science-hons-architecture": {
+   "total_myr": 102500,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science (Hons) in Architecture",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-science-hons-biotechnology": {
+   "total_myr": 103988,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science (Hons) Biotechnology",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-science-hons-business-information-system": {
+   "total_myr": 101015,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science (Hons) Business Information System",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-science-hons-finance-investment": {
+   "total_myr": 87405,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science (Hons) Finance & Investment",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-science-hons-food-science-nutrition": {
+   "total_myr": 100953,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science (Hons) Food Science & Nutrition",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-science-hons-nutrition-with-wellness": {
+   "total_myr": 108104,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science (Hons) Nutrition with Wellness",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/doctor-of-medicine": {
+   "total_myr": 411100,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Medicine",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra. Springhill campus.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-3d-animation-design": {
+   "total_myr": 63270,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in 3D Animation Design",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-aquaculture-with-entrepreneurship": {
+   "total_myr": 55416,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Aquaculture with Entrepreneurship",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-architectural-studies": {
+   "total_myr": 57240,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Architectural Studies",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-culinary-arts": {
+   "total_myr": 54405,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Culinary Arts",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-fashion-design": {
+   "total_myr": 62970,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Fashion Design",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-finance": {
+   "total_myr": 54650,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Finance",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-graphic-design": {
+   "total_myr": 66110,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Graphic Design",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-hotel-management": {
+   "total_myr": 55830,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Hotel Management",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-information-technology": {
+   "total_myr": 59695,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Information Technology",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-interior-architecture": {
+   "total_myr": 53080,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Interior Architecture",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-logistics-management": {
+   "total_myr": 54170,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Logistics Management",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-management": {
+   "total_myr": 53960,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Management",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-music-performance": {
+   "total_myr": 73050,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Music Performance",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "doctoral/doctor-of-business-administration-dba": {
+   "total_myr": 80260,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Business Administration (DBA)",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "doctoral/doctor-of-philosophy-business-and-management": {
+   "total_myr": 61177,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Philosophy (Business and Management)",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "doctoral/doctor-of-philosophy-engineering-ph-d": {
+   "total_myr": 51600,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Philosophy (Engineering) (Ph.D.)",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "doctoral/doctor-of-philosophy-in-architecture-phd": {
+   "total_myr": 44400,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Philosophy in Architecture (PhD)",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "doctoral/doctor-of-philosophy-pharmaceutical-sciences": {
+   "total_myr": 65160,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Philosophy (Pharmaceutical Sciences)",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "doctoral/doctorate-of-philosophy-science": {
+   "total_myr": 74000,
+   "per_year_myr": null,
+   "name_in_source": "Doctorate of Philosophy (Science)",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "doctoral/industrial-phd-in-engineering": {
+   "total_myr": 64200,
+   "per_year_myr": null,
+   "name_in_source": "Industrial PhD in Engineering",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "master/m-b-a-blue-ocean-strategy": {
+   "total_myr": 40200,
+   "per_year_myr": null,
+   "name_in_source": "M.B.A. (Blue Ocean Strategy)",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra. Kuching campus.",
+   "matched_by": "hand"
+  },
+  "master/m-sc-applied-sciences-by-research": {
+   "total_myr": 38000,
+   "per_year_myr": null,
+   "name_in_source": "M.Sc. (Applied Sciences) by Research",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "master/m-sc-biotechnology": {
+   "total_myr": 46920,
+   "per_year_myr": null,
+   "name_in_source": "M.Sc. (Biotechnology)",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "master/m-sc-biotechnology-with-business-management": {
+   "total_myr": 47528,
+   "per_year_myr": null,
+   "name_in_source": "M.Sc. (Biotechnology with Business Management)",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "master/m-sc-food-science-with-business-management": {
+   "total_myr": 45160,
+   "per_year_myr": null,
+   "name_in_source": "M.Sc. (Food Science with Business Management)",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "master/m-sc-in-pharmaceutical-chemistry": {
+   "total_myr": 39900,
+   "per_year_myr": null,
+   "name_in_source": "M.Sc. in Pharmaceutical Chemistry",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "master/m-sc-in-pharmaceutical-technology": {
+   "total_myr": 39900,
+   "per_year_myr": null,
+   "name_in_source": "M.Sc. in Pharmaceutical Technology",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "master/m-sc-technopreneurship": {
+   "total_myr": 48009,
+   "per_year_myr": null,
+   "name_in_source": "M.Sc. Technopreneurship",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "master/master-of-architecture": {
+   "total_myr": 54870,
+   "per_year_myr": null,
+   "name_in_source": "Master of Architecture",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "master/master-of-art-design": {
+   "total_myr": 43300,
+   "per_year_myr": null,
+   "name_in_source": "Master of Art & Design",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "master/master-of-business-administration-mba": {
+   "total_myr": 61670,
+   "per_year_myr": null,
+   "name_in_source": "Master of Business Administration (MBA)",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "master/master-of-child-psychology": {
+   "total_myr": 50362,
+   "per_year_myr": null,
+   "name_in_source": "Master of Child Psychology",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "master/master-of-clinical-pharmacy-practice": {
+   "total_myr": 39900,
+   "per_year_myr": null,
+   "name_in_source": "Master of Clinical Pharmacy Practice",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "master/master-of-music-performance-studies": {
+   "total_myr": 69500,
+   "per_year_myr": null,
+   "name_in_source": "Master of Music (Performance Studies)",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "master/master-of-philosophy-in-engineering-m-phil": {
+   "total_myr": 33090,
+   "per_year_myr": null,
+   "name_in_source": "Master of Philosophy in Engineering (M.Phil)",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "master/master-of-science-healthy-aging-medical-aesthetic-regenerative-medicine": {
+   "total_myr": 66860,
+   "per_year_myr": null,
+   "name_in_source": "Master of Science (Healthy Aging, Medical Aesthetic and Regenerative Medicine)",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "master/master-of-science-in-nutrition-with-management": {
+   "total_myr": 51903,
+   "per_year_myr": null,
+   "name_in_source": "Master of Science in Nutrition with Management",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "master/mba-odl-mode-online": {
+   "total_myr": 47448,
+   "per_year_myr": null,
+   "name_in_source": "MBA (ODL Mode) - Online",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "postgraduate-diploma/postgraduate-diploma-in-tertiary-teaching": {
+   "total_myr": 21000,
+   "per_year_myr": null,
+   "name_in_source": "Postgraduate Diploma in Tertiary Teaching",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "pre-university/foundation-in-music": {
+   "total_myr": 33790,
+   "per_year_myr": null,
+   "name_in_source": "Foundation in Music",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  },
+  "pre-university/foundation-in-science": {
+   "total_myr": 31500,
+   "per_year_myr": null,
+   "name_in_source": "Foundation in Science",
+   "url": "https://www.ucsiuniversity.edu.my/sites/default/files/ucsi_international_fee_structures.pdf",
+   "note": "International tuition total from the UCSI international fee schedule (updated 2026); facility, lab, administration fees and 6% tax are extra.",
+   "matched_by": "hand"
+  }
+ }
+}

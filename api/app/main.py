@@ -16,6 +16,8 @@ from fastapi.responses import JSONResponse
 from pymongo import MongoClient
 from pymongo.errors import PyMongoError
 
+from app import coverage
+
 log = logging.getLogger("studentsuni-api")
 
 Slug = Annotated[str, Path(pattern=r"^[A-Za-z0-9][A-Za-z0-9_-]{0,199}$")]
@@ -181,6 +183,19 @@ def create_app(
     @v1.get("/language-centres/{slug}")
     def language_centre(slug: Slug) -> dict:
         return one("language_centres", slug)["data"]
+
+    # Admin page: what data each university and programme has.
+    @v1.get("/coverage")
+    def coverage_summary() -> dict:
+        return {"universities": coverage.all_universities(db)}
+
+    @v1.get("/coverage/{slug}")
+    def coverage_university(slug: Slug) -> dict:
+        found = coverage.university_programmes(db, slug)
+        if found is None:
+            raise HTTPException(404, "Not found")
+        info, programmes = found
+        return {"university": coverage.summarise(info, slug, programmes), "programmes": programmes}
 
     app.include_router(v1)
     return app

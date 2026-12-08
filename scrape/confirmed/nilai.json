@@ -1,0 +1,229 @@
+{
+ "checked": "2026-12-08",
+ "fees": {
+  "foundation/foundation-in-business": {
+   "total_myr": 17000,
+   "per_year_myr": null,
+   "name_in_source": "Foundation in Business",
+   "url": "https://nilai.edu.my/sites/default/files/e-brochure/FEE%20STRUCTURE%20&%20SCHOLARSHIP%202023%20(International).pdf",
+   "note": "International total tuition from Nilai University's 2023 international fee brochure (an older year); admission, registration, resource and visa fees are extra.",
+   "matched_by": "hand"
+  },
+  "foundation/foundation-in-science": {
+   "total_myr": 17000,
+   "per_year_myr": null,
+   "name_in_source": "Foundation in Science",
+   "url": "https://nilai.edu.my/sites/default/files/e-brochure/FEE%20STRUCTURE%20&%20SCHOLARSHIP%202023%20(International).pdf",
+   "note": "International total tuition from Nilai University's 2023 international fee brochure (an older year); admission, registration, resource and visa fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-administration-hons-in-accounting-finance": {
+   "total_myr": 63000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Administration (Hons) in Accounting & Finance",
+   "url": "https://nilai.edu.my/sites/default/files/e-brochure/FEE%20STRUCTURE%20&%20SCHOLARSHIP%202023%20(International).pdf",
+   "note": "International total tuition from Nilai University's 2023 international fee brochure (an older year); admission, registration, resource and visa fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-administration-hons-in-business-hospitality-management": {
+   "total_myr": 60000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Administration (Hons) in Business & Hospitality Management",
+   "url": "https://nilai.edu.my/sites/default/files/e-brochure/FEE%20STRUCTURE%20&%20SCHOLARSHIP%202023%20(International).pdf",
+   "note": "International total tuition from Nilai University's 2023 international fee brochure (an older year); admission, registration, resource and visa fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-business-administration-hons": {
+   "total_myr": 60000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Business Administration (Hons)",
+   "url": "https://nilai.edu.my/sites/default/files/e-brochure/FEE%20STRUCTURE%20&%20SCHOLARSHIP%202023%20(International).pdf",
+   "note": "International total tuition from Nilai University's 2023 international fee brochure (an older year); admission, registration, resource and visa fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-business-administration-hons-in-finance": {
+   "total_myr": 60000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Business Administration (Hons) in Finance",
+   "url": "https://nilai.edu.my/sites/default/files/e-brochure/FEE%20STRUCTURE%20&%20SCHOLARSHIP%202023%20(International).pdf",
+   "note": "International total tuition from Nilai University's 2023 international fee brochure (an older year); admission, registration, resource and visa fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-business-administration-hons-in-human-resource-management": {
+   "total_myr": 60000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Business Administration (Hons) in Human Resource Management",
+   "url": "https://nilai.edu.my/sites/default/files/e-brochure/FEE%20STRUCTURE%20&%20SCHOLARSHIP%202023%20(International).pdf",
+   "note": "International total tuition from Nilai University's 2023 international fee brochure (an older year); admission, registration, resource and visa fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-business-administration-hons-in-international-business": {
+   "total_myr": 60000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Business Administration (Hons) in International Business",
+   "url": "https://nilai.edu.my/sites/default/files/e-brochure/FEE%20STRUCTURE%20&%20SCHOLARSHIP%202023%20(International).pdf",
+   "note": "International total tuition from Nilai University's 2023 international fee brochure (an older year); admission, registration, resource and visa fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-business-administration-hons-in-management": {
+   "total_myr": 60000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Business Administration (Hons) in Management",
+   "url": "https://nilai.edu.my/sites/default/files/e-brochure/FEE%20STRUCTURE%20&%20SCHOLARSHIP%202023%20(International).pdf",
+   "note": "International total tuition from Nilai University's 2023 international fee brochure (an older year); admission, registration, resource and visa fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-business-administration-hons-in-marketing": {
+   "total_myr": 60000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Business Administration (Hons) in Marketing",
+   "url": "https://nilai.edu.my/sites/default/files/e-brochure/FEE%20STRUCTURE%20&%20SCHOLARSHIP%202023%20(International).pdf",
+   "note": "International total tuition from Nilai University's 2023 international fee brochure (an older year); admission, registration, resource and visa fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-information-technology-hons": {
+   "total_myr": 60000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Information Technology (Hons)",
+   "url": "https://nilai.edu.my/sites/default/files/e-brochure/FEE%20STRUCTURE%20&%20SCHOLARSHIP%202023%20(International).pdf",
+   "note": "International total tuition from Nilai University's 2023 international fee brochure (an older year); admission, registration, resource and visa fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-information-technology-hons-internet-engineering-and-cloud-computing": {
+   "total_myr": 60000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Information Technology (Hons) (Internet Engineering and Cloud Computing)",
+   "url": "https://nilai.edu.my/sites/default/files/e-brochure/FEE%20STRUCTURE%20&%20SCHOLARSHIP%202023%20(International).pdf",
+   "note": "International total tuition from Nilai University's 2023 international fee brochure (an older year); admission, registration, resource and visa fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-science-hons-biotechnology": {
+   "total_myr": 60000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science (Hons) Biotechnology",
+   "url": "https://nilai.edu.my/sites/default/files/e-brochure/FEE%20STRUCTURE%20&%20SCHOLARSHIP%202023%20(International).pdf",
+   "note": "International total tuition from Nilai University's 2023 international fee brochure (an older year); admission, registration, resource and visa fees are extra.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-accounting": {
+   "total_myr": 33300,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Accounting",
+   "url": "https://nilai.edu.my/sites/default/files/e-brochure/FEE%20STRUCTURE%20&%20SCHOLARSHIP%202023%20(International).pdf",
+   "note": "International total tuition from Nilai University's 2023 international fee brochure (an older year); admission, registration, resource and visa fees are extra.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-business-administration": {
+   "total_myr": 33300,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Business Administration",
+   "url": "https://nilai.edu.my/sites/default/files/e-brochure/FEE%20STRUCTURE%20&%20SCHOLARSHIP%202023%20(International).pdf",
+   "note": "International total tuition from Nilai University's 2023 international fee brochure (an older year); admission, registration, resource and visa fees are extra.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-culinary-arts": {
+   "total_myr": 40500,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Culinary Arts",
+   "url": "https://nilai.edu.my/sites/default/files/e-brochure/FEE%20STRUCTURE%20&%20SCHOLARSHIP%202023%20(International).pdf",
+   "note": "International total tuition from Nilai University's 2023 international fee brochure (an older year); admission, registration, resource and visa fees are extra.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-hotel-management": {
+   "total_myr": 40500,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Hotel Management",
+   "url": "https://nilai.edu.my/sites/default/files/e-brochure/FEE%20STRUCTURE%20&%20SCHOLARSHIP%202023%20(International).pdf",
+   "note": "International total tuition from Nilai University's 2023 international fee brochure (an older year); admission, registration, resource and visa fees are extra.",
+   "matched_by": "hand"
+  },
+  "advanced-diploma/advanced-diploma-in-aircraft-engineering-technology": {
+   "total_myr": 27880,
+   "per_year_myr": null,
+   "name_in_source": "Advanced Diploma in Aircraft Engineering Technology",
+   "url": "https://nilai.edu.my/sites/default/files/e-brochure/FEE%20STRUCTURE%20&%20SCHOLARSHIP%202023%20(International).pdf",
+   "note": "International total tuition from Nilai University's 2023 international fee brochure (an older year); admission, registration, resource and visa fees are extra.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-aircraft-maintenance-engineering": {
+   "total_myr": 56900,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Aircraft Maintenance Engineering",
+   "url": "https://nilai.edu.my/sites/default/files/e-brochure/FEE%20STRUCTURE%20&%20SCHOLARSHIP%202023%20(International).pdf",
+   "note": "International total tuition from Nilai University's 2023 international fee brochure (an older year); admission, registration, resource and visa fees are extra. Includes RM10,400 EASA notes and examinations.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-computer-science": {
+   "total_myr": 33000,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Computer Science",
+   "url": "https://nilai.edu.my/sites/default/files/e-brochure/FEE%20STRUCTURE%20&%20SCHOLARSHIP%202023%20(International).pdf",
+   "note": "International total tuition from Nilai University's 2023 international fee brochure (an older year); admission, registration, resource and visa fees are extra.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-biotechnology": {
+   "total_myr": 34200,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Biotechnology",
+   "url": "https://nilai.edu.my/sites/default/files/e-brochure/FEE%20STRUCTURE%20&%20SCHOLARSHIP%202023%20(International).pdf",
+   "note": "International total tuition from Nilai University's 2023 international fee brochure (an older year); admission, registration, resource and visa fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-science-hons-in-nursing": {
+   "total_myr": 72884,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science (Hons) in Nursing",
+   "url": "https://nilai.edu.my/sites/default/files/e-brochure/FEE%20STRUCTURE%20&%20SCHOLARSHIP%202023%20(International).pdf",
+   "note": "International total tuition from Nilai University's 2023 international fee brochure (an older year); admission, registration, resource and visa fees are extra.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-nursing": {
+   "total_myr": 45732,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Nursing",
+   "url": "https://nilai.edu.my/sites/default/files/e-brochure/FEE%20STRUCTURE%20&%20SCHOLARSHIP%202023%20(International).pdf",
+   "note": "International total tuition from Nilai University's 2023 international fee brochure (an older year); admission, registration, resource and visa fees are extra.",
+   "matched_by": "hand"
+  },
+  "masters/master-of-business-administration-banking-finance": {
+   "total_myr": 29610,
+   "per_year_myr": null,
+   "name_in_source": "Master of Business Administration (Banking & Finance)",
+   "url": "https://nilai.edu.my/sites/default/files/e-brochure/FEE%20STRUCTURE%20&%20SCHOLARSHIP%202023%20(International).pdf",
+   "note": "International total tuition from Nilai University's 2023 international fee brochure (an older year); admission, registration, resource and visa fees are extra.",
+   "matched_by": "hand"
+  },
+  "masters/master-of-business-administration-human-resource-management": {
+   "total_myr": 29610,
+   "per_year_myr": null,
+   "name_in_source": "Master of Business Administration (Human Resource Management)",
+   "url": "https://nilai.edu.my/sites/default/files/e-brochure/FEE%20STRUCTURE%20&%20SCHOLARSHIP%202023%20(International).pdf",
+   "note": "International total tuition from Nilai University's 2023 international fee brochure (an older year); admission, registration, resource and visa fees are extra.",
+   "matched_by": "hand"
+  },
+  "masters/master-of-business-administration-management": {
+   "total_myr": 29610,
+   "per_year_myr": null,
+   "name_in_source": "Master of Business Administration (Management)",
+   "url": "https://nilai.edu.my/sites/default/files/e-brochure/FEE%20STRUCTURE%20&%20SCHOLARSHIP%202023%20(International).pdf",
+   "note": "International total tuition from Nilai University's 2023 international fee brochure (an older year); admission, registration, resource and visa fees are extra.",
+   "matched_by": "hand"
+  },
+  "masters/master-of-business-administration-marketing": {
+   "total_myr": 29610,
+   "per_year_myr": null,
+   "name_in_source": "Master of Business Administration (Marketing)",
+   "url": "https://nilai.edu.my/sites/default/files/e-brochure/FEE%20STRUCTURE%20&%20SCHOLARSHIP%202023%20(International).pdf",
+   "note": "International total tuition from Nilai University's 2023 international fee brochure (an older year); admission, registration, resource and visa fees are extra.",
+   "matched_by": "hand"
+  },
+  "doctorate/doctorate-in-business-administration-dba": {
+   "total_myr": 62400,
+   "per_year_myr": null,
+   "name_in_source": "Doctorate in Business Administration (DBA)",
+   "url": "https://nilai.edu.my/sites/default/files/e-brochure/FEE%20STRUCTURE%20&%20SCHOLARSHIP%202023%20(International).pdf",
+   "note": "International total tuition from Nilai University's 2023 international fee brochure (an older year); admission, registration, resource and visa fees are extra.",
+   "matched_by": "hand"
+  }
+ }
+}

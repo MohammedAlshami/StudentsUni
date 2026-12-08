@@ -1,0 +1,29 @@
+{
+ "checked": "2026-12-08",
+ "fees": {
+  "bachelor/bachelor-of-nursing-hons": {
+   "total_myr": 114240,
+   "per_year_myr": null,
+   "name_in_source": "Nursing",
+   "url": "https://www.unimas.my/images/PDF/FCSHD%20International/Latest%20Prospectus_English.pdf",
+   "note": "International tuition per programme from the UNIMAS international prospectus; recurring semester fees and insurance are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-quantity-surveying-hons": {
+   "total_myr": 80000,
+   "per_year_myr": null,
+   "name_in_source": "Quantity Surveying",
+   "url": "https://www.unimas.my/images/PDF/FCSHD%20International/Latest%20Prospectus_English.pdf",
+   "note": "International tuition per programme from the UNIMAS international prospectus; recurring semester fees and insurance are extra.",
+   "matched_by": "hand"
+  },
+  "bachelor/bachelor-of-science-architecture-hons": {
+   "total_myr": 80000,
+   "per_year_myr": null,
+   "name_in_source": "Architecture",
+   "url": "https://www.unimas.my/images/PDF/FCSHD%20International/Latest%20Prospectus_English.pdf",
+   "note": "International tuition per programme from the UNIMAS international prospectus; recurring semester fees and insurance are extra.",
+   "matched_by": "hand"
+  }
+ }
+}

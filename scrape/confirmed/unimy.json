@@ -1,0 +1,93 @@
+{
+ "checked": "2026-12-08",
+ "fees": {
+  "bachelors/bachelor-of-computer-science-with-honours": {
+   "total_myr": null,
+   "per_year_myr": 21900,
+   "name_in_source": "Bachelor of Computer Science with Honours",
+   "url": "https://www.unimy.edu.my/fee-structures/",
+   "note": "International fee from the UNIMY fee structure page.",
+   "matched_by": "same name"
+  },
+  "bachelors/bachelor-of-software-engineering-with-honours": {
+   "total_myr": null,
+   "per_year_myr": 21900,
+   "name_in_source": "Bachelor of Software Engineering with Honours",
+   "url": "https://www.unimy.edu.my/fee-structures/",
+   "note": "International fee from the UNIMY fee structure page.",
+   "matched_by": "same name"
+  },
+  "bachelors/bachelor-of-computer-engineering-with-honours": {
+   "total_myr": null,
+   "per_year_myr": 21900,
+   "name_in_source": "Bachelor of Computer Engineering with Honours",
+   "url": "https://www.unimy.edu.my/fee-structures/",
+   "note": "International fee from the UNIMY fee structure page.",
+   "matched_by": "same name"
+  },
+  "bachelors/bachelor-of-business-administration-management-information-systems-hons": {
+   "total_myr": null,
+   "per_year_myr": 21900,
+   "name_in_source": "Bachelor of Business Administration (Management Information Systems)",
+   "url": "https://www.unimy.edu.my/fee-structures/",
+   "note": "International fee from the UNIMY fee structure page.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-information-technology": {
+   "total_myr": null,
+   "per_year_myr": 16000,
+   "name_in_source": "Diploma in IT",
+   "url": "https://www.unimy.edu.my/fee-structures/",
+   "note": "International fee from the UNIMY fee structure page.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-information-technology-cyber-security": {
+   "total_myr": null,
+   "per_year_myr": 16000,
+   "name_in_source": "Diploma in IT (Cybersecurity)",
+   "url": "https://www.unimy.edu.my/fee-structures/",
+   "note": "International fee from the UNIMY fee structure page.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-interactive-and-digital-media": {
+   "total_myr": null,
+   "per_year_myr": 16000,
+   "name_in_source": "Diploma in Interactive and Digital Media",
+   "url": "https://www.unimy.edu.my/fee-structures/",
+   "note": "International fee from the UNIMY fee structure page.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-game-development": {
+   "total_myr": null,
+   "per_year_myr": 16000,
+   "name_in_source": "Diploma in Game Development",
+   "url": "https://www.unimy.edu.my/fee-structures/",
+   "note": "International fee from the UNIMY fee structure page.",
+   "matched_by": "same name"
+  },
+  "masters/master-in-computing--by-research": {
+   "total_myr": 22900,
+   "per_year_myr": null,
+   "name_in_source": "Master in Computing",
+   "url": "https://www.unimy.edu.my/fee-structures/",
+   "note": "International fee from the UNIMY fee structure page.",
+   "matched_by": "hand"
+  },
+  "phd/doctor-of-philosophy-computing": {
+   "total_myr": 34900,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Philosophy in Computing",
+   "url": "https://www.unimy.edu.my/fee-structures/",
+   "note": "International fee from the UNIMY fee structure page.",
+   "matched_by": "same name"
+  },
+  "pre-university/foundation-in-computing-and-engineering": {
+   "total_myr": 16900,
+   "per_year_myr": null,
+   "name_in_source": "Foundation in Computing & Engineering",
+   "url": "https://www.unimy.edu.my/fee-structures/",
+   "note": "International fee from the UNIMY fee structure page.",
+   "matched_by": "same name"
+  }
+ }
+}

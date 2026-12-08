@@ -1,0 +1,397 @@
+{
+ "checked": "2026-12-08",
+ "fees": {
+  "degree/bachelor-of-science-in-architecture": {
+   "total_myr": 141816,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Science (Honours) In Architecture",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/school-of-architecture-building-and-design/undergraduate/taylors-fees-schedule-ug-architecture-building-and-design-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-art-in-interior-architecture": {
+   "total_myr": 136416,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Arts (Honours) In Interior Architecture",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/school-of-architecture-building-and-design/undergraduate/taylors-fees-schedule-ug-architecture-building-and-design-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-quantity-surveying": {
+   "total_myr": 112132,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor In Quantity Surveying (Honours)",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/school-of-architecture-building-and-design/undergraduate/taylors-fees-schedule-ug-architecture-building-and-design-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-science-honours-in-sustainable-digital-construction-management": {
+   "total_myr": 109848,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Science (Hons) In Sustainable Digital Construction Management",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/school-of-architecture-building-and-design/undergraduate/taylors-fees-schedule-ug-architecture-building-and-design-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-biomedical-science": {
+   "total_myr": 143704,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Biomedical Science (Honours)",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/school-of-biosciences/undergraduate/taylors-fees-schedule-ug-biosciences-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-food-science": {
+   "total_myr": 126588,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Food Science (Honours)",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/school-of-biosciences/undergraduate/taylors-fees-schedule-ug-biosciences-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-biotechnology": {
+   "total_myr": 126588,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Biotechnology (Honours)",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/school-of-biosciences/undergraduate/taylors-fees-schedule-ug-biosciences-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-applied-health-sciences": {
+   "total_myr": 138036,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Applied Health Sciences (Honours)",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/school-of-biosciences/undergraduate/taylors-fees-schedule-ug-biosciences-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-business": {
+   "total_myr": 136200,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Business (Honours) With Free Electives / Minor / Extension",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/taylors-business-school/undergraduate/taylors-fees-schedule-ug-business-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "hand"
+  },
+  "degree/bachelor-of-business-in-international-business-and-marketing": {
+   "total_myr": 136200,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Business (Honours) In International Business And Marketing",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/taylors-business-school/undergraduate/taylors-fees-schedule-ug-business-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-accounting-and-finance": {
+   "total_myr": 127932,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Accounting (Finance) (Honours)",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/taylors-business-school/undergraduate/taylors-fees-schedule-ug-business-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-banking-and-finance": {
+   "total_myr": 127884,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Banking And Finance (Honours)",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/taylors-business-school/undergraduate/taylors-fees-schedule-ug-business-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-finance-and-economics": {
+   "total_myr": 127884,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Finance And Economics (Honours)",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/taylors-business-school/undergraduate/taylors-fees-schedule-ug-business-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-entrepreneurship-in-team-enterpreneurship": {
+   "total_myr": 116436,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Entrepreneurship (Honours) In Team Entrepreneurship",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/taylors-business-school/undergraduate/taylors-fees-schedule-ug-business-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-accounting-fintech": {
+   "total_myr": 123972,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Accounting With Fintech (Honours)",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/taylors-business-school/undergraduate/taylors-fees-schedule-ug-business-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-patisserie-arts": {
+   "total_myr": 120864,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Patisserie Arts (Honours)",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/taylors-culinary-institute/undergraduate/taylors-fees-schedule-ug-tci-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-science-in-culinology": {
+   "total_myr": 135012,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Science (Honours) (Culinology)",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/taylors-culinary-institute/undergraduate/taylors-fees-schedule-ug-tci-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-culinary-management": {
+   "total_myr": 127560,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Culinary Management (Honours)",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/taylors-culinary-institute/undergraduate/taylors-fees-schedule-ug-tci-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-mass-communication-in-advertising-and-brand-management": {
+   "total_myr": 126696,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Mass Communication (Honours) In Advertising And Brand Management",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/school-of-media-and-communication/undergraduate/taylors-fees-schedule-ug-media-and-communication-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-mass-communication-digital-media-production": {
+   "total_myr": 126696,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Mass Communication (Honours) (Digital Media Production)",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/school-of-media-and-communication/undergraduate/taylors-fees-schedule-ug-media-and-communication-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-mass-communication": {
+   "total_myr": 126696,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Mass Communication (Honours)",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/school-of-media-and-communication/undergraduate/taylors-fees-schedule-ug-media-and-communication-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-mass-communication-in-public-relations-and-event-management": {
+   "total_myr": 126696,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Mass Communication (Honours) In Public Relations And Event Management",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/school-of-media-and-communication/undergraduate/taylors-fees-schedule-ug-media-and-communication-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-mass-communication-in-public-relations-and-marketing": {
+   "total_myr": 126696,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Mass Communication (Honours) In Public Relations And Marketing",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/school-of-media-and-communication/undergraduate/taylors-fees-schedule-ug-media-and-communication-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-in-interactive-spatial-design": {
+   "total_myr": 121620,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor In Interactive Spatial Design (Honours)",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/the-design-school-at-taylors/undergraduate/taylors-fees-schedule-ug-design-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-fashion-design-technology": {
+   "total_myr": 117822,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Fashion Design Technology (Honours)",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/the-design-school-at-taylors/undergraduate/taylors-fees-schedule-ug-design-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-design-in-creative-media": {
+   "total_myr": 127776,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Design (Honours) In Creative Media",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/the-design-school-at-taylors/undergraduate/taylors-fees-schedule-ug-design-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-chemical-engineering": {
+   "total_myr": 176192,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Chemical Engineering With Honours",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/school-of-engineering/undergraduate/taylors-fees-schedule-ug-engineering-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-electrical-and-electronic-engineering": {
+   "total_myr": 176192,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Electrical & Electronic Engineering With Honours",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/school-of-engineering/undergraduate/taylors-fees-schedule-ug-engineering-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-mechanical-engineering": {
+   "total_myr": 176192,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Mechanical Engineering With Honours",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/school-of-engineering/undergraduate/taylors-fees-schedule-ug-engineering-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-mechatronics-engineering": {
+   "total_myr": 176192,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Mechatronics Engineering With Honours",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/school-of-engineering/undergraduate/taylors-fees-schedule-ug-engineering-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-laws": {
+   "total_myr": 138360,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Laws (Honours)",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/school-of-law-and-governance/undergraduate/taylors-fees-schedule-ug-law-and-governance-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-in-philosophy-politics-and-economics": {
+   "total_myr": 122052,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor In Philosophy, Politics And Economics (Honours)",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/school-of-law-and-governance/undergraduate/taylors-fees-schedule-ug-law-and-governance-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-performing-arts": {
+   "total_myr": 112332,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Performing Arts (Honours)",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/school-of-liberal-arts-and-sciences/undergraduate/liberal-arts/taylors-fees-schedule-ug-liberal-arts-and-sciences-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-psychology": {
+   "total_myr": 118272,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Psychology (Honours)",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/school-of-liberal-arts-and-sciences/undergraduate/liberal-arts/taylors-fees-schedule-ug-liberal-arts-and-sciences-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-social-science-in-international-relations": {
+   "total_myr": 113412,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Social Science (Honours) In International Relations",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/school-of-liberal-arts-and-sciences/undergraduate/liberal-arts/taylors-fees-schedule-ug-liberal-arts-and-sciences-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-pharmacy": {
+   "total_myr": 209012,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Pharmacy (Honours)",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/school-of-pharmacy/undergraduate/taylors-fees-schedule-ug-pharmacy-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "degree/bachelor-of-pharmaceutical-science": {
+   "total_myr": 120972,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor Of Pharmaceutical Science (Honours)",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/school-of-pharmacy/undergraduate/taylors-fees-schedule-ug-pharmacy-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-hotel-management": {
+   "total_myr": 60390,
+   "per_year_myr": null,
+   "name_in_source": "Diploma In Hotel Management",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/taylors-culinary-institute/undergraduate/taylors-fees-schedule-ug-tci-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "diploma/diploma-in-culinary-arts": {
+   "total_myr": 67688,
+   "per_year_myr": null,
+   "name_in_source": "Diploma In Culinary Arts",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/taylors-culinary-institute/undergraduate/taylors-fees-schedule-ug-tci-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "masters/master-of-architecture": {
+   "total_myr": 62040,
+   "per_year_myr": null,
+   "name_in_source": "Master Of Architecture",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/school-of-architecture-building-and-design/postgraduate/taylors-fees-schedule-pg-master-of-achitecture-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "masters/master-of-science-in-virtual-design-and-construction": {
+   "total_myr": 50120,
+   "per_year_myr": null,
+   "name_in_source": "Master Of Science In Virtual Design And Construction",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/school-of-architecture-building-and-design/postgraduate/taylors-fees-schedule-pg-master-of-science-in-virtual-design-construction-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "masters/master-of-business-administration": {
+   "total_myr": 56920,
+   "per_year_myr": null,
+   "name_in_source": "Master Of Business Administration (Full-Time)",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/taylors-business-school/postgraduate/taylors-fees-schedule-pg-master-of-business-administration-and-master-of-management-usd.pdf",
+   "note": "International tuition total from Taylor's 2026 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "masters/master-of-management": {
+   "total_myr": 56920,
+   "per_year_myr": null,
+   "name_in_source": "Master Of Management (Full-Time)",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/taylors-business-school/postgraduate/taylors-fees-schedule-pg-master-of-business-administration-and-master-of-management-usd.pdf",
+   "note": "International tuition total from Taylor's 2026 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "masters/master-of-food-studies-and-gastronomy": {
+   "total_myr": 60400,
+   "per_year_myr": null,
+   "name_in_source": "Master Of Food Studies And Gastronomy",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/taylors-culinary-institute/postgraduate/taylors-fees-schedule-pg-master-of-food-studies-and-gastronomies-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "masters/master-of-teaching-and-learning-online": {
+   "total_myr": 29640,
+   "per_year_myr": null,
+   "name_in_source": "Master Of Teaching And Learning (Online Postgraduate Programme)",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/online-postgraduate-programme/taylors-fees-schedule-online-postgraduate-programme-usd.pdf",
+   "note": "International tuition total from Taylor's 2026 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "hand"
+  },
+  "masters/master-of-laws-in-healthcare-and-medical-law": {
+   "total_myr": 59320,
+   "per_year_myr": null,
+   "name_in_source": "Master Of Laws In Healthcare And Medical Law",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/school-of-law-and-governance/postgraduate/taylors-fees-schedule-pg-master-of-law-and-master-of-laws-in-healthcare-and-medical-law-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "masters/master-of-laws": {
+   "total_myr": 59320,
+   "per_year_myr": null,
+   "name_in_source": "Master Of Laws",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/school-of-law-and-governance/postgraduate/taylors-fees-schedule-pg-master-of-law-and-master-of-laws-in-healthcare-and-medical-law-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "masters/master-of-counselling": {
+   "total_myr": 53820,
+   "per_year_myr": null,
+   "name_in_source": "Master Of Counselling (Full Time)",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/school-of-liberal-arts-and-sciences/postgraduate/taylors-fees-schedule-pg-master-of-counselling-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  },
+  "masters/master-of-clinical-psychology": {
+   "total_myr": 68488,
+   "per_year_myr": null,
+   "name_in_source": "Master Of Clinical Psychology",
+   "url": "https://university.taylors.edu.my/content/dam/taylorsrevamp/university/study/scholarships-and-financial-aid/fees-schedule/school-of-liberal-arts-and-sciences/postgraduate/taylors-fees-schedule-pg-master-of-clinical-psychology-usd.pdf",
+   "note": "International tuition total from Taylor's 2027 fee schedule, which calls its figures approximate; 6% SST and other charges are extra.",
+   "matched_by": "same name"
+  }
+ }
+}

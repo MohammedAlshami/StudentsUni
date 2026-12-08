@@ -1,0 +1,437 @@
+{
+ "checked": "2026-12-08",
+ "fees": {
+  "bachelors/ba-hons-in-international-communication-studies-with-english-language-and-literature": {
+   "total_myr": null,
+   "per_year_myr": 54000,
+   "name_in_source": "BA (Hons) International Communications Studies with English Language and Literature",
+   "url": "https://www.nottingham.edu.my/Study/Undergraduate-courses/Tuition-fees.aspx",
+   "note": "International tuition per year, fees effective from January 2027; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/ba-hons-in-international-communication-studies-with-film-and-television-studies": {
+   "total_myr": null,
+   "per_year_myr": 54000,
+   "name_in_source": "BA (Hons) International Communications Studies with Film and Television Studies",
+   "url": "https://www.nottingham.edu.my/Study/Undergraduate-courses/Tuition-fees.aspx",
+   "note": "International tuition per year, fees effective from January 2027; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/ba-international-communications-studies-with-film-and-television-studies": {
+   "total_myr": null,
+   "per_year_myr": 54000,
+   "name_in_source": "BA (Hons) International Communications Studies with Film and Television Studies",
+   "url": "https://www.nottingham.edu.my/Study/Undergraduate-courses/Tuition-fees.aspx",
+   "note": "International tuition per year, fees effective from January 2027; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/ba-hons-international-relations": {
+   "total_myr": null,
+   "per_year_myr": 54000,
+   "name_in_source": "BA (Hons) International Relations",
+   "url": "https://www.nottingham.edu.my/Study/Undergraduate-courses/Tuition-fees.aspx",
+   "note": "International tuition per year, fees effective from January 2027; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-arts-hons-education-in-tesol": {
+   "total_myr": null,
+   "per_year_myr": 54000,
+   "name_in_source": "BA (Hons) Education (TESOL)",
+   "url": "https://www.nottingham.edu.my/Study/Undergraduate-courses/Tuition-fees.aspx",
+   "note": "International tuition per year, fees effective from January 2027; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-arts-hons-english-language-and-literature": {
+   "total_myr": null,
+   "per_year_myr": 54000,
+   "name_in_source": "BA (Hons) English Language and Literature",
+   "url": "https://www.nottingham.edu.my/Study/Undergraduate-courses/Tuition-fees.aspx",
+   "note": "International tuition per year, fees effective from January 2027; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-arts-hons-english-with-creative-writing": {
+   "total_myr": null,
+   "per_year_myr": 54000,
+   "name_in_source": "BA (Hons) English with Creative Writing",
+   "url": "https://www.nottingham.edu.my/Study/Undergraduate-courses/Tuition-fees.aspx",
+   "note": "International tuition per year, fees effective from January 2027; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-arts-hons-international-communication-studies": {
+   "total_myr": null,
+   "per_year_myr": 54000,
+   "name_in_source": "BA (Hons) International Communication Studies",
+   "url": "https://www.nottingham.edu.my/Study/Undergraduate-courses/Tuition-fees.aspx",
+   "note": "International tuition per year, fees effective from January 2027; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-education-hons-tesol": {
+   "total_myr": null,
+   "per_year_myr": 54000,
+   "name_in_source": "BEd (Hons) TESOL",
+   "url": "https://www.nottingham.edu.my/Study/Undergraduate-courses/Tuition-fees.aspx",
+   "note": "International tuition per year, fees effective from January 2027; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/bed-hons-in-tesol": {
+   "total_myr": null,
+   "per_year_myr": 54000,
+   "name_in_source": "BEd (Hons) TESOL",
+   "url": "https://www.nottingham.edu.my/Study/Undergraduate-courses/Tuition-fees.aspx",
+   "note": "International tuition per year, fees effective from January 2027; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-science-economics-and-international-economics": {
+   "total_myr": null,
+   "per_year_myr": 57000,
+   "name_in_source": "BSc (Hons) Economics and International Economics",
+   "url": "https://www.nottingham.edu.my/Study/Undergraduate-courses/Tuition-fees.aspx",
+   "note": "International tuition per year, fees effective from January 2027; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-science-hons-applied-psychology-and-management": {
+   "total_myr": null,
+   "per_year_myr": 57000,
+   "name_in_source": "BSc (Hons) Applied Psychology and Management",
+   "url": "https://www.nottingham.edu.my/Study/Undergraduate-courses/Tuition-fees.aspx",
+   "note": "International tuition per year, fees effective from January 2027; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-science-hons-biomedical-sciences": {
+   "total_myr": null,
+   "per_year_myr": 62000,
+   "name_in_source": "BSc (Hons) Biomedical Science",
+   "url": "https://www.nottingham.edu.my/Study/Undergraduate-courses/Tuition-fees.aspx",
+   "note": "International tuition per year, fees effective from January 2027; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-science-hons-biotechnology": {
+   "total_myr": null,
+   "per_year_myr": 62000,
+   "name_in_source": "BSc (Hons) Biotechnology",
+   "url": "https://www.nottingham.edu.my/Study/Undergraduate-courses/Tuition-fees.aspx",
+   "note": "International tuition per year, fees effective from January 2027; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-science-hons-computer-science": {
+   "total_myr": null,
+   "per_year_myr": 59000,
+   "name_in_source": "BSc (Hons) Computer Science",
+   "url": "https://www.nottingham.edu.my/Study/Undergraduate-courses/Tuition-fees.aspx",
+   "note": "International tuition per year, fees effective from January 2027; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-science-hons-computer-science-with-artificial-intelligence": {
+   "total_myr": null,
+   "per_year_myr": 59000,
+   "name_in_source": "BSc (Hons) Computer Science with Artificial Intelligence",
+   "url": "https://www.nottingham.edu.my/Study/Undergraduate-courses/Tuition-fees.aspx",
+   "note": "International tuition per year, fees effective from January 2027; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-science-hons-economics": {
+   "total_myr": null,
+   "per_year_myr": 57000,
+   "name_in_source": "BSc (Hons) Economics",
+   "url": "https://www.nottingham.edu.my/Study/Undergraduate-courses/Tuition-fees.aspx",
+   "note": "International tuition per year, fees effective from January 2027; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-science-hons-environmental-science": {
+   "total_myr": null,
+   "per_year_myr": 62000,
+   "name_in_source": "BSc (Hons) Environmental Science",
+   "url": "https://www.nottingham.edu.my/Study/Undergraduate-courses/Tuition-fees.aspx",
+   "note": "International tuition per year, fees effective from January 2027; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-science-hons-finance-accounting-and-management": {
+   "total_myr": null,
+   "per_year_myr": 59000,
+   "name_in_source": "BSc (Hons) Finance, Accounting and Management",
+   "url": "https://www.nottingham.edu.my/Study/Undergraduate-courses/Tuition-fees.aspx",
+   "note": "International tuition per year, fees effective from January 2027; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-science-hons-psychology": {
+   "total_myr": null,
+   "per_year_myr": 60000,
+   "name_in_source": "BSc (Hons) Psychology",
+   "url": "https://www.nottingham.edu.my/Study/Undergraduate-courses/Tuition-fees.aspx",
+   "note": "International tuition per year, fees effective from January 2027; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-science-hons-psychology-and-cognitive-neuroscience": {
+   "total_myr": null,
+   "per_year_myr": 60000,
+   "name_in_source": "BSc (Hons) Psychology and Cognitive Neuroscience",
+   "url": "https://www.nottingham.edu.my/Study/Undergraduate-courses/Tuition-fees.aspx",
+   "note": "International tuition per year, fees effective from January 2027; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-science-hons-software-engineering": {
+   "total_myr": null,
+   "per_year_myr": 57000,
+   "name_in_source": "BSc (Hons) Software Engineering",
+   "url": "https://www.nottingham.edu.my/Study/Undergraduate-courses/Tuition-fees.aspx",
+   "note": "International tuition per year, fees effective from January 2027; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/bsc-hons-business-economics-and-finance": {
+   "total_myr": null,
+   "per_year_myr": 59000,
+   "name_in_source": "BSc (Hons) Business Economics and Finance",
+   "url": "https://www.nottingham.edu.my/Study/Undergraduate-courses/Tuition-fees.aspx",
+   "note": "International tuition per year, fees effective from January 2027; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/bsc-hons-in-finance-management-and-business-analytics": {
+   "total_myr": null,
+   "per_year_myr": 59000,
+   "name_in_source": "BSc (Hons) Finance, Management and Business Analytics",
+   "url": "https://www.nottingham.edu.my/Study/Undergraduate-courses/Tuition-fees.aspx",
+   "note": "International tuition per year, fees effective from January 2027; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/bsc-hons-international-business-management": {
+   "total_myr": null,
+   "per_year_myr": 59000,
+   "name_in_source": "BSc (Hons) International Business Management",
+   "url": "https://www.nottingham.edu.my/Study/Undergraduate-courses/Tuition-fees.aspx",
+   "note": "International tuition per year, fees effective from January 2027; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/bsc-hons-nutrition": {
+   "total_myr": null,
+   "per_year_myr": 62000,
+   "name_in_source": "BSc (Hons) Nutrition",
+   "url": "https://www.nottingham.edu.my/Study/Undergraduate-courses/Tuition-fees.aspx",
+   "note": "International tuition per year, fees effective from January 2027; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/bsc-hons-pharmaceutical-and-health-sciences": {
+   "total_myr": null,
+   "per_year_myr": 62000,
+   "name_in_source": "BSc (Hons) Pharmaceutical and Health Sciences",
+   "url": "https://www.nottingham.edu.my/Study/Undergraduate-courses/Tuition-fees.aspx",
+   "note": "International tuition per year, fees effective from January 2027; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/bschons-pharmaceutical-and-health-sciences": {
+   "total_myr": null,
+   "per_year_myr": 62000,
+   "name_in_source": "BSc (Hons) Pharmaceutical and Health Sciences",
+   "url": "https://www.nottingham.edu.my/Study/Undergraduate-courses/Tuition-fees.aspx",
+   "note": "International tuition per year, fees effective from January 2027; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/meng-chemical-engineering-with-environmental-engineering": {
+   "total_myr": null,
+   "per_year_myr": 69000,
+   "name_in_source": "MEng (Hons) Chemical Engineering with Environmental Engineering",
+   "url": "https://www.nottingham.edu.my/Study/Undergraduate-courses/Tuition-fees.aspx",
+   "note": "International tuition per year, fees effective from January 2027; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/mpharm-pharmacy": {
+   "total_myr": null,
+   "per_year_myr": 75000,
+   "name_in_source": "MPharm (Hons) Pharmacy",
+   "url": "https://www.nottingham.edu.my/Study/Undergraduate-courses/Tuition-fees.aspx",
+   "note": "International tuition per year, fees effective from January 2027; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/mphil-in-education": {
+   "total_myr": null,
+   "per_year_myr": 61000,
+   "name_in_source": "MPhil, PhD Education",
+   "url": "https://www.nottingham.edu.my/Study/Postgraduate-courses/Tuition-fees.aspx",
+   "note": "International fee as listed on the postgraduate fee page; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/mphil-in-english": {
+   "total_myr": null,
+   "per_year_myr": 58000,
+   "name_in_source": "MPhil, PhD English",
+   "url": "https://www.nottingham.edu.my/Study/Postgraduate-courses/Tuition-fees.aspx",
+   "note": "International fee as listed on the postgraduate fee page; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/mphil-in-pharmacy": {
+   "total_myr": null,
+   "per_year_myr": 61000,
+   "name_in_source": "MPhil, PhD Pharmacy",
+   "url": "https://www.nottingham.edu.my/Study/Postgraduate-courses/Tuition-fees.aspx",
+   "note": "International fee as listed on the postgraduate fee page; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "bachelors/pgdip-in-education": {
+   "total_myr": null,
+   "per_year_myr": 46000,
+   "name_in_source": "PGDip Education",
+   "url": "https://www.nottingham.edu.my/Study/Postgraduate-courses/Tuition-fees.aspx",
+   "note": "International fee as listed on the postgraduate fee page; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "masters/ma-education": {
+   "total_myr": null,
+   "per_year_myr": 65000,
+   "name_in_source": "MA Education",
+   "url": "https://www.nottingham.edu.my/Study/Postgraduate-courses/Tuition-fees.aspx",
+   "note": "International fee as listed on the postgraduate fee page; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "masters/ma-english-language-and-literature": {
+   "total_myr": null,
+   "per_year_myr": 57000,
+   "name_in_source": "MA English Language and Literature",
+   "url": "https://www.nottingham.edu.my/Study/Postgraduate-courses/Tuition-fees.aspx",
+   "note": "International fee as listed on the postgraduate fee page; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "masters/ma-in-english-language-and-literature": {
+   "total_myr": null,
+   "per_year_myr": 57000,
+   "name_in_source": "MA English Language and Literature",
+   "url": "https://www.nottingham.edu.my/Study/Postgraduate-courses/Tuition-fees.aspx",
+   "note": "International fee as listed on the postgraduate fee page; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "masters/ma-english-with-creative-writing": {
+   "total_myr": null,
+   "per_year_myr": 57000,
+   "name_in_source": "MA English with Creative Writing",
+   "url": "https://www.nottingham.edu.my/Study/Postgraduate-courses/Tuition-fees.aspx",
+   "note": "International fee as listed on the postgraduate fee page; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "masters/ma-in-english-with-creative-writing": {
+   "total_myr": null,
+   "per_year_myr": 57000,
+   "name_in_source": "MA English with Creative Writing",
+   "url": "https://www.nottingham.edu.my/Study/Postgraduate-courses/Tuition-fees.aspx",
+   "note": "International fee as listed on the postgraduate fee page; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "masters/ma-in-media-communications-and-culture": {
+   "total_myr": null,
+   "per_year_myr": 67500,
+   "name_in_source": "MA Media, Communications and Culture",
+   "url": "https://www.nottingham.edu.my/Study/Postgraduate-courses/Tuition-fees.aspx",
+   "note": "International fee as listed on the postgraduate fee page; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "masters/ma-in-special-and-inclusive-education": {
+   "total_myr": null,
+   "per_year_myr": 65000,
+   "name_in_source": "MA Special and Inclusive Education",
+   "url": "https://www.nottingham.edu.my/Study/Postgraduate-courses/Tuition-fees.aspx",
+   "note": "International fee as listed on the postgraduate fee page; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "masters/ma-teaching-of-english-to-speakers-of-other-languages-tesol": {
+   "total_myr": null,
+   "per_year_myr": 65000,
+   "name_in_source": "MA Teaching English to Speakers of Other Languages (TESOL)",
+   "url": "https://www.nottingham.edu.my/Study/Postgraduate-courses/Tuition-fees.aspx",
+   "note": "International fee as listed on the postgraduate fee page; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "masters/master-of-philosophy-mphil-in-computer-science": {
+   "total_myr": null,
+   "per_year_myr": 61000,
+   "name_in_source": "MPhil, PhD Computer Science",
+   "url": "https://www.nottingham.edu.my/Study/Postgraduate-courses/Tuition-fees.aspx",
+   "note": "International fee as listed on the postgraduate fee page; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "masters/msc-environmental-engineering": {
+   "total_myr": null,
+   "per_year_myr": 57000,
+   "name_in_source": "MSc Environmental Engineering",
+   "url": "https://www.nottingham.edu.my/Study/Postgraduate-courses/Tuition-fees.aspx",
+   "note": "International fee as listed on the postgraduate fee page; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "masters/msc-in-environmental-engineering": {
+   "total_myr": null,
+   "per_year_myr": 57000,
+   "name_in_source": "MSc Environmental Engineering",
+   "url": "https://www.nottingham.edu.my/Study/Postgraduate-courses/Tuition-fees.aspx",
+   "note": "International fee as listed on the postgraduate fee page; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "masters/msc-in-business-international-management": {
+   "total_myr": null,
+   "per_year_myr": 70000,
+   "name_in_source": "MSc Business (International Management)",
+   "url": "https://www.nottingham.edu.my/Study/Postgraduate-courses/Tuition-fees.aspx",
+   "note": "International fee as listed on the postgraduate fee page; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "masters/msc-in-organisational-psychology": {
+   "total_myr": null,
+   "per_year_myr": 70000,
+   "name_in_source": "MSc Organisational Psychology",
+   "url": "https://www.nottingham.edu.my/Study/Postgraduate-courses/Tuition-fees.aspx",
+   "note": "International fee as listed on the postgraduate fee page; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "phd/doctor-of-philosophy-phd-in-psychology": {
+   "total_myr": null,
+   "per_year_myr": 61000,
+   "name_in_source": "MRes, MPhil, PhD Psychology",
+   "url": "https://www.nottingham.edu.my/Study/Postgraduate-courses/Tuition-fees.aspx",
+   "note": "International fee as listed on the postgraduate fee page; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "phd/phd-in-computer-science": {
+   "total_myr": null,
+   "per_year_myr": 61000,
+   "name_in_source": "MPhil, PhD Computer Science",
+   "url": "https://www.nottingham.edu.my/Study/Postgraduate-courses/Tuition-fees.aspx",
+   "note": "International fee as listed on the postgraduate fee page; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "phd/phd-in-economics": {
+   "total_myr": null,
+   "per_year_myr": 61000,
+   "name_in_source": "PhD Economics",
+   "url": "https://www.nottingham.edu.my/Study/Postgraduate-courses/Tuition-fees.aspx",
+   "note": "International fee as listed on the postgraduate fee page; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "phd/phd-in-education": {
+   "total_myr": null,
+   "per_year_myr": 61000,
+   "name_in_source": "MPhil, PhD Education",
+   "url": "https://www.nottingham.edu.my/Study/Postgraduate-courses/Tuition-fees.aspx",
+   "note": "International fee as listed on the postgraduate fee page; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "phd/phd-in-english": {
+   "total_myr": null,
+   "per_year_myr": 58000,
+   "name_in_source": "MPhil, PhD English",
+   "url": "https://www.nottingham.edu.my/Study/Postgraduate-courses/Tuition-fees.aspx",
+   "note": "International fee as listed on the postgraduate fee page; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "phd/phd-in-pharmacy": {
+   "total_myr": null,
+   "per_year_myr": 61000,
+   "name_in_source": "MPhil, PhD Pharmacy",
+   "url": "https://www.nottingham.edu.my/Study/Postgraduate-courses/Tuition-fees.aspx",
+   "note": "International fee as listed on the postgraduate fee page; 6% SST applies.",
+   "matched_by": "hand"
+  },
+  "pre-university/nottingham-foundation-programme": {
+   "total_myr": 38000,
+   "per_year_myr": null,
+   "name_in_source": "Nottingham Foundation Programme",
+   "url": "https://www.nottingham.edu.my/Study/Foundation-courses/Tuition-fees.aspx",
+   "note": "International foundation fee listed for 2025.",
+   "matched_by": "hand"
+  }
+ }
+}

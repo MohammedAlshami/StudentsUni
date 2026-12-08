@@ -1,0 +1,453 @@
+{
+ "checked": "2026-12-08",
+ "fees": {
+  "bachelors-degree/bachelor-in-accounting-and-finance-honours": {
+   "total_myr": 54500,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor in Accounting and Finance (Honours)",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors-degree/bachelor-in-business-administration-hons": {
+   "total_myr": 48500,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor in Business Administration (Hons)",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors-degree/bachelor-in-creative-multimedia-honours": {
+   "total_myr": 60000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor in Creative Multimedia (Honours)",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors-degree/bachelor-in-information-technology-honours-it": {
+   "total_myr": 57200,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor in Information Technology (Honours) (IT)",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors-degree/bachelor-in-international-business-management-hons": {
+   "total_myr": 47200,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor in International Business Management (Hons)",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors-degree/bachelor-in-mass-communication-honours": {
+   "total_myr": 50000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor in Mass Communication (Honours)",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors-degree/bachelor-in-occupational-safety-and-health-honours": {
+   "total_myr": 67200,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor in Occupational Safety And Health (Honours)",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors-degree/bachelor-in-physiotherapy-hons": {
+   "total_myr": 84300,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor in Physiotherapy (Hons)",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors-degree/bachelor-of-art-honours-in-graphic-design-advertising": {
+   "total_myr": 60000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Art (Honours) in Graphic Design (Advertising)",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors-degree/bachelor-of-biomedical-engineering-technology-honours": {
+   "total_myr": 70000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Biomedical Engineering Technology (Honours)",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors-degree/bachelor-of-counselling-honours": {
+   "total_myr": 54200,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Counselling (Honours)",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors-degree/bachelor-of-dietetics-honours": {
+   "total_myr": 89300,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Dietetics (Honours)",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors-degree/bachelor-of-education-honours-in-early-childhood-education": {
+   "total_myr": 60000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Education (Honours) in Early Childhood Education",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors-degree/bachelor-of-education-hons-in-teaching-english-as-a-second-language-tesl": {
+   "total_myr": 45000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Education (Hons) in Teaching English as a Second Language (TESL)",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors-degree/bachelor-of-homeopathic-medical-science-hons": {
+   "total_myr": 70000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Homeopathic Medical Science (Hons)",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors-degree/bachelor-of-medicine-and-bachelor-of-surgery-mbbs": {
+   "total_myr": 405000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Medicine and Bachelor of Surgery (MBBS)",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors-degree/bachelor-of-multimedia-honours-in-3d-animation": {
+   "total_myr": 60000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Multimedia (Honours) in 3D Animation",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors-degree/bachelor-of-nursing-hons": {
+   "total_myr": 64300,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Nursing (Hons)",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors-degree/bachelor-of-occupational-safety-and-health-hons-odl": {
+   "total_myr": 35000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Occupational Safety and Health (Hons) (ODL)",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors-degree/bachelor-of-pharmacy-hons": {
+   "total_myr": 114300,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Pharmacy (Hons)",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors-degree/bachelor-of-psychology-hons": {
+   "total_myr": 57200,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Psychology (Hons)",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "advanced-diploma/diploma-in-nursing": {
+   "total_myr": 38700,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Nursing",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-3d-animation": {
+   "total_myr": 26300,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in 3D Animation",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-accounting": {
+   "total_myr": 20000,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Accounting",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-business-administration": {
+   "total_myr": 22300,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Business Administration",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-cosmetics": {
+   "total_myr": 41000,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Cosmetics",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-digital-creative-content": {
+   "total_myr": 26300,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Digital Creative Content",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-early-childhood-education": {
+   "total_myr": 38300,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Early Childhood Education",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-graphic-design": {
+   "total_myr": 26300,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Graphic Design",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-information-technology-it": {
+   "total_myr": 22900,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Information Technology (IT)",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-mass-communication": {
+   "total_myr": 21500,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Mass Communication",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-medical-and-health-science": {
+   "total_myr": 50000,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Medical and Health Science",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-occupational-safety-health": {
+   "total_myr": 42500,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Occupational Safety & Health",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-pharmacy": {
+   "total_myr": 43000,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Pharmacy",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "diploma/diploma-in-psychology": {
+   "total_myr": 41000,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Psychology",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "doctoral-degree/doctor-of-business-administration": {
+   "total_myr": 35000,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Business Administration",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "doctoral-degree/doctor-of-pharmacy": {
+   "total_myr": 40000,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Pharmacy",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "doctoral-degree/doctor-of-philosophy-management": {
+   "total_myr": 30000,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Philosophy (Management)",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "doctoral-degree/doctor-of-philosophy-phd-in-medical-science": {
+   "total_myr": 30000,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Philosophy (PhD) in Medical Science",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "doctoral-degree/doctor-of-philosophy-phd-in-pharmaceutical-sciences": {
+   "total_myr": 40000,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Philosophy (PhD) in Pharmaceutical Sciences",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "masters-degree/master-in-clinical-pharmacy": {
+   "total_myr": 30000,
+   "per_year_myr": null,
+   "name_in_source": "Master in Clinical Pharmacy",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "masters-degree/master-in-islamic-finance": {
+   "total_myr": 19500,
+   "per_year_myr": null,
+   "name_in_source": "Master in Islamic Finance",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "masters-degree/master-in-science": {
+   "total_myr": 26200,
+   "per_year_myr": null,
+   "name_in_source": "Master in Science",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "masters-degree/master-of-business-administration-dual-award-with-federation-university": {
+   "total_myr": 30000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Business Administration (Dual Award with Federation University)",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "masters-degree/master-of-business-administration-mba": {
+   "total_myr": 13000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Business Administration (MBA)",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "masters-degree/master-of-business-administration-open-distance-learning": {
+   "total_myr": 11000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Business Administration (Open & Distance Learning)",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "masters-degree/master-of-business-data-science": {
+   "total_myr": 21500,
+   "per_year_myr": null,
+   "name_in_source": "Master of Business Data Science",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "masters-degree/master-of-clinical-psychology": {
+   "total_myr": 50000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Clinical Psychology",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "masters-degree/master-of-medical-science-msc": {
+   "total_myr": 18700,
+   "per_year_myr": null,
+   "name_in_source": "Master of Medical Science (MSc)",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "masters-degree/master-of-pharmaceutical-sciences": {
+   "total_myr": 20000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Pharmaceutical Sciences",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "masters-degree/master-of-physiotherapy": {
+   "total_myr": 14000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Physiotherapy",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "masters-degree/master-of-science-in-occupational-safety-and-health-management": {
+   "total_myr": 32500,
+   "per_year_myr": null,
+   "name_in_source": "Master of Science in Occupational Safety and Health Management",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "masters-degree/master-of-science-in-public-health-global-health": {
+   "total_myr": 38000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Science in Public Health (Global Health)",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "pre-university-foundation-studies/foundation-in-allied-health-sciences": {
+   "total_myr": 16300,
+   "per_year_myr": null,
+   "name_in_source": "Foundation in Allied Health Sciences",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "pre-university-foundation-studies/foundation-in-arts": {
+   "total_myr": 15000,
+   "per_year_myr": null,
+   "name_in_source": "Foundation in Arts",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  },
+  "pre-university-foundation-studies/foundation-in-science-medical-pharmacy": {
+   "total_myr": 16300,
+   "per_year_myr": null,
+   "name_in_source": "Foundation in Science (Medical/Pharmacy)",
+   "url": "https://cyberjaya.edu.my/admission/fees/international-fees-structure",
+   "note": "International tuition for the whole programme; resource, registration, administration and EMGS fees are extra.",
+   "matched_by": "hand"
+  }
+ }
+}

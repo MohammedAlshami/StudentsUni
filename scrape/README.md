@@ -61,6 +61,45 @@ python3 ../verify.py        # counts + coverage across all sources
 `al-enjaz.net` is intentionally **excluded** — it is an academic-writing/translation
 service with no university/program data.
 
+## University batch scraping (private universities)
+
+The `_batches/` workflow enriches real programme data (fees, duration, intakes,
+entry requirements, MQA/accreditation) university by university, four at a time.
+
+| script | purpose |
+|---|---|
+| `uni_scrape.py` | finds each university on the reference sites and fetches its official fee/calendar pages |
+| `studymalaysia.py` | pulls one standardised record per programme (mode, duration, intakes, fees, entry requirements, curriculum, MQA) |
+| `build_fees.py` / `build_fees_all.py` | builds fee candidates from official tables/pages and UniEnrol articles |
+| `build_calendars.py` | extracts intakes/dates from official calendar pages |
+| `enrich_batch.py` | strictly matches programmes to DB offerings, converts fees to USD, writes MongoDB (`--apply`) |
+| `verify_fees.py` | re-fetches every fee source and re-checks the amount and the USD maths |
+| `run_batches.sh` | runs a batch end-to-end |
+| `convert_fees_usd.py` | converts every remaining MYR fee to USD, preserving the original |
+| `verify_conversions.py` | re-computes every stored USD conversion and fails on a mismatch |
+| `report_all.py` | writes `_batches/MASTER_REPORT.md` with per-university coverage |
+
+```bash
+# one batch of four
+python3 scrape/studymalaysia.py --batch 05 dhu fcuc gmi-ucas gnu
+python3 scrape/uni_scrape.py    --batch 05 dhu fcuc gmi-ucas gnu
+sh scrape/run_batches.sh 05
+```
+
+Batch outputs live in `scrape/_batches/batch-NN/`:
+`studymalaysia/`, `fees/`, `raw/`, `calendar.json`, `report.json`,
+`verification.json` and a pre-write `backup/`.
+
+### Fee rules
+
+* Official university fee page/table wins.
+* Otherwise two independent sources agreeing within 5% count as verified.
+* Otherwise the best single source is stored as `estimated: true`.
+* Every fee keeps its original currency, amount, basis (total/annual), source URL
+  and the conversion rate (`4.1222 MYR/USD`, 2026-11-30).
+* A source that disagrees by more than 5% is recorded in `conflicts`; nothing is
+  silently overwritten.
+
 ## Mapping / merge layer (`scrape/map/`)
 
 Turns the scraped JSONL into fill-only patches against `content`.

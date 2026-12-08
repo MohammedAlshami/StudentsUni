@@ -1,0 +1,381 @@
+{
+ "checked": "2026-12-08",
+ "fees": {
+  "bachelor/bachelor-in-accounting-honours": {
+   "total_myr": 100170,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor in Accounting (Honours)",
+   "url": "https://university.help.edu.my/programme/bachelor-in-accounting/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "bachelor/bachelor-of-computer-science-honours": {
+   "total_myr": 103350,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Computer Science (Honours)",
+   "url": "https://university.help.edu.my/programme/bachelor-of-computer-science/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "bachelor/bachelor-of-psychology-honours": {
+   "total_myr": 112890,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Psychology (Honours)",
+   "url": "https://university.help.edu.my/programme/bachelor-of-psychology/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "bachelor/bachelor-of-business-psychology-honours": {
+   "total_myr": 100806,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Business Psychology (Honours)",
+   "url": "https://university.help.edu.my/programme/bachelor-of-business-psychology/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "bachelor/bachelor-in-communication-media-studies-honours": {
+   "total_myr": 103350,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor in Communication (Media Studies) (Honours)",
+   "url": "https://university.help.edu.my/programme/bachelor-in-communication-media-studies/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "bachelor/bachelor-in-marketing-honours": {
+   "total_myr": 100170,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor in Marketing (Hons)",
+   "url": "https://university.help.edu.my/programme/bachelor-in-marketing/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "bachelor/bachelor-in-international-business-honours": {
+   "total_myr": 100170,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor in International Business (Hons)",
+   "url": "https://university.help.edu.my/programme/bachelor-in-international-business/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "bachelor/bachelor-of-business-human-resource-management-honours": {
+   "total_myr": 100170,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Business (Human Resource Management) (Honours)",
+   "url": "https://university.help.edu.my/programme/bachelor-of-business-human-resource-management/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "bachelor/bachelor-of-business-analytics-honours": {
+   "total_myr": 100170,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Business Analytics (Honours)",
+   "url": "https://university.help.edu.my/programme/bachelor-of-business-analytics/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "bachelor/bachelor-in-hospitality-management-honours": {
+   "total_myr": 102396,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor in Hospitality Management (Honours)",
+   "url": "https://university.help.edu.my/programme/bachelor-of-business-hospitality-management/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "bachelor/bachelor-in-information-technology-data-analytics-honours": {
+   "total_myr": 103350,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor in Information Technology (Data Analytics) (Honours)",
+   "url": "https://university.help.edu.my/programme/bachelor-of-information-technology-data-analytics/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "bachelor/bachelor-of-business-finance-honours": {
+   "total_myr": 100170,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Business (Finance) (Honours)",
+   "url": "https://university.help.edu.my/programme/bachelor-of-business-finance/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "bachelor/bachelor-of-business-entrepreneurship-honours": {
+   "total_myr": 100170,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Business (Entrepreneurship) (Honours)",
+   "url": "https://university.help.edu.my/programme/bachelor-of-business-entrepreneurship/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "bachelor/bachelor-of-communication-marketing-communication-honours": {
+   "total_myr": 103350,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Communication (Marketing Communication) (Honours)",
+   "url": "https://university.help.edu.my/programme/bachelor-of-communication-marketing-communication/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "bachelor/bachelor-of-early-childhood-education-honours": {
+   "total_myr": 91266,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Early Childhood Education (Honours)",
+   "url": "https://university.help.edu.my/programme/bachelor-of-early-childhood-education/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "bachelor/bachelor-of-economics-honours": {
+   "total_myr": 100170,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Economics (Honours)",
+   "url": "https://university.help.edu.my/programme/bachelor-of-economics/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "bachelor/bachelor-of-tourism-management-honours": {
+   "total_myr": 102396,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Tourism Management (Honours)",
+   "url": "https://university.help.edu.my/programme/bachelor-of-tourism-management/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "bachelor/bachelor-of-management-honours": {
+   "total_myr": 100170,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Management (Honours)",
+   "url": "https://university.help.edu.my/programme/bachelor-of-management/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "bachelor/bachelor-of-laws-honours": {
+   "total_myr": 93492,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Laws (Honours)",
+   "url": "https://university.help.edu.my/programme/bachelor-of-laws/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "bachelor/bachelor-of-information-technology-honours-2u-1i-work-based-learning": {
+   "total_myr": 103350,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Information Technology (Honours) (2U1i)(Work-Based Learning)",
+   "url": "https://university.help.edu.my/programme/bachelor-of-information-technology-work-based-learning/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "diploma/diploma-in-business": {
+   "total_myr": 50350,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Business",
+   "url": "https://university.help.edu.my/programme/diploma-in-business/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "diploma/diploma-in-communication": {
+   "total_myr": 50350,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Communication",
+   "url": "https://university.help.edu.my/programme/diploma-in-communication/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "diploma/diploma-in-early-childhood-education": {
+   "total_myr": 49608,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Early Childhood Education",
+   "url": "https://university.help.edu.my/programme/diploma-in-early-childhood-education/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "diploma/diploma-in-education": {
+   "total_myr": 50032,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Education",
+   "url": "https://university.help.edu.my/programme/diploma-in-education/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "diploma/diploma-in-information-technology": {
+   "total_myr": 52470,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Information Technology",
+   "url": "https://university.help.edu.my/programme/diploma-in-information-technology/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "doctoral/doctor-of-business-administration": {
+   "total_myr": 69000,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Business Administration",
+   "url": "https://university.help.edu.my/programme/doctor-of-business-administration/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "doctoral/doctor-of-philosophy-psychology": {
+   "total_myr": 48500,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Philosophy (Psychology)",
+   "url": "https://university.help.edu.my/programme/doctor-of-philosophy-in-psychology/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "doctoral/doctor-of-philosophy-in-education": {
+   "total_myr": 54000,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Philosophy in Education",
+   "url": "https://university.help.edu.my/programme/doctor-of-philosophy-in-education/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "same name"
+  },
+  "doctoral/doctor-of-philosophy-odl": {
+   "total_myr": 38000,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Philosophy (Open & Distance Learning \u2013 ODL)",
+   "url": "https://university.help.edu.my/programme/doctor-of-philosophy-odl/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "same name"
+  },
+  "master/master-of-business-administration": {
+   "total_myr": 54000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Business Administration",
+   "url": "https://university.help.edu.my/programme/master-of-business-administration/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "master/master-of-business-administration-odl": {
+   "total_myr": 30000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Business Administration (Open & Distance Learning \u2013 ODL)",
+   "url": "https://university.help.edu.my/programme/master-of-business-administration-online/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "same name"
+  },
+  "master/masters-in-counselling": {
+   "total_myr": 70350,
+   "per_year_myr": null,
+   "name_in_source": "Masters in Counselling",
+   "url": "https://university.help.edu.my/programme/masters-in-counselling/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "master/master-of-clinical-psychology": {
+   "total_myr": 88000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Clinical Psychology",
+   "url": "https://university.help.edu.my/programme/master-of-clinical-psychology/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "master/master-of-data-science": {
+   "total_myr": 35500,
+   "per_year_myr": null,
+   "name_in_source": "Master of Data Science",
+   "url": "https://university.help.edu.my/programme/master-of-data-science/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "master/master-of-education-teaching-and-learning": {
+   "total_myr": 34500,
+   "per_year_myr": null,
+   "name_in_source": "Master of Education (Teaching and Learning)",
+   "url": "https://university.help.edu.my/programme/master-of-education-teaching-and-learning/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "master/master-of-philosophy-psychology": {
+   "total_myr": 39500,
+   "per_year_myr": null,
+   "name_in_source": "Master of Philosophy (Psychology)",
+   "url": "https://university.help.edu.my/programme/master-of-philosophy-psychology/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "master/master-of-science-in-economic-crime-management": {
+   "total_myr": 40000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Science in Economic Crime Management",
+   "url": "https://university.help.edu.my/programme/master-of-science-in-economic-crime-management/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "master/master-of-project-management": {
+   "total_myr": 49000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Project Management",
+   "url": "https://university.help.edu.my/programme/master-of-project-management/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "master/master-of-human-resource-development": {
+   "total_myr": 49000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Human Resource Development",
+   "url": "https://university.help.edu.my/programme/master-of-human-resource-development/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "master/master-of-corporate-governance": {
+   "total_myr": 49000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Corporate Governance",
+   "url": "https://university.help.edu.my/programme/master-of-corporate-governance/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "master/master-of-accounting-and-finance": {
+   "total_myr": 49000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Accounting and Finance",
+   "url": "https://university.help.edu.my/programme/master-of-accounting-and-finance/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "master/master-in-artificial-intelligence": {
+   "total_myr": 50000,
+   "per_year_myr": null,
+   "name_in_source": "Master in Artificial Intelligence",
+   "url": "https://university.help.edu.my/programme/master-in-artificial-intelligence/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "master/master-in-artificial-intelligence-odl": {
+   "total_myr": 25000,
+   "per_year_myr": null,
+   "name_in_source": "Master in Artificial Intelligence (Open & Distance Learning \u2013 ODL)",
+   "url": "https://university.help.edu.my/programme/master-in-artificial-intelligence-odl/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "same name"
+  },
+  "master/master-in-cybersecurity-odl": {
+   "total_myr": 25000,
+   "per_year_myr": null,
+   "name_in_source": "Master in Cybersecurity (Open & Distance Learning \u2013 ODL)",
+   "url": "https://university.help.edu.my/programme/master-in-cybersecurity-odl/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "same name"
+  },
+  "master/master-of-philosophy-mphil": {
+   "total_myr": 54000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Philosophy (Mphil)",
+   "url": "https://university.help.edu.my/programme/master-of-philosophy/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "pre-university/foundation-in-arts": {
+   "total_myr": 33125,
+   "per_year_myr": null,
+   "name_in_source": "Foundation in Arts",
+   "url": "https://university.help.edu.my/programme/foundation-in-arts/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  },
+  "pre-university/foundation-in-science": {
+   "total_myr": 33125,
+   "per_year_myr": null,
+   "name_in_source": "Foundation in Science",
+   "url": "https://university.help.edu.my/programme/foundation-in-science/",
+   "note": "Indicative total for international students from the HELP programme page; application, administration and visa fees are extra.",
+   "matched_by": "mqa code"
+  }
+ }
+}

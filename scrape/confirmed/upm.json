@@ -1,0 +1,469 @@
+{
+ "checked": "2026-12-08",
+ "fees": {
+  "undergraduate/bachelor-of-science-agribusiness": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science in Agribusiness with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-science-aquaculture": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science in Aquaculture with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-computer-science": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Computer Science with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-computer-science-networking": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Computer Science (Computer Network) with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-software-engineering": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Software Engineering with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-landscape-architecture": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Landscape Architecture with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-architecture": {
+   "total_myr": 84000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science in Architecture with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-education-home-science": {
+   "total_myr": 72000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Education in Home Science with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-education-tesl": {
+   "total_myr": 72000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Education in Teaching of English as a Second Language with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-education-malay-language": {
+   "total_myr": 72000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Education in Malay Language with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-human-resource-development": {
+   "total_myr": 72000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science in Human Resource Development with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-counselling": {
+   "total_myr": 72000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Counselling with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-engineering-aerospace": {
+   "total_myr": 104000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Aerospace Engineering with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-engineering-civil": {
+   "total_myr": 104000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Civil Engineering with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-engineering-agricultural-biosystem": {
+   "total_myr": 104000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Agricultural and Biosystem Engineering with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-engineering-electrical-electronics": {
+   "total_myr": 104000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Electrical and Electronics Engineering with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-engineering-chemical": {
+   "total_myr": 104000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Chemical Engineering with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-engineering-mechanical": {
+   "total_myr": 104000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Mechanical Engineering with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-engineering-process-food": {
+   "total_myr": 104000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Process and Food Engineering with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-engineering-computer-communication": {
+   "total_myr": 104000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Computer and Communication System Engineering with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-environmental-management": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Environmental Management with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-environmental-science-technology": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Environmental Science and Technology with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-forestry-science": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Forestry Science with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-parks-recreation-science": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Parks and Recreation Science with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-food-science-technology": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Food Science and Technology with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-food-service-management": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science in Food Service Management with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-food-manufacturing-operations": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science in Food Manufacturing Operations with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-biomedical-science": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Biomedical Science with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/doctor-of-medicine": {
+   "total_myr": 520000,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Medicine",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-nursing": {
+   "total_myr": 112000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Nursing with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-dietetics": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science in Dietetic with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-nutrition-community-health": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science in Nutrition and Community Health with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-malay-language-linguistics": {
+   "total_myr": 56000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Arts Malay Language and Linguistics with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-english-language-linguistics": {
+   "total_myr": 56000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Arts in English Language and Linguistics with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-english-literature": {
+   "total_myr": 56000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Arts in English Literature with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-communication": {
+   "total_myr": 56000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Communication with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-science-material-physics": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science in Material Physics with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-science-instrumentation-physics": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science in Instrumentation Physics with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-science-physics": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science in Physics with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-science-chemistry": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science in Chemistry with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-science-industrial-chemistry": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science in Industrial Chemistry with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-science-petroleum-chemistry": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science in Petroleum Chemistry with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-science-mathematics": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science in Mathematics with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-science-statistics": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science in Statistics with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/doctor-of-veterinary-medicine": {
+   "total_myr": 345000,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Veterinary Medicine",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-biochemistry": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science in Biochemistry with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-microbiology": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science in Microbiology with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-cell-molecular-biology": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science in Cell and Molecular Biology with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-biotechnology": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science in Biotechnology with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-economics": {
+   "total_myr": 70000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Economics with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-accounting": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Accounting (Honours)",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-business-administration": {
+   "total_myr": 88000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Business Administration with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-applied-finance": {
+   "total_myr": 70000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Applied Finance with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-music": {
+   "total_myr": 88000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Music with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-human-development-science": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Human Development Science with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-consumer-studies": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Consumer Studies with Honours",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-human-development-management": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Human Development Science with Management (Honours)",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-human-development-it": {
+   "total_myr": 96000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Human Development Science with Information Technology (Honours)",
+   "url": "https://bursar.upm.edu.my/upload/dokumen/20260406115752Tuition_Fees_International_(1).pdf",
+   "note": "International overall tuition fee from the UPM Bursar schedule (April 2026).",
+   "matched_by": "same name"
+  }
+ }
+}

@@ -1,0 +1,229 @@
+{
+ "checked": "2026-12-08",
+ "fees": {
+  "foundation/engineering-science": {
+   "total_myr": 31500,
+   "per_year_myr": null,
+   "name_in_source": "Foundation (all)",
+   "url": "https://www.utp.edu.my/admissions/undergraduate/international/fees/",
+   "note": "International total tuition, effective May 2026; 6% SST and other fees are extra.",
+   "matched_by": "hand"
+  },
+  "foundation/business-management-computing": {
+   "total_myr": 31500,
+   "per_year_myr": null,
+   "name_in_source": "Foundation (all)",
+   "url": "https://www.utp.edu.my/admissions/undergraduate/international/fees/",
+   "note": "International total tuition, effective May 2026; 6% SST and other fees are extra.",
+   "matched_by": "hand"
+  },
+  "undergraduate/integrated-engineering": {
+   "total_myr": 240000,
+   "per_year_myr": null,
+   "name_in_source": "Integrated Engineering",
+   "url": "https://www.utp.edu.my/admissions/undergraduate/international/fees/",
+   "note": "International total tuition, effective May 2026; 6% SST and other fees are extra.",
+   "matched_by": "hand"
+  },
+  "undergraduate/chemical-engineering": {
+   "total_myr": 165000,
+   "per_year_myr": null,
+   "name_in_source": "Chemical Engineering",
+   "url": "https://www.utp.edu.my/admissions/undergraduate/international/fees/",
+   "note": "International total tuition, effective May 2026; 6% SST and other fees are extra.",
+   "matched_by": "hand"
+  },
+  "undergraduate/electrical-and-electronics-engineering": {
+   "total_myr": 165000,
+   "per_year_myr": null,
+   "name_in_source": "Electrical And Electronics Engineering",
+   "url": "https://www.utp.edu.my/admissions/undergraduate/international/fees/",
+   "note": "International total tuition, effective May 2026; 6% SST and other fees are extra.",
+   "matched_by": "hand"
+  },
+  "undergraduate/mechanical-engineering": {
+   "total_myr": 165000,
+   "per_year_myr": null,
+   "name_in_source": "Mechanical Engineering",
+   "url": "https://www.utp.edu.my/admissions/undergraduate/international/fees/",
+   "note": "International total tuition, effective May 2026; 6% SST and other fees are extra.",
+   "matched_by": "hand"
+  },
+  "undergraduate/petroleum-engineering": {
+   "total_myr": 165000,
+   "per_year_myr": null,
+   "name_in_source": "Petroleum Engineering",
+   "url": "https://www.utp.edu.my/admissions/undergraduate/international/fees/",
+   "note": "International total tuition, effective May 2026; 6% SST and other fees are extra.",
+   "matched_by": "hand"
+  },
+  "undergraduate/applied-chemistry": {
+   "total_myr": 123700,
+   "per_year_myr": null,
+   "name_in_source": "Applied Chemistry",
+   "url": "https://www.utp.edu.my/admissions/undergraduate/international/fees/",
+   "note": "International total tuition, effective May 2026; 6% SST and other fees are extra.",
+   "matched_by": "hand"
+  },
+  "undergraduate/computer-science": {
+   "total_myr": 123700,
+   "per_year_myr": null,
+   "name_in_source": "Computer Science",
+   "url": "https://www.utp.edu.my/admissions/undergraduate/international/fees/",
+   "note": "International total tuition, effective May 2026; 6% SST and other fees are extra.",
+   "matched_by": "hand"
+  },
+  "undergraduate/information-technology": {
+   "total_myr": 123700,
+   "per_year_myr": null,
+   "name_in_source": "Information Technology",
+   "url": "https://www.utp.edu.my/admissions/undergraduate/international/fees/",
+   "note": "International total tuition, effective May 2026; 6% SST and other fees are extra.",
+   "matched_by": "hand"
+  },
+  "undergraduate/information-systems": {
+   "total_myr": 123700,
+   "per_year_myr": null,
+   "name_in_source": "Information Systems",
+   "url": "https://www.utp.edu.my/admissions/undergraduate/international/fees/",
+   "note": "International total tuition, effective May 2026; 6% SST and other fees are extra.",
+   "matched_by": "hand"
+  },
+  "undergraduate/industrial-physics": {
+   "total_myr": 123700,
+   "per_year_myr": null,
+   "name_in_source": "Industrial Physics",
+   "url": "https://www.utp.edu.my/admissions/undergraduate/international/fees/",
+   "note": "International total tuition, effective May 2026; 6% SST and other fees are extra.",
+   "matched_by": "hand"
+  },
+  "undergraduate/business-management": {
+   "total_myr": 110000,
+   "per_year_myr": null,
+   "name_in_source": "Business Management",
+   "url": "https://www.utp.edu.my/admissions/undergraduate/international/fees/",
+   "note": "International total tuition, effective May 2026; 6% SST and other fees are extra.",
+   "matched_by": "hand"
+  },
+  "postgraduate/master-of-science-asset-management-and-maintenance": {
+   "total_myr": 38600,
+   "per_year_myr": null,
+   "name_in_source": "MSc in Asset Management & Maintenance",
+   "url": "https://www.utp.edu.my/admissions/postgraduate/international/fees/",
+   "note": "International total for coursework and dissertation, on-campus mode; other fees are extra.",
+   "matched_by": "hand"
+  },
+  "postgraduate/master-of-science-electronics-systems-engineering": {
+   "total_myr": 38600,
+   "per_year_myr": null,
+   "name_in_source": "MSc in Electronic System Engineering",
+   "url": "https://www.utp.edu.my/admissions/postgraduate/international/fees/",
+   "note": "International total for coursework and dissertation, on-campus mode; other fees are extra.",
+   "matched_by": "hand"
+  },
+  "postgraduate/master-of-science-process-integration": {
+   "total_myr": 38600,
+   "per_year_myr": null,
+   "name_in_source": "MSc in Process Integration",
+   "url": "https://www.utp.edu.my/admissions/postgraduate/international/fees/",
+   "note": "International total for coursework and dissertation, on-campus mode; other fees are extra.",
+   "matched_by": "hand"
+  },
+  "postgraduate/master-of-science-petroleum-geoscience": {
+   "total_myr": 38600,
+   "per_year_myr": null,
+   "name_in_source": "MSc in Petroleum Geoscience",
+   "url": "https://www.utp.edu.my/admissions/postgraduate/international/fees/",
+   "note": "International total for coursework and dissertation, on-campus mode; other fees are extra.",
+   "matched_by": "hand"
+  },
+  "postgraduate/master-of-science-drilling-engineering": {
+   "total_myr": 100000,
+   "per_year_myr": null,
+   "name_in_source": "MSc in Drilling Engineering",
+   "url": "https://www.utp.edu.my/admissions/postgraduate/international/fees/",
+   "note": "International total for coursework and dissertation, on-campus mode; other fees are extra.",
+   "matched_by": "hand"
+  },
+  "postgraduate/master-of-science-petroleum-engineering": {
+   "total_myr": 38300,
+   "per_year_myr": null,
+   "name_in_source": "MSc in Petroleum Engineering",
+   "url": "https://www.utp.edu.my/admissions/postgraduate/international/fees/",
+   "note": "International total for coursework and dissertation, on-campus mode; other fees are extra.",
+   "matched_by": "hand"
+  },
+  "postgraduate/master-of-science-civil-engineering": {
+   "total_myr": null,
+   "per_year_myr": 10600,
+   "name_in_source": "Research Masters, Engineering & Geoscience",
+   "url": "https://www.utp.edu.my/admissions/postgraduate/international/fees/",
+   "note": "International research progression fee per year, full time; RM2,400 a year semester fee and on-boarding fees are extra.",
+   "matched_by": "hand"
+  },
+  "postgraduate/master-of-science-petroleum-engineering-research": {
+   "total_myr": null,
+   "per_year_myr": 10600,
+   "name_in_source": "Research Masters, Engineering & Geoscience",
+   "url": "https://www.utp.edu.my/admissions/postgraduate/international/fees/",
+   "note": "International research progression fee per year, full time; RM2,400 a year semester fee and on-boarding fees are extra.",
+   "matched_by": "hand"
+  },
+  "postgraduate/master-of-philosophy-management": {
+   "total_myr": null,
+   "per_year_myr": 7500,
+   "name_in_source": "Research Masters, Management",
+   "url": "https://www.utp.edu.my/admissions/postgraduate/international/fees/",
+   "note": "International research progression fee per year, full time; RM2,400 a year semester fee and on-boarding fees are extra.",
+   "matched_by": "hand"
+  },
+  "postgraduate/phd-chemical-engineering": {
+   "total_myr": null,
+   "per_year_myr": 16600,
+   "name_in_source": "Research PhD, Engineering & Geoscience",
+   "url": "https://www.utp.edu.my/admissions/postgraduate/international/fees/",
+   "note": "International research progression fee per year, full time; RM2,400 a year semester fee and on-boarding fees are extra.",
+   "matched_by": "hand"
+  },
+  "postgraduate/phd-civil-engineering": {
+   "total_myr": null,
+   "per_year_myr": 16600,
+   "name_in_source": "Research PhD, Engineering & Geoscience",
+   "url": "https://www.utp.edu.my/admissions/postgraduate/international/fees/",
+   "note": "International research progression fee per year, full time; RM2,400 a year semester fee and on-boarding fees are extra.",
+   "matched_by": "hand"
+  },
+  "postgraduate/phd-electrical-and-electronic-engineering": {
+   "total_myr": null,
+   "per_year_myr": 16600,
+   "name_in_source": "Research PhD, Engineering & Geoscience",
+   "url": "https://www.utp.edu.my/admissions/postgraduate/international/fees/",
+   "note": "International research progression fee per year, full time; RM2,400 a year semester fee and on-boarding fees are extra.",
+   "matched_by": "hand"
+  },
+  "postgraduate/phd-mechanical-engineering": {
+   "total_myr": null,
+   "per_year_myr": 16600,
+   "name_in_source": "Research PhD, Engineering & Geoscience",
+   "url": "https://www.utp.edu.my/admissions/postgraduate/international/fees/",
+   "note": "International research progression fee per year, full time; RM2,400 a year semester fee and on-boarding fees are extra.",
+   "matched_by": "hand"
+  },
+  "postgraduate/phd-petroleum-engineering": {
+   "total_myr": null,
+   "per_year_myr": 16600,
+   "name_in_source": "Research PhD, Engineering & Geoscience",
+   "url": "https://www.utp.edu.my/admissions/postgraduate/international/fees/",
+   "note": "International research progression fee per year, full time; RM2,400 a year semester fee and on-boarding fees are extra.",
+   "matched_by": "hand"
+  },
+  "postgraduate/phd-petroleum-geoscience": {
+   "total_myr": null,
+   "per_year_myr": 16600,
+   "name_in_source": "Research PhD, Engineering & Geoscience",
+   "url": "https://www.utp.edu.my/admissions/postgraduate/international/fees/",
+   "note": "International research progression fee per year, full time; RM2,400 a year semester fee and on-boarding fees are extra.",
+   "matched_by": "hand"
+  }
+ }
+}

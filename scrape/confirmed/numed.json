@@ -1,0 +1,29 @@
+{
+ "checked": "2026-12-08",
+ "fees": {
+  "foundation/foundation-certificate-in-biological-and-biomedical-sciences": {
+   "total_myr": 36100,
+   "per_year_myr": null,
+   "name_in_source": "Foundation in Science",
+   "url": "https://www.ncl.ac.uk/numed/students/finance/tuition-fees/",
+   "note": "International base tuition; 6% SST and visa fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-medicine-and-bachelor-of-surgery-mbbs": {
+   "total_myr": null,
+   "per_year_myr": 134200,
+   "name_in_source": "Bachelor of Medicine, Bachelor of Surgery",
+   "url": "https://www.ncl.ac.uk/numed/students/finance/tuition-fees/",
+   "note": "International base tuition; 6% SST and visa fees are extra.",
+   "matched_by": "hand"
+  },
+  "bachelors/bachelor-of-science-hons-biomedical-sciences": {
+   "total_myr": null,
+   "per_year_myr": 56200,
+   "name_in_source": "BSc (Honours) Biomedical Sciences",
+   "url": "https://www.ncl.ac.uk/numed/students/finance/tuition-fees/",
+   "note": "International base tuition; 6% SST and visa fees are extra.",
+   "matched_by": "hand"
+  }
+ }
+}

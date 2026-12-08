@@ -1,0 +1,77 @@
+{
+ "checked": "2026-12-08",
+ "fees": {
+  "certificate/micro-certification-from-emif": {
+   "total_myr": 1690,
+   "per_year_myr": null,
+   "name_in_source": "Micro-Certification from eMIF",
+   "url": "https://inceif.edu.my/study-inceif-university/certificate-programmes/micro-certification-from-emif/",
+   "note": "International total fee from the INCEIF programme page (includes 6% SST); application fee is extra.",
+   "matched_by": "hand"
+  },
+  "certificate/micro-certification-from-mba-sustainable-business": {
+   "total_myr": 3370,
+   "per_year_myr": null,
+   "name_in_source": "Micro-Certification from MBA (Sustainable Business)",
+   "url": "https://inceif.edu.my/study-inceif-university/certificate-programmes/micro-certification-from-mba-sustainable-business/",
+   "note": "International total fee from the INCEIF programme page (includes 6% SST); application fee is extra.",
+   "matched_by": "hand"
+  },
+  "certificate/professional-certificate-mba-sustainable-business": {
+   "total_myr": 10090,
+   "per_year_myr": null,
+   "name_in_source": "Professional Certificate (MBA Sustainable Business)",
+   "url": "https://inceif.edu.my/study-inceif-university/certificate-programmes/professional-certification-from-mba-sustainable-business/",
+   "note": "International total fee from the INCEIF programme page (includes 6% SST); application fee is extra.",
+   "matched_by": "hand"
+  },
+  "master/executive-masters-in-islamic-finance-emif": {
+   "total_myr": 20480,
+   "per_year_myr": null,
+   "name_in_source": "Executive Masters in Islamic Finance (eMIF)",
+   "url": "https://inceif.edu.my/study-inceif-university/master-programmes/executive-masters-in-islamic-finance-emif/",
+   "note": "International total fee from the INCEIF programme page (includes 6% SST); application fee is extra.",
+   "matched_by": "hand"
+  },
+  "master/master-of-science-in-islamic-finance-msc": {
+   "total_myr": 47730,
+   "per_year_myr": null,
+   "name_in_source": "Master of Science in Islamic Finance (MSc)",
+   "url": "https://inceif.edu.my/study-inceif-university/master-programmes/masters-of-science-in-islamic-finance-by-coursework-msc/",
+   "note": "International total fee from the INCEIF programme page (includes 6% SST); application fee is extra.",
+   "matched_by": "hand"
+  },
+  "master/masters-in-islamic-finance-practice-mifp": {
+   "total_myr": 40190,
+   "per_year_myr": null,
+   "name_in_source": "Masters in Islamic Finance Practice (MIFP)",
+   "url": "https://inceif.edu.my/study-inceif-university/master-programmes/masters-in-islamic-finance-practice-mifp/",
+   "note": "International total fee from the INCEIF programme page (includes 6% SST); application fee is extra.",
+   "matched_by": "hand"
+  },
+  "master/mba-sustainable-business": {
+   "total_myr": 46480,
+   "per_year_myr": null,
+   "name_in_source": "MBA (Sustainable Business)",
+   "url": "https://inceif.edu.my/study-inceif-university/master-programmes/master-in-business-administration-sustainable-business-mba/",
+   "note": "International total fee from the INCEIF programme page (includes 6% SST); application fee is extra.",
+   "matched_by": "hand"
+  },
+  "phd/phd-in-islamic-finance": {
+   "total_myr": 83050,
+   "per_year_myr": null,
+   "name_in_source": "PhD in Islamic Finance",
+   "url": "https://inceif.edu.my/study-inceif-university/phd-programmes/phd-in-islamic-finance-by-coursework-and-dissertation/",
+   "note": "International total fee from the INCEIF programme page (includes 6% SST); application fee is extra.",
+   "matched_by": "hand"
+  },
+  "phd/phd-in-islamic-finance-by-research": {
+   "total_myr": 86780,
+   "per_year_myr": null,
+   "name_in_source": "PhD in Islamic Finance (by Research)",
+   "url": "https://inceif.edu.my/study-inceif-university/phd-programmes/phd-in-islamic-finance-by-research/",
+   "note": "International total fee from the INCEIF programme page (includes 6% SST); application fee is extra.",
+   "matched_by": "hand"
+  }
+ }
+}

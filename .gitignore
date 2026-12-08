@@ -56,3 +56,6 @@ scrape/**/cache/
 
 # temporary export of the database (npm run content pull)
 /content/
+
+# scraper cache
+scrape/_sitemaps/

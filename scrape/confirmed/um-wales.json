@@ -1,0 +1,133 @@
+{
+ "checked": "2026-12-08",
+ "fees": {
+  "bachelors/bachelor-of-professional-communications-hons": {
+   "total_myr": 68974,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Professional Communication",
+   "url": "https://www.umwales.edu.my/admissions/fees/",
+   "note": "International total (single award) from the UM-Wales fee page.",
+   "matched_by": "same name"
+  },
+  "bachelors/bachelor-of-computer-science-hons": {
+   "total_myr": 74624,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Computer Science (Hons)",
+   "url": "https://www.umwales.edu.my/admissions/fees/",
+   "note": "International total (single award) from the UM-Wales fee page.",
+   "matched_by": "same name"
+  },
+  "bachelors/bachelor-of-real-estate-management-and-auction-hons": {
+   "total_myr": 72939,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Real Estate Management and Auction (Hons)",
+   "url": "https://www.umwales.edu.my/admissions/fees/",
+   "note": "International total (single award) from the UM-Wales fee page.",
+   "matched_by": "same name"
+  },
+  "bachelors/bachelor-of-accounting-hons": {
+   "total_myr": 82256,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor in Accounting (Honours)",
+   "url": "https://www.umwales.edu.my/admissions/fees/",
+   "note": "International total (single award) from the UM-Wales fee page.",
+   "matched_by": "same name"
+  },
+  "bachelors/bachelor-of-science-hons-in-psychology": {
+   "total_myr": 71391,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Science (Hons) in Psychology",
+   "url": "https://www.umwales.edu.my/admissions/fees/",
+   "note": "International total (single award) from the UM-Wales fee page.",
+   "matched_by": "same name"
+  },
+  "masters/master-of-business-administration": {
+   "total_myr": 50074,
+   "per_year_myr": null,
+   "name_in_source": "Master of Business Administration",
+   "url": "https://www.umwales.edu.my/admissions/fees/",
+   "note": "International total (single award) from the UM-Wales fee page.",
+   "matched_by": "same name"
+  },
+  "masters/master-of-science-in-project-management": {
+   "total_myr": 47191,
+   "per_year_myr": null,
+   "name_in_source": "Master of Science (Project Management)",
+   "url": "https://www.umwales.edu.my/admissions/fees/",
+   "note": "International total (single award) from the UM-Wales fee page.",
+   "matched_by": "same name"
+  },
+  "masters/master-of-arts-in-professional-communication-odl": {
+   "total_myr": 31758,
+   "per_year_myr": null,
+   "name_in_source": "Master of Arts (Professional Communication) ODL",
+   "url": "https://www.umwales.edu.my/admissions/fees/",
+   "note": "International total (single award) from the UM-Wales fee page.",
+   "matched_by": "same name"
+  },
+  "masters/master-of-business-administration-odl": {
+   "total_myr": 28090,
+   "per_year_myr": null,
+   "name_in_source": "MBA Open Distance Learning (Online)",
+   "url": "https://www.umwales.edu.my/admissions/fees/",
+   "note": "International total (single award) from the UM-Wales fee page.",
+   "matched_by": "hand"
+  },
+  "phd/phd-in-project-management": {
+   "total_myr": 59402,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Philosophy (Project Management)",
+   "url": "https://www.umwales.edu.my/admissions/fees/",
+   "note": "International total (single award) from the UM-Wales fee page.",
+   "matched_by": "hand"
+  },
+  "phd/phd-in-computer-science": {
+   "total_myr": 60399,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Philosophy (Computer Science)",
+   "url": "https://www.umwales.edu.my/admissions/fees/",
+   "note": "International total (single award) from the UM-Wales fee page.",
+   "matched_by": "hand"
+  },
+  "phd/phd-in-professional-communication": {
+   "total_myr": 59063,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Philosophy (Professional Communication)",
+   "url": "https://www.umwales.edu.my/admissions/fees/",
+   "note": "International total (single award) from the UM-Wales fee page.",
+   "matched_by": "hand"
+  },
+  "phd/doctor-of-business-administration": {
+   "total_myr": 62816,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Business Administration (DBA)",
+   "url": "https://www.umwales.edu.my/admissions/fees/",
+   "note": "International total (single award) from the UM-Wales fee page.",
+   "matched_by": "hand"
+  },
+  "phd/phd-in-business": {
+   "total_myr": 56933,
+   "per_year_myr": null,
+   "name_in_source": "Doctor of Philosophy (Business)",
+   "url": "https://www.umwales.edu.my/admissions/fees/",
+   "note": "International total (single award) from the UM-Wales fee page.",
+   "matched_by": "hand"
+  },
+  "pre-university/foundation-in-arts": {
+   "total_myr": 19451,
+   "per_year_myr": null,
+   "name_in_source": "Foundation in Arts",
+   "url": "https://www.umwales.edu.my/admissions/fees/",
+   "note": "International total (single award) from the UM-Wales fee page.",
+   "matched_by": "same name"
+  },
+  "pre-university/foundation-in-science": {
+   "total_myr": 20988,
+   "per_year_myr": null,
+   "name_in_source": "Foundation in Science",
+   "url": "https://www.umwales.edu.my/admissions/fees/",
+   "note": "International total (single award) from the UM-Wales fee page.",
+   "matched_by": "same name"
+  }
+ }
+}

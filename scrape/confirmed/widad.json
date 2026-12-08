@@ -1,0 +1,229 @@
+{
+ "checked": "2026-12-08",
+ "fees": {
+  "foundation/foundation-in-business": {
+   "total_myr": 14800,
+   "per_year_myr": null,
+   "name_in_source": "Foundation in Business",
+   "url": "https://www.widad.edu.my/uc/international/tuition-fees",
+   "note": "International tuition fee from the Widad University College fee page.",
+   "matched_by": "same name"
+  },
+  "foundation/foundation-in-science": {
+   "total_myr": 16800,
+   "per_year_myr": null,
+   "name_in_source": "Foundation in Science",
+   "url": "https://www.widad.edu.my/uc/international/tuition-fees",
+   "note": "International tuition fee from the Widad University College fee page.",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-business-administration-hr-management": {
+   "total_myr": 43000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Business Administration (Human Resource Management) (Hons)",
+   "url": "https://www.widad.edu.my/uc/international/tuition-fees",
+   "note": "International tuition fee from the Widad University College fee page.",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-business-administration-technology-management": {
+   "total_myr": 43000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Business Administration (Technology Management) (Hons)",
+   "url": "https://www.widad.edu.my/uc/international/tuition-fees",
+   "note": "International tuition fee from the Widad University College fee page.",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-early-childhood-education-hons": {
+   "total_myr": 43000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Early Childhood Education (Honours)",
+   "url": "https://www.widad.edu.my/uc/international/tuition-fees",
+   "note": "International tuition fee from the Widad University College fee page.",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-economics-hons": {
+   "total_myr": 43000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Economics (Honours)",
+   "url": "https://www.widad.edu.my/uc/international/tuition-fees",
+   "note": "International tuition fee from the Widad University College fee page.",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-entrepreneurship-hons": {
+   "total_myr": 43000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Entrepreneurship (Honours)",
+   "url": "https://www.widad.edu.my/uc/international/tuition-fees",
+   "note": "International tuition fee from the Widad University College fee page.",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-information-technology-hons": {
+   "total_myr": 52500,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor in Information Technology (Hons)",
+   "url": "https://www.widad.edu.my/uc/international/tuition-fees",
+   "note": "International tuition fee from the Widad University College fee page.",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-interactive-multimedia-hons": {
+   "total_myr": 54000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Interactive Multimedia (Hons)",
+   "url": "https://www.widad.edu.my/uc/international/tuition-fees",
+   "note": "International tuition fee from the Widad University College fee page.",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-islamic-finance-hons": {
+   "total_myr": 50000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Islamic Finance (Honours)",
+   "url": "https://www.widad.edu.my/uc/international/tuition-fees",
+   "note": "International tuition fee from the Widad University College fee page.",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-medicine-and-surgery-mbbs": {
+   "total_myr": 350000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Medicine, Bachelor of Surgery (MBBS)",
+   "url": "https://www.widad.edu.my/uc/international/tuition-fees",
+   "note": "International tuition fee from the Widad University College fee page.",
+   "matched_by": "same name"
+  },
+  "undergraduate/bachelor-of-psychology-hons": {
+   "total_myr": 48000,
+   "per_year_myr": null,
+   "name_in_source": "Bachelor of Psychology (Hons)",
+   "url": "https://www.widad.edu.my/uc/international/tuition-fees",
+   "note": "International tuition fee from the Widad University College fee page.",
+   "matched_by": "same name"
+  },
+  "undergraduate/diploma-in-accountancy": {
+   "total_myr": 30000,
+   "per_year_myr": null,
+   "name_in_source": "Diploma of Accountancy",
+   "url": "https://www.widad.edu.my/uc/international/tuition-fees",
+   "note": "International tuition fee from the Widad University College fee page.",
+   "matched_by": "same name"
+  },
+  "undergraduate/diploma-in-architecture": {
+   "total_myr": 32000,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Architecture",
+   "url": "https://www.widad.edu.my/uc/international/tuition-fees",
+   "note": "International tuition fee from the Widad University College fee page.",
+   "matched_by": "same name"
+  },
+  "undergraduate/diploma-in-business-studies": {
+   "total_myr": 25000,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Business Studies",
+   "url": "https://www.widad.edu.my/uc/international/tuition-fees",
+   "note": "International tuition fee from the Widad University College fee page.",
+   "matched_by": "same name"
+  },
+  "undergraduate/diploma-in-coaching-science": {
+   "total_myr": 28000,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Coaching Science",
+   "url": "https://www.widad.edu.my/uc/international/tuition-fees",
+   "note": "International tuition fee from the Widad University College fee page.",
+   "matched_by": "same name"
+  },
+  "undergraduate/diploma-in-early-childhood-education": {
+   "total_myr": 27500,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Early Childhood Education",
+   "url": "https://www.widad.edu.my/uc/international/tuition-fees",
+   "note": "International tuition fee from the Widad University College fee page.",
+   "matched_by": "same name"
+  },
+  "undergraduate/diploma-in-fashion-creative-design": {
+   "total_myr": 30000,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Creative Fashion Design",
+   "url": "https://www.widad.edu.my/uc/international/tuition-fees",
+   "note": "International tuition fee from the Widad University College fee page.",
+   "matched_by": "same name"
+  },
+  "undergraduate/diploma-in-games-design": {
+   "total_myr": 31000,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Games Design",
+   "url": "https://www.widad.edu.my/uc/international/tuition-fees",
+   "note": "International tuition fee from the Widad University College fee page.",
+   "matched_by": "same name"
+  },
+  "undergraduate/diploma-in-information-technology": {
+   "total_myr": 26000,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Information Technology",
+   "url": "https://www.widad.edu.my/uc/international/tuition-fees",
+   "note": "International tuition fee from the Widad University College fee page.",
+   "matched_by": "same name"
+  },
+  "undergraduate/diploma-in-interactive-multimedia": {
+   "total_myr": 29000,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Interactive Multimedia",
+   "url": "https://www.widad.edu.my/uc/international/tuition-fees",
+   "note": "International tuition fee from the Widad University College fee page.",
+   "matched_by": "same name"
+  },
+  "undergraduate/diploma-in-islamic-banking": {
+   "total_myr": 28000,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Islamic Banking",
+   "url": "https://www.widad.edu.my/uc/international/tuition-fees",
+   "note": "International tuition fee from the Widad University College fee page.",
+   "matched_by": "same name"
+  },
+  "undergraduate/diploma-in-mass-communication": {
+   "total_myr": 26800,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Mass Communication",
+   "url": "https://www.widad.edu.my/uc/international/tuition-fees",
+   "note": "International tuition fee from the Widad University College fee page.",
+   "matched_by": "same name"
+  },
+  "undergraduate/diploma-in-medical-laboratory-technology": {
+   "total_myr": 42000,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Medical Laboratory Technology",
+   "url": "https://www.widad.edu.my/uc/international/tuition-fees",
+   "note": "International tuition fee from the Widad University College fee page.",
+   "matched_by": "same name"
+  },
+  "undergraduate/diploma-in-nursing": {
+   "total_myr": 52700,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Nursing",
+   "url": "https://www.widad.edu.my/uc/international/tuition-fees",
+   "note": "International tuition fee from the Widad University College fee page.",
+   "matched_by": "same name"
+  },
+  "undergraduate/diploma-in-pharmacy": {
+   "total_myr": 49000,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Pharmacy",
+   "url": "https://www.widad.edu.my/uc/international/tuition-fees",
+   "note": "International tuition fee from the Widad University College fee page.",
+   "matched_by": "same name"
+  },
+  "undergraduate/diploma-in-secretarial-management": {
+   "total_myr": 28000,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Secretarial Management",
+   "url": "https://www.widad.edu.my/uc/international/tuition-fees",
+   "note": "International tuition fee from the Widad University College fee page.",
+   "matched_by": "same name"
+  },
+  "undergraduate/diploma-in-tourism-management": {
+   "total_myr": 28000,
+   "per_year_myr": null,
+   "name_in_source": "Diploma in Tourism Management",
+   "url": "https://www.widad.edu.my/uc/international/tuition-fees",
+   "note": "International tuition fee from the Widad University College fee page.",
+   "matched_by": "same name"
+  }
+ }
+}

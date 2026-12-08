@@ -158,6 +158,8 @@ function parseFee(v) {
   return null;
 }
 
+const USD_RATE = 4.08682;
+
 function sanitizeFees(currency, feeTotal, feePerYear, notes = "") {
   let t = feeTotal;
   let py = feePerYear;
@@ -198,7 +200,15 @@ function offeringFrom(raw, uniSlug, university, level) {
     duration = raw.duration ?? null;
   }
   const feeNotes = (detail?.fees?.notes ?? raw?.fees?.notes ?? "").toString();
-  const [safeTotal, safePerYear] = sanitizeFees(currency, feeTotal, feePerYear, feeNotes);
+  let [safeTotal, safePerYear] = sanitizeFees(currency, feeTotal, feePerYear, feeNotes);
+  // The catalog compares fees across universities, so they must share one currency.
+  // MYR is what the comparison pages assume; the rate matches USD_RATE in src/lib/fees.ts,
+  // so a USD fee is displayed back unchanged.
+  if ((currency || "").toUpperCase() === "USD") {
+    safeTotal = safeTotal && Math.round(safeTotal * USD_RATE * 100) / 100;
+    safePerYear = safePerYear && Math.round(safePerYear * USD_RATE * 100) / 100;
+    currency = "MYR";
+  }
   return {
     university,
     university_slug: uniSlug,

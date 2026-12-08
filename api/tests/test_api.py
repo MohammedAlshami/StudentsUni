@@ -29,6 +29,8 @@ CONTENT_ROUTES = [
     "/v1/language-centres",
     "/v1/language-centres/index",
     "/v1/language-centres/x",
+    "/v1/coverage",
+    "/v1/coverage/x",
 ]
 
 
@@ -106,6 +108,12 @@ def test_content(database):
     assert get("/v1/blog/hello").json()["title"] == "Hello"
     assert get("/v1/language-centres").json()["centres"][0]["name"] == "Centre A"
     assert get("/v1/language-centres/index").json() == {"centres": [{"slug": "centre-a"}]}
+    summary = get("/v1/coverage").json()["universities"]
+    assert [(u["slug"], u["programmes"]) for u in summary] == [("uni-a", 2)]
+    uni = get("/v1/coverage/uni-a").json()
+    assert {p["slug"]: p["detail"] for p in uni["programmes"]} == {"it": True, "art": False}
+    assert uni["university"]["percent"] == 0
+    assert get("/v1/coverage/nope").status_code == 404
 
 
 def test_missing_and_malformed_slugs(database):

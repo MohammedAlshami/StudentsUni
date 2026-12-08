@@ -1,0 +1,317 @@
+{
+ "checked": "2026-12-08",
+ "fees": {
+  "master/master-of-business-administration-entrepreneurship": {
+   "total_myr": 54000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Business Administration (Entrepreneurship)",
+   "url": "https://www.unikl.edu.my/programme/master-of-business-administration-entrepreneurship/",
+   "note": "International total tuition from the UniKL programme page; visa fee and SST are extra.",
+   "matched_by": "hand"
+  },
+  "master/master-of-science-in-public-health": {
+   "total_myr": 50040,
+   "per_year_myr": null,
+   "name_in_source": "Master of Science in Public Health",
+   "url": "https://www.unikl.edu.my/programme/master-of-science-in-public-health/",
+   "note": "International total tuition from the UniKL programme page; visa fee and SST are extra.",
+   "matched_by": "hand"
+  },
+  "master/master-of-engineering-technology-in-biomedical-engineering": {
+   "total_myr": 20800,
+   "per_year_myr": null,
+   "name_in_source": "Master of Engineering Technology in Biomedical Engineering",
+   "url": "https://www.unikl.edu.my/programme/master-of-engineering-technology-in-biomedical-engineering/",
+   "note": "International total tuition from the UniKL programme page; visa fee and SST are extra.",
+   "matched_by": "hand"
+  },
+  "master/master-in-computer-science": {
+   "total_myr": 24000,
+   "per_year_myr": null,
+   "name_in_source": "Master in Computer Science",
+   "url": "https://www.unikl.edu.my/programme/master-in-computer-science/",
+   "note": "International total tuition from the UniKL programme page; visa fee and SST are extra.",
+   "matched_by": "hand"
+  },
+  "foundation/foundation-in-computer-technology": {
+   "total_myr": 19500,
+   "per_year_myr": null,
+   "name_in_source": "Foundation in Computer Technology",
+   "url": "https://www.unikl.edu.my/programme/foundation-in-computer-technology/",
+   "note": "International total tuition from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "foundation/foundation-in-business": {
+   "total_myr": 17000,
+   "per_year_myr": null,
+   "name_in_source": "Foundation in Business",
+   "url": "https://www.unikl.edu.my/programme/foundation-in-business/",
+   "note": "International total tuition from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "master/master-of-public-health": {
+   "total_myr": 32000,
+   "per_year_myr": null,
+   "name_in_source": "Master of Public Health",
+   "url": "https://www.unikl.edu.my/programme/master-of-public-health/",
+   "note": "International total tuition from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "master/master-of-science-water-and-hydropower-engineering": {
+   "total_myr": 110400,
+   "per_year_myr": null,
+   "name_in_source": "Master of Science (Water and Hydropower Engineering)",
+   "url": "https://www.unikl.edu.my/programme/master-of-science-water-and-hydropower-engineering/",
+   "note": "International total tuition from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "master/master-of-maritime-operations-and-management": {
+   "total_myr": 32250,
+   "per_year_myr": null,
+   "name_in_source": "Master of Maritime Operations and Management",
+   "url": "https://www.unikl.edu.my/programme/master-of-maritime-operations-and-management/",
+   "note": "International total tuition from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "master/master-of-engineering-in-structural-integrity": {
+   "total_myr": 28600,
+   "per_year_myr": null,
+   "name_in_source": "Master of Engineering in Structural Integrity",
+   "url": "https://www.unikl.edu.my/programme/master-of-engineering-in-structural-integrity/",
+   "note": "International total tuition from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "master/master-of-business-technology": {
+   "total_myr": 28080,
+   "per_year_myr": null,
+   "name_in_source": "Master of Business Technology",
+   "url": "https://www.unikl.edu.my/programme/master-of-business-technology/",
+   "note": "International total tuition from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "master/master-of-engineering-technology-chemical-engineering": {
+   "total_myr": null,
+   "per_year_myr": 6760,
+   "name_in_source": "Master of Engineering Technology (Chemical Engineering)",
+   "url": "https://www.unikl.edu.my/programme/master-of-engineering-technology-chemical-engineering/",
+   "note": "International full-time tuition per year from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "master/master-of-engineering-technology-electrical-and-electronics": {
+   "total_myr": null,
+   "per_year_myr": 6220,
+   "name_in_source": "Master of Engineering Technology (Electrical and Electronics)",
+   "url": "https://www.unikl.edu.my/programme/master-of-engineering-technology-electrical-and-electronics/",
+   "note": "International full-time tuition per year from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "master/master-of-engineering-technology-manufacturing": {
+   "total_myr": null,
+   "per_year_myr": 6760,
+   "name_in_source": "Master of Engineering Technology (Manufacturing)",
+   "url": "https://www.unikl.edu.my/programme/master-of-engineering-technology-manufacturing/",
+   "note": "International full-time tuition per year from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "master/master-of-engineering-technology-maritime": {
+   "total_myr": null,
+   "per_year_myr": 6220,
+   "name_in_source": "Master of Engineering Technology (Maritime)",
+   "url": "https://www.unikl.edu.my/programme/master-of-engineering-technology-maritime/",
+   "note": "International full-time tuition per year from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "master/master-of-information-technology": {
+   "total_myr": null,
+   "per_year_myr": 6720,
+   "name_in_source": "Master of Information Technology",
+   "url": "https://www.unikl.edu.my/programme/master-of-information-technology/",
+   "note": "International full-time tuition per year from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "master/master-of-management": {
+   "total_myr": null,
+   "per_year_myr": 8490,
+   "name_in_source": "Master of Management",
+   "url": "https://www.unikl.edu.my/programme/master-of-management/",
+   "note": "International full-time tuition per year from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "master/master-of-medical-science": {
+   "total_myr": null,
+   "per_year_myr": 11340,
+   "name_in_source": "Master of Medical Science",
+   "url": "https://www.unikl.edu.my/programme/master-of-medical-science/",
+   "note": "International full-time tuition per year from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "master/master-of-science-pharmacy": {
+   "total_myr": null,
+   "per_year_myr": 16180,
+   "name_in_source": "Master of Science (Pharmacy)",
+   "url": "https://www.unikl.edu.my/programme/master-of-science-pharmacy/",
+   "note": "International full-time tuition per year from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "master/master-in-creative-digital-media": {
+   "total_myr": null,
+   "per_year_myr": 6180,
+   "name_in_source": "Master in Creative Digital Media",
+   "url": "https://www.unikl.edu.my/programme/master-in-creative-digital-media/",
+   "note": "International full-time tuition per year from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "master/master-of-applied-bioscience": {
+   "total_myr": null,
+   "per_year_myr": 6220,
+   "name_in_source": "Master of Applied Bioscience",
+   "url": "https://www.unikl.edu.my/programme/master-of-applied-bioscience/",
+   "note": "International full-time tuition per year from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "phd/doctor-of-philosophy-manufacturing": {
+   "total_myr": null,
+   "per_year_myr": 5500,
+   "name_in_source": "Doctor of Philosophy (Manufacturing)",
+   "url": "https://www.unikl.edu.my/programme/doctor-of-philosophy-manufacturing/",
+   "note": "International full-time tuition per year from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "phd/doctor-of-philosophy-industrial-automation": {
+   "total_myr": null,
+   "per_year_myr": 5500,
+   "name_in_source": "Doctor of Philosophy (Industrial Automation)",
+   "url": "https://www.unikl.edu.my/programme/doctor-of-philosophy-industrial-automation/",
+   "note": "International full-time tuition per year from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "phd/doctor-of-philosophy-mechanical": {
+   "total_myr": null,
+   "per_year_myr": 5500,
+   "name_in_source": "Doctor of Philosophy (Mechanical)",
+   "url": "https://www.unikl.edu.my/programme/doctor-of-philosophy-mechanical/",
+   "note": "International full-time tuition per year from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "phd/doctor-of-philosophy-electrical-and-electronics-engineering": {
+   "total_myr": null,
+   "per_year_myr": 5500,
+   "name_in_source": "Doctor of Philosophy (Electrical and Electronics Engineering)",
+   "url": "https://www.unikl.edu.my/programme/doctor-of-philosophy-electrical-and-electronics-engineering/",
+   "note": "International full-time tuition per year from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "phd/doctor-of-philosophy-information-technology": {
+   "total_myr": null,
+   "per_year_myr": 5500,
+   "name_in_source": "Doctor of Philosophy (Information Technology)",
+   "url": "https://www.unikl.edu.my/programme/doctor-of-philosophy-information-technology/",
+   "note": "International full-time tuition per year from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "phd/doctor-of-philosophy-in-management": {
+   "total_myr": null,
+   "per_year_myr": 5500,
+   "name_in_source": "Doctor of Philosophy in Management",
+   "url": "https://www.unikl.edu.my/programme/doctor-of-philosophy-in-management/",
+   "note": "International full-time tuition per year from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "phd/doctor-of-philosophy-chemical-engineering": {
+   "total_myr": null,
+   "per_year_myr": 5500,
+   "name_in_source": "Doctor of Philosophy (Chemical Engineering)",
+   "url": "https://www.unikl.edu.my/programme/doctor-of-philosophy-chemical-engineering/",
+   "note": "International full-time tuition per year from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "phd/doctor-of-philosophy-aerospace": {
+   "total_myr": null,
+   "per_year_myr": 5000,
+   "name_in_source": "Doctor of Philosophy (Aerospace)",
+   "url": "https://www.unikl.edu.my/programme/doctor-of-philosophy-aerospace/",
+   "note": "International full-time tuition per year from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "phd/doctor-of-philosophy-medical-science": {
+   "total_myr": null,
+   "per_year_myr": 12840,
+   "name_in_source": "Doctor of Philosophy (Medical Science)",
+   "url": "https://www.unikl.edu.my/programme/doctor-of-philosophy-medical-science/",
+   "note": "International full-time tuition per year from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "phd/doctor-of-philosophy-pharmacy": {
+   "total_myr": null,
+   "per_year_myr": 15480,
+   "name_in_source": "Doctor of Philosophy (Pharmacy)",
+   "url": "https://www.unikl.edu.my/programme/doctor-of-philosophy-pharmacy/",
+   "note": "International full-time tuition per year from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "phd/doctor-of-philosophy-maritime": {
+   "total_myr": null,
+   "per_year_myr": 5500,
+   "name_in_source": "Doctor of Philosophy (Maritime)",
+   "url": "https://www.unikl.edu.my/programme/doctor-of-philosophy-maritime/",
+   "note": "International full-time tuition per year from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "phd/doctor-of-philosophy-in-islamic-finance": {
+   "total_myr": null,
+   "per_year_myr": 9438,
+   "name_in_source": "Doctor of Philosophy in Islamic Finance",
+   "url": "https://www.unikl.edu.my/programme/doctor-of-philosophy-in-islamic-finance/",
+   "note": "International full-time tuition per year from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "phd/doctor-of-philosophy-in-accounting": {
+   "total_myr": null,
+   "per_year_myr": 5500,
+   "name_in_source": "Doctor of Philosophy in Accounting",
+   "url": "https://www.unikl.edu.my/programme/doctor-of-philosophy-in-accounting/",
+   "note": "International full-time tuition per year from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "master/master-in-manufacturing-management": {
+   "total_myr": null,
+   "per_year_myr": 27000,
+   "name_in_source": "Master in Manufacturing Management",
+   "url": "https://www.unikl.edu.my/programme/master-in-manufacturing-management/",
+   "note": "International full-time tuition per year from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "master/master-in-supply-chain-management": {
+   "total_myr": 25950,
+   "per_year_myr": null,
+   "name_in_source": "Master in Supply Chain Management",
+   "url": "https://www.unikl.edu.my/programme/master-in-supply-chain-management/",
+   "note": "International total tuition from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "master/master-in-aviation-management": {
+   "total_myr": 37050,
+   "per_year_myr": null,
+   "name_in_source": "Master in Aviation Management",
+   "url": "https://www.unikl.edu.my/programme/master-in-aviation-management/",
+   "note": "International total tuition from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "master/master-of-quality-engineering-and-management": {
+   "total_myr": 29640,
+   "per_year_myr": null,
+   "name_in_source": "Master of Quality Engineering and Management",
+   "url": "https://www.unikl.edu.my/programme/master-of-quality-engineering-and-management/",
+   "note": "International total tuition from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  },
+  "master/master-of-electrical-engineering": {
+   "total_myr": 30210,
+   "per_year_myr": null,
+   "name_in_source": "Master of Electrical Engineering",
+   "url": "https://www.unikl.edu.my/programme/master-of-electrical-engineering/",
+   "note": "International total tuition from the UniKL programme page; other fees and SST are extra.",
+   "matched_by": "hand"
+  }
+ }
+}

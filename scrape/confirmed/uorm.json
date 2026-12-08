@@ -1,0 +1,61 @@
+{
+ "checked": "2026-12-08",
+ "fees": {
+  "bachelors/bsc-finance-and-business-management": {
+   "total_myr": null,
+   "per_year_myr": 40800,
+   "name_in_source": "BSc Finance and Business Management",
+   "url": "https://www.reading.edu.my/admissions/tuition-fees/fee-structure",
+   "note": "International fee from the University of Reading Malaysia fee page.",
+   "matched_by": "same name"
+  },
+  "bachelors/bsc-real-estate": {
+   "total_myr": null,
+   "per_year_myr": 40800,
+   "name_in_source": "BSc Real Estate",
+   "url": "https://www.reading.edu.my/admissions/tuition-fees/fee-structure",
+   "note": "International fee from the University of Reading Malaysia fee page.",
+   "matched_by": "same name"
+  },
+  "bachelors/bsc-quantity-surveying": {
+   "total_myr": null,
+   "per_year_myr": 40800,
+   "name_in_source": "BSc Quantity Surveying",
+   "url": "https://www.reading.edu.my/admissions/tuition-fees/fee-structure",
+   "note": "International fee from the University of Reading Malaysia fee page.",
+   "matched_by": "same name"
+  },
+  "bachelors/bsc-psychology": {
+   "total_myr": null,
+   "per_year_myr": 40800,
+   "name_in_source": "BSc Psychology",
+   "url": "https://www.reading.edu.my/admissions/tuition-fees/fee-structure",
+   "note": "International fee from the University of Reading Malaysia fee page.",
+   "matched_by": "same name"
+  },
+  "phd/phd-in-business-and-management": {
+   "total_myr": null,
+   "per_year_myr": 45000,
+   "name_in_source": "PhD Business and Management",
+   "url": "https://www.reading.edu.my/admissions/tuition-fees/fee-structure",
+   "note": "International fee from the University of Reading Malaysia fee page.",
+   "matched_by": "same name"
+  },
+  "phd/phd-in-built-environment": {
+   "total_myr": null,
+   "per_year_myr": 45000,
+   "name_in_source": "PhD Built Environment",
+   "url": "https://www.reading.edu.my/admissions/tuition-fees/fee-structure",
+   "note": "International fee from the University of Reading Malaysia fee page.",
+   "matched_by": "same name"
+  },
+  "phd/phd-in-psychology": {
+   "total_myr": null,
+   "per_year_myr": 45000,
+   "name_in_source": "PhD Psychology",
+   "url": "https://www.reading.edu.my/admissions/tuition-fees/fee-structure",
+   "note": "International fee from the University of Reading Malaysia fee page.",
+   "matched_by": "same name"
+  }
+ }
+}
