@@ -38,7 +38,7 @@ export default function LanguageCentresClient({ items }: { items: LanguageCentre
 
   return (
     <div className={wrap}>
-      <div className="flex items-center gap-[12px] rounded-full border border-black/10 bg-white px-[18px] py-[4px] shadow-sm">
+      <div className="flex items-center gap-[12px] rounded-full border border-black/10 bg-white px-[18px] py-[4px]">
         <Search size={18} className="shrink-0 text-brand" />
         <input
           type="search"

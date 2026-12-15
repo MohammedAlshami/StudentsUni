@@ -1,8 +1,9 @@
-import { Link } from "@/i18n/navigation";
-import { Mail } from "lucide-react";
 import { getTranslations } from "next-intl/server";
-import { wrap } from "@/components/marketing-ui";
 import { LanguageSwitcher } from "@/components/language-switcher";
+import { Link } from "@/i18n/navigation";
+import { wrap } from "@/components/marketing-ui";
+
+const PHOTO = "https://images.unsplash.com/photo-1566914447826-bf04e54bf1be?q=80&w=1631&auto=format&fit=crop&ixlib=rb-4.1.0";
 
 const socials = [
   {
@@ -22,44 +23,56 @@ const socials = [
   },
 ];
 
-const email = "malaysia2study@gmail.com";
+// Photo rises from the end corner and fades on every side that touches the card.
+const photoMask = [
+  "linear-gradient(135deg, transparent 12%, #000 58%)",
+  "linear-gradient(to bottom, transparent, #000 30%)",
+  "linear-gradient(to top, transparent, #000 38%)",
+  "linear-gradient(to right, transparent, #000 30%)",
+].join(", ");
 
 export async function SiteFooter() {
   const t = await getTranslations("footer");
   const tNav = await getTranslations("nav");
+  const links = [
+    { href: "/about", label: tNav("about") },
+    { href: "/programs", label: tNav("programs") },
+    { href: "/blog", label: tNav("blog") },
+    { href: "/services", label: tNav("howWeHelp") },
+    { href: "/contact", label: t("contact") },
+  ];
 
   return (
-    <footer className="m-[16px] rounded-[24px] bg-brand py-[42px] font-sans text-white">
+    <footer className="relative isolate m-[16px] overflow-hidden rounded-[28px] bg-gradient-to-b from-[#f2f2f0] from-45% to-white py-[64px] font-sans text-ink">
+      <span
+        aria-hidden
+        className="pointer-events-none absolute bottom-0 end-0 -z-10 h-full w-[38%] sm:w-[52%] rtl:-scale-x-100"
+        style={{ maskImage: photoMask, WebkitMaskImage: photoMask, maskComposite: "intersect", WebkitMaskComposite: "source-in" }}
+      >
+        <img src={PHOTO} alt="" loading="lazy" className="h-full w-full object-cover" />
+      </span>
       <div className={wrap}>
-        <Link href="/" className="flex justify-center py-[26px]">
-          <img src="/brand/logo-white.png" alt="Malaysia2Study" className="h-auto w-[min(100%,420px)]" />
+        <Link href="/" className="block w-[240px]">
+          <img src="/brand/logo.png" alt="Malaysia2Study" className="h-auto w-full" />
         </Link>
-        <div className="mt-[36px] flex flex-wrap items-center justify-between gap-[26px]">
-          <div className="flex flex-wrap gap-[26px] text-[13px] font-semibold">
-            <Link href="/about">{tNav("about").toUpperCase()}</Link>
-            <Link href="/programs">{tNav("programs").toUpperCase()}</Link>
-            <Link href="/blog">{tNav("blog").toUpperCase()}</Link>
-            <Link href="/services">{tNav("howWeHelp").toUpperCase()}</Link>
-            <Link href="/contact">{t("contact").toUpperCase()}</Link>
-          </div>
-          <LanguageSwitcher variant="dark" />
-        </div>
-        <div className="mt-[56px] flex flex-wrap items-center justify-between gap-[26px] text-[12px] text-white/55">
-          <span>{t("copyright")}</span>
-          <div className="flex flex-wrap items-center gap-[22px] text-white">
-            {socials.map(({ label, href, icon }) => (
-              <a key={label} href={href} target="_blank" rel="noopener noreferrer" aria-label={label} title={label}>
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" className="size-[20px]">
-                  <path d={icon} />
-                </svg>
-              </a>
-            ))}
-            <a href={`mailto:${email}`} dir="ltr" className="flex items-center gap-[8px] text-[13px] font-semibold">
-              <Mail aria-hidden="true" className="size-[20px]" />
-              {email}
+        <ul className="mt-10 space-y-3 text-[17px] font-medium">
+          {links.map((l) => (
+            <li key={l.href}>
+              <Link href={l.href} className="transition-colors hover:text-brand">{l.label}</Link>
+            </li>
+          ))}
+        </ul>
+        <div className="mt-12 flex flex-wrap items-center gap-3">
+          {socials.map(({ label, href, icon }) => (
+            <a key={label} href={href} target="_blank" rel="noopener noreferrer" aria-label={label} title={label} className="grid size-11 place-items-center rounded-full bg-white text-ink transition-colors hover:bg-brand hover:text-white">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" className="size-[19px]">
+                <path d={icon} />
+              </svg>
             </a>
-          </div>
+          ))}
+          <LanguageSwitcher variant="light" />
         </div>
+        <p className="mt-10 text-[12px] text-black/45">{t("copyright")}</p>
       </div>
     </footer>
   );

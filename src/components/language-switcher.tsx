@@ -43,7 +43,7 @@ export function LanguageSwitcher({ variant = "dark" }: { variant?: "dark" | "lig
       </button>
       {open && (
         <div
-          className="absolute end-0 top-[calc(100%+8px)] z-30 min-w-[140px] overflow-hidden rounded-[14px] bg-white text-ink shadow-[0_16px_40px_rgba(0,0,0,.15)]"
+          className="absolute end-0 top-[calc(100%+8px)] z-30 min-w-[140px] overflow-hidden rounded-[14px] bg-white text-ink"
           role="menu"
         >
           {locales.map((l) => (
