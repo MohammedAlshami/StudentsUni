@@ -52,7 +52,7 @@ export async function SiteFooter() {
         <img src={PHOTO} alt="" loading="lazy" className="h-full w-full object-cover" />
       </span>
       <div className={wrap}>
-        <Link href="/" className="block w-[240px]">
+        <Link href="/" className="block w-[110px]">
           <img src="/brand/logo.png" alt="Malaysia2Study" className="h-auto w-full" />
         </Link>
         <ul className="mt-10 space-y-3 text-[17px] font-medium">
