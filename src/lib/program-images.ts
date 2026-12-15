@@ -243,3 +243,24 @@ export function getProgramImage(
   const index = hashString(name || category) % pool.length;
   return unsplash(pool[index], width);
 }
+
+
+// Hand-picked photos per subject area on /programs: [pool, index]. The first is the cover.
+const AREA_PHOTOS: Record<string, Array<[string, number]>> = {
+  foundation: [["education", 5], ["education", 0], ["default", 2]],
+  medical: [["health", 7], ["health", 18], ["health", 12]],
+  engineering: [["engineering", 1], ["engineering", 7], ["engineering", 2]],
+  computing: [["computing", 7], ["computing", 1], ["computing", 16]],
+  business: [["business", 9], ["business", 0], ["business", 14]],
+  media: [["media", 2], ["design", 0], ["media", 1]],
+  law: [["law", 1], ["law", 0], ["law", 3]],
+  science: [["lab", 2], ["lab", 0], ["math", 1]],
+  education: [["education", 1], ["education", 9], ["education", 2]],
+  islamic: [["islamic", 1], ["islamic", 0], ["islamic", 2]],
+  social: [["social", 5], ["social", 0], ["social", 4]],
+  other: [["default", 0], ["default", 1], ["default", 3]],
+};
+
+export function getAreaImages(area: string, width = 900): string[] {
+  return (AREA_PHOTOS[area] ?? AREA_PHOTOS.other).map(([pool, index]) => unsplash(POOLS[pool][index], width));
+}

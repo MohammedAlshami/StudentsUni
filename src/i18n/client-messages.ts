@@ -8,6 +8,7 @@ const CLIENT_NAMESPACES = [
   "contact",
   "programsExplorer",
   "programPage",
+  "programsPage",
   "languageCentresPage",
 ] as const;
 

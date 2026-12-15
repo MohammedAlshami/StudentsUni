@@ -9,6 +9,7 @@ import { Link } from "@/i18n/navigation";
 import { getCatalogProgram } from "@/lib/content";
 import { editorial } from "@/lib/editorial";
 import { formatUsdRange } from "@/lib/fees";
+import { programArea } from "@/lib/program-areas";
 import { sortOfferings } from "@/lib/program-catalog";
 
 export function generateStaticParams() {
@@ -44,8 +45,10 @@ export default async function CanonicalProgramPage({
   const t = await getTranslations("programPage");
   const tLevels = await getTranslations("levels");
   const tCommon = await getTranslations("common");
+  const tAreas = await getTranslations("programsPage.areas");
   const type = editorial(locale);
 
+  const area = programArea(program.title, program.field);
   const offerings = sortOfferings(program.offerings);
   const levelNames = program.levels.map((level) => tLevels(level as "foundation"));
   const description = t.has(`descriptions.${program.slug}`)
@@ -64,14 +67,13 @@ export default async function CanonicalProgramPage({
   return (
     <div className={`${type.body} bg-white font-sans text-ink`}>
       <div className={`${wrap} pt-[112px] md:pt-[128px]`}>
-        <Link href="/programs" className="inline-flex items-center gap-2 rounded-full bg-[#f4f4f2] px-5 py-3 text-[14px] font-medium transition-colors hover:bg-[#e8e8e5]">
-          <ArrowLeft size={16} className="rtl:rotate-180" /> {t("backToPrograms")}
+        <Link href={`/programs/area/${area}`} className="inline-flex items-center gap-2 rounded-full bg-[#f4f4f2] px-5 py-3 text-[14px] font-medium transition-colors hover:bg-[#e8e8e5]">
+          <ArrowLeft size={16} className="rtl:rotate-180" /> {t("backToArea", { area: tAreas(area) })}
         </Link>
       </div>
 
       <header className={`${wrap} pt-10 text-center md:pt-12`}>
-        {program.field && <p className="text-[15px] font-medium capitalize text-brand">{program.field}</p>}
-        <h1 className={`${type.title} mx-auto mt-5 max-w-[900px] text-balance text-[44px] leading-[1.1] md:text-[76px]`}>{program.title}</h1>
+        <h1 className={`${type.title} mx-auto max-w-[900px] text-balance text-[44px] leading-[1.1] md:text-[76px]`}>{program.title}</h1>
         <p className="mt-8 text-[17px] text-black/60">{t("offeredBy", { count: program.universityCount })}</p>
         <ul className="mx-auto mt-8 flex max-w-[760px] flex-wrap justify-center gap-2.5">
           {levelNames.map((name) => (

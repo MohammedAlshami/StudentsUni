@@ -4,7 +4,9 @@
     "programs": "课程",
     "blog": "博客",
     "howWeHelp": "我们如何帮助",
-    "about": "关于我们"
+    "about": "关于我们",
+    "menu": "菜单",
+    "more": "更多"
   },
   "footer": {
     "newsletterHeading": "获取马来西亚留学资讯",
@@ -491,13 +493,59 @@
       "label": "浏览课程",
       "titleLine1": "寻找适合您的课程",
       "titleLine2": "成就未来理想。",
-      "subtitle": "{count}个课程，涵盖马来西亚{universities}所大学，从基础课程到博士学位。"
+      "subtitle": "马来西亚 {universities} 所大学共 {count} 个课程。选择一个学科领域查看专业。"
     },
     "cta": {
       "titleLine1": "不确定哪个",
       "titleLine2": "课程适合您？",
       "body": "联系Malaysia2Study升学顾问，根据您的成绩、预算和目标获取精选推荐名单。"
-    }
+    },
+    "areas": {
+      "foundation": "预科与基础课程",
+      "medical": "医学与健康",
+      "engineering": "工程与建筑",
+      "computing": "计算机与信息技术",
+      "business": "商业与管理",
+      "media": "传媒、艺术与设计",
+      "law": "法律",
+      "science": "理学",
+      "education": "教育学",
+      "islamic": "伊斯兰研究",
+      "social": "社会科学与语言",
+      "other": "其他课程"
+    },
+    "areaPage": {
+      "back": "全部学科领域",
+      "metaTitle": "马来西亚{area}课程",
+      "metaDescription": "浏览马来西亚大学的{area}课程，并对比学费、学制和入学要求。",
+      "apply": "立即申请",
+      "ctaTitle": "申请{area}",
+      "ctaBody": "告诉我们你的成绩和预算，我们为你筛选合适的大学并协助申请。",
+      "followUs": "关注我们",
+      "showMore": "再显示 {count} 个",
+      "feePerYear": "每年",
+      "feeOnRequest": "费用请咨询",
+      "whereToStudy": "开设{area}的大学",
+      "teaches": "{count} 个专业",
+      "colProgramme": "专业",
+      "colLevels": "层次",
+      "colUniversities": "大学",
+      "step1": "告诉我们你的目标",
+      "step2": "获得院校清单",
+      "step3": "我们陪你申请",
+      "search": "搜索专业",
+      "all": "全部",
+      "noMatch": "没有匹配的专业。",
+      "contactUs": "联系我们",
+      "programmesHeading": "专业",
+      "talkTitle": "咨询顾问",
+      "stepsTitle": "申请流程",
+      "colCity": "城市",
+      "otherCity": "其他城市"
+    },
+    "chooseArea": "选择一个学科领域。",
+    "popular": "最受欢迎",
+    "moreAreas": "更多学科领域"
   },
   "universitiesPage": {
     "hero": {
@@ -542,7 +590,8 @@
       "master": "硕士学位",
       "phd": "博士学位"
     },
-    "searchPlaceholderArticles": "搜索文章..."
+    "searchPlaceholderArticles": "搜索文章...",
+    "programmeCount": "{count} 个课程"
   },
   "levels": {
     "foundation": "基础课程",
@@ -661,6 +710,7 @@
       "architecture": "建筑学结合设计工作室实践与建筑技术、历史及环境设计，通往专业建筑实践之路。",
       "pharmacy": "药剂学涵盖药物科学、药理学及病患护理，为毕业生进入医院、社区药房及制药行业做好准备。",
       "tourism-management": "旅游与酒店管理涵盖酒店及会展运营、旅游服务及目的地营销。"
-    }
+    },
+    "backToArea": "{area}"
   }
 }

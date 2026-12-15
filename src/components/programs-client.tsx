@@ -5,18 +5,26 @@ import { Link } from "@/i18n/navigation";
 import { useSearchParams } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
 import { Directory, FilterChips, SearchForm, usePaging } from "@/components/directory";
+import { AreaCards, type DraftCard } from "@/components/programs-area-drafts";
+import { wrap } from "@/components/marketing-ui";
 import { editorial } from "@/lib/editorial";
-import { formatUsdRange } from "@/lib/fees";
+import type { ProgramArea } from "@/lib/program-areas";
 import type { ProgramLevelGroup } from "@/lib/program-catalog";
 
 export type CanonicalProgramRow = {
   slug: string;
   title: string;
-  field: string;
+  area: ProgramArea;
   levels: ProgramLevelGroup[];
   universityCount: number;
-  feePerYearMin: number | null;
-  feePerYearMax: number | null;
+};
+
+export type AreaCard = {
+  area: ProgramArea;
+  count: number;
+  /** The most widely offered majors, shown as a preview. */
+  examples: string[];
+  images: string[];
 };
 
 const LEVEL_FILTER_VALUES = ["all", "foundation", "diploma", "bachelor", "master", "phd"] as const;
@@ -34,12 +42,20 @@ const LEVEL_LABEL_KEYS: Record<string, string> = {
 
 const PAGE_SIZE = 15;
 
-export default function ProgramsClient({ programs }: { programs: CanonicalProgramRow[] }) {
+/**
+ * Without `areas` this is the list of majors inside one subject area.
+ * With `areas` it is the /programs landing page: the subject areas, until the
+ * visitor searches, and then the matching majors from every area.
+ */
+export default function ProgramsClient({ programs, areas }: { programs: CanonicalProgramRow[]; areas?: AreaCard[] }) {
   // The home page's field list links here with ?q=
-  const initialQuery = useSearchParams().get("q") ?? "";
+  const searchParams = useSearchParams();
+  const initialQuery = searchParams.get("q") ?? "";
   const [query, setQuery] = useState(initialQuery);
   const [level, setLevel] = useState("all");
+  const rtl = useLocale() === "ar";
   const t = useTranslations("filters");
+  const tAreas = useTranslations("programsPage.areas");
   const tLevels = useTranslations("levels");
   const type = editorial(useLocale());
   const levelName = (value: string) => tLevels(LEVEL_LABEL_KEYS[value] as "foundation");
@@ -47,10 +63,40 @@ export default function ProgramsClient({ programs }: { programs: CanonicalProgra
   const needle = query.toLowerCase();
   const filtered = programs.filter(
     (p) =>
-      (p.title.toLowerCase().includes(needle) || p.field.toLowerCase().includes(needle) || p.levels.some((l) => l.includes(needle))) &&
+      (p.title.toLowerCase().includes(needle) || tAreas(p.area).toLowerCase().includes(needle) || p.levels.some((l) => l.includes(needle))) &&
       (level === "all" || p.levels.includes(level as ProgramLevelGroup))
   );
   const paging = usePaging(filtered, PAGE_SIZE);
+
+  const search = (
+    <SearchForm
+      initial={initialQuery}
+      placeholder={t("searchPlaceholderProgrammes")}
+      onSearch={(value) => {
+        setQuery(value);
+        paging.reset();
+      }}
+    />
+  );
+
+  if (areas && !query) {
+    const cards: DraftCard[] = areas.map((card) => ({
+      area: card.area,
+      name: tAreas(card.area),
+      count: card.count,
+      countLabel: t("programmeCount", { count: card.count }),
+      examples: card.examples,
+      href: `/programs/area/${card.area}`,
+      images: card.images,
+      unit: t("programmesSuffix"),
+    }));
+    return (
+      <div>
+        <div className={`${wrap} flex flex-col items-center gap-4 pb-[40px] pt-12 md:pb-[56px] md:pt-16`}>{search}</div>
+        <AreaCards cards={cards} title={type.title} rtl={rtl} />
+      </div>
+    );
+  }
 
   return (
     <Directory
@@ -59,14 +105,7 @@ export default function ProgramsClient({ programs }: { programs: CanonicalProgra
       empty={t("noResultsProgrammes")}
       controls={
         <>
-          <SearchForm
-            initial={initialQuery}
-            placeholder={t("searchPlaceholderProgrammes")}
-            onSearch={(value) => {
-              setQuery(value);
-              paging.reset();
-            }}
-          />
+          {search}
           <FilterChips
             options={LEVEL_FILTER_VALUES.map((value) => ({ value, label: t(`levelFilters.${value}`) }))}
             value={level}
@@ -78,25 +117,19 @@ export default function ProgramsClient({ programs }: { programs: CanonicalProgra
         </>
       }
     >
-      {paging.items.map((p) => {
-        const feeRange = formatUsdRange(p.feePerYearMin, p.feePerYearMax, "MYR");
-        return (
-          <Link key={p.slug} href={`/programs/${p.slug}`} className="group flex min-h-[280px] flex-col rounded-[24px] bg-white p-8">
-            <p className="text-[14px] font-medium capitalize text-brand">{p.field || levelName(p.levels[0])}</p>
-            <h2 className={`${type.title} mt-3 text-[27px] leading-[1.25] group-hover:text-brand`}>{p.title}</h2>
-            <div className="mb-8 mt-5 flex flex-wrap gap-2">
-              {p.levels.map((value) => (
-                <span key={value} className="rounded-full bg-[#f4f4f2] px-3.5 py-1.5 text-[12px] font-medium">{levelName(value)}</span>
-              ))}
-            </div>
-            <div className="mt-auto">
-              <p className="text-[15px] font-medium">{t("universityCount", { count: p.universityCount })}</p>
-              {/* Yearly fees, converted to USD by formatUsdRange. */}
-              {feeRange && <p className="mt-1.5 text-[14px] text-black/55">{t("perYear", { range: feeRange })}</p>}
-            </div>
-          </Link>
-        );
-      })}
+      {paging.items.map((p) => (
+        <Link key={p.slug} href={`/programs/${p.slug}`} className="group flex min-h-[220px] flex-col rounded-[24px] bg-white p-8">
+          {/* Inside one area the eyebrow would repeat on every card. */}
+          {areas && <p className="text-[14px] font-medium text-brand">{tAreas(p.area)}</p>}
+          <h2 className={`${type.title} ${areas ? "mt-3" : ""} text-[27px] leading-[1.25] group-hover:text-brand`}>{p.title}</h2>
+          <div className="mb-8 mt-5 flex flex-wrap gap-2">
+            {p.levels.map((value) => (
+              <span key={value} className="rounded-full bg-[var(--tint)] px-3.5 py-1.5 text-[12px] font-medium">{levelName(value)}</span>
+            ))}
+          </div>
+          <p className="mt-auto text-[15px] font-medium">{t("universityCount", { count: p.universityCount })}</p>
+        </Link>
+      ))}
     </Directory>
   );
 }

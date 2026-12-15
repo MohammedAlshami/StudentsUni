@@ -4,7 +4,9 @@
     "programs": "Programs",
     "blog": "Blog",
     "howWeHelp": "How we help",
-    "about": "About"
+    "about": "About",
+    "menu": "Menu",
+    "more": "More"
   },
   "footer": {
     "newsletterHeading": "Get Malaysia study updates",
@@ -491,13 +493,59 @@
       "label": "Browse Programmes",
       "titleLine1": "Find the programme",
       "titleLine2": "that fits your future.",
-      "subtitle": "{count} programmes across {universities} Malaysian universities, from foundation to PhD."
+      "subtitle": "{count} programmes across {universities} Malaysian universities. Choose a subject area to see its majors."
     },
     "cta": {
       "titleLine1": "Not sure which",
       "titleLine2": "programme fits you?",
       "body": "Talk to a Malaysia2Study counsellor and get a shortlist matched to your grades, budget, and goals."
-    }
+    },
+    "areas": {
+      "foundation": "Foundation Programmes",
+      "medical": "Medicine & Health",
+      "engineering": "Engineering & Architecture",
+      "computing": "Computing & IT",
+      "business": "Business & Management",
+      "media": "Media, Arts & Design",
+      "law": "Law",
+      "science": "Science",
+      "education": "Education",
+      "islamic": "Islamic Studies",
+      "social": "Social Sciences & Languages",
+      "other": "Other Programmes"
+    },
+    "areaPage": {
+      "back": "All subject areas",
+      "metaTitle": "{area} Programmes in Malaysia",
+      "metaDescription": "Browse {area} programmes at Malaysian universities, then compare tuition fees, duration and entry requirements.",
+      "apply": "Apply now",
+      "ctaTitle": "Apply for {area}",
+      "ctaBody": "Tell us your grades and budget. We shortlist the right universities and handle the application with you.",
+      "followUs": "Follow us",
+      "showMore": "Show {count} more",
+      "feePerYear": "Per year",
+      "feeOnRequest": "Fee on request",
+      "whereToStudy": "Universities teaching {area}",
+      "teaches": "{count, plural, one {# programme} other {# programmes}}",
+      "colProgramme": "Programme",
+      "colLevels": "Levels",
+      "colUniversities": "Universities",
+      "step1": "Tell us your goals",
+      "step2": "Get a shortlist",
+      "step3": "We apply with you",
+      "search": "Search programmes",
+      "all": "All",
+      "noMatch": "No programmes match.",
+      "contactUs": "Contact us",
+      "programmesHeading": "Programmes",
+      "talkTitle": "Talk to an advisor",
+      "stepsTitle": "How it works",
+      "colCity": "City",
+      "otherCity": "Other cities"
+    },
+    "chooseArea": "Choose a subject area.",
+    "popular": "Most popular",
+    "moreAreas": "More subject areas"
   },
   "universitiesPage": {
     "hero": {
@@ -542,7 +590,8 @@
       "master": "Master's",
       "phd": "PhD"
     },
-    "searchPlaceholderArticles": "Search articles..."
+    "searchPlaceholderArticles": "Search articles...",
+    "programmeCount": "{count, plural, one {# programme} other {# programmes}}"
   },
   "levels": {
     "foundation": "Foundation",
@@ -661,6 +710,7 @@
       "architecture": "Architecture combines design studio work with building technology, history, and environmental design, leading toward professional architectural practice.",
       "pharmacy": "Pharmacy covers drug science, pharmacology, and patient care, preparing graduates for hospitals, community pharmacies, and the pharmaceutical industry.",
       "tourism-management": "Tourism and hospitality management covers hotel and event operations, travel services, and destination marketing."
-    }
+    },
+    "backToArea": "{area}"
   }
 }
